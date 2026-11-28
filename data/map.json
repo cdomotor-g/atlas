@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-28T12:30:57.698Z",
- "hash": "a055b6b4e300bf7d",
+ "generated": "2026-11-28T15:26:25.850Z",
+ "hash": "23d54ef373c36bcb",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -1089,12 +1089,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-11-27T22:27:37Z",
+    "pushed": "2026-11-28T15:14:24Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
+    {
+     "sha": "f25b263",
+     "date": "2026-11-28T15:14:22Z",
+     "msg": "CI doctor: Route on map — the new 🎯 Aim at it pill (5bd91ec) came between Directions and Route on map; put Route back beside Directions",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/f25b26388d8c6300deb291be80dfb2e59aba6a97"
+    },
     {
      "sha": "4915d21",
      "date": "2026-11-27T22:27:36Z",
@@ -1160,12 +1166,6 @@
      "date": "2026-11-27T20:26:33Z",
      "msg": "Stations side panel: + Propose and + New on the picked station's header (#299 follow-up)",
      "url": "https://github.com/cdomotor-g/MegaNet/commit/29023505ed96a29d18cf87776f0a6e1d198cac49"
-    },
-    {
-     "sha": "bdc104f",
-     "date": "2026-11-27T15:28:43Z",
-     "msg": "Version stamp 20261127d",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/bdc104f30a725cb2426399211a2cf9b63936036b"
     }
    ],
    "issues": [
@@ -1244,9 +1244,9 @@
      "computer": false,
      "title": "Browser checks still red after Classic's retirement: 3-D drag (map3d), plus twin and camera that were already red",
      "url": "https://github.com/cdomotor-g/MegaNet/issues/298",
-     "updated": "2026-11-27T15:28:54Z",
+     "updated": "2026-11-28T15:14:31Z",
      "created": "2026-11-25T05:51:33Z",
-     "comments": 1,
+     "comments": 2,
      "labels": [],
      "mentions": [],
      "triage": {
@@ -2329,38 +2329,62 @@
      "name": "Field photos from Google Drive",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46144880349",
-     "date": "2026-11-28T12:29:13Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46159648108",
+     "date": "2026-11-28T15:23:56Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from Dropbox",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46144254177",
-     "date": "2026-11-28T12:21:39Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46159030320",
+     "date": "2026-11-28T15:17:02Z",
      "event": "schedule"
     },
     {
      "name": "Station health",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46144185068",
-     "date": "2026-11-28T12:22:35Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46158882459",
+     "date": "2026-11-28T15:16:11Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46144150329",
-     "date": "2026-11-28T12:20:26Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46158880470",
+     "date": "2026-11-28T15:15:19Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Web smoke test",
+     "status": "in_progress",
+     "conclusion": null,
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46158810597",
+     "date": "2026-11-28T15:14:38Z",
+     "event": "push"
+    },
+    {
+     "name": "CodeQL",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46158810575",
+     "date": "2026-11-28T15:19:46Z",
+     "event": "push"
+    },
+    {
+     "name": "Data archive into R2",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46155651917",
+     "date": "2026-11-28T14:47:37Z",
      "event": "schedule"
     }
    ],
-   "version": "20261127j",
+   "version": "20261128a",
    "lastCommit": {
-    "date": "2026-11-27T22:27:36Z"
+    "date": "2026-11-28T15:14:22Z"
    }
   },
   {
@@ -8824,7 +8848,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "285 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "286 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
