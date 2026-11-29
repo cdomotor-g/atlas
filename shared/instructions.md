@@ -29,7 +29,7 @@ repository's file wins.
 ## Usage — size the job, then do it
 My Claude plan has a weekly allowance; treat it like fuel. `docs/usage.md` in the Atlas explains it in plain words.
 
-**Size it first.** Before anything bigger than a small fix (several files, research, a design, a long unattended run), your whole reply is this sizing card, filled in, and you wait for my pick. Skip it for small fixes, once I've picked ("go", "B"), and in scheduled runs.
+**Size it first.** Before anything bigger than a small fix (several files, research, a design, a long unattended run), your whole reply is this sizing card, filled in, and you wait for my pick. Skip it for small fixes, once I've picked ("go", "B"), and in scheduled runs. When you skip it for being small, open the reply with one short line saying so (e.g. "Small fix, so no sizing card.") so I can tell a skipped card from a missing one; no line is needed once I've picked, or in scheduled runs.
 
 ```markdown
 ---
