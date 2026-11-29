@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29T00:48:30.040Z",
- "hash": "2087065df2dad55b",
+ "generated": "2026-11-29T03:30:18.814Z",
+ "hash": "e4c5beff3da630ec",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -1089,12 +1089,24 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-11-28T15:14:24Z",
+    "pushed": "2026-11-29T01:05:50Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
+    {
+     "sha": "39bfec7",
+     "date": "2026-11-29T01:05:48Z",
+     "msg": "core.js: DB_SCHEMA_VERSION 128 (0127 and 0128 applied); version stamp 20261129a",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/39bfec70683164e83932bfd54b8c232ce3312126"
+    },
+    {
+     "sha": "460461e",
+     "date": "2026-11-29T01:04:13Z",
+     "msg": "0128: the a2 take-out job looks each station up on its own index",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/460461e24210ca675cd15f37ce82013027b6d00a"
+    },
     {
      "sha": "f25b263",
      "date": "2026-11-28T15:14:22Z",
@@ -1154,18 +1166,6 @@
      "date": "2026-11-27T21:05:12Z",
      "msg": "Field Camera: zoom, pitch and roll, position map, fill the screen on its side, copies saved by default; Look Around: aim at a station, talle",
      "url": "https://github.com/cdomotor-g/MegaNet/commit/5bd91ecab68149e775e8efb8d600e84954effcf3"
-    },
-    {
-     "sha": "a84cbdb",
-     "date": "2026-11-27T20:26:47Z",
-     "msg": "Version stamp 20261127e; roadmap revision 263 for + Propose and + New on the station header",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/a84cbdb1a4327f1e30ad9497198b42ed8835cafe"
-    },
-    {
-     "sha": "2902350",
-     "date": "2026-11-27T20:26:33Z",
-     "msg": "Stations side panel: + Propose and + New on the picked station's header (#299 follow-up)",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/29023505ed96a29d18cf87776f0a6e1d198cac49"
     }
    ],
    "issues": [
@@ -2311,7 +2311,7 @@
      "computer": false,
      "title": "Roadmap — resource allocation & sequencing for all issues",
      "url": "https://github.com/cdomotor-g/MegaNet/issues/113",
-     "updated": "2026-11-27T22:26:36Z",
+     "updated": "2026-11-29T01:04:31Z",
      "created": "2026-08-13T00:13:50Z",
      "comments": 1,
      "labels": [],
@@ -2319,48 +2319,64 @@
       "meganet",
       "rpi_alert"
      ],
-     "excerpt": "[!IMPORTANT] This body is a generated excerpt. The roadmap itself is roadmap/roadmap-113.md — edit that, not this box. The full roadmap is ~1184k characters and a GitHub issue body caps at 65,536, so what follows is the allocation and sequencing view. Everything omitted is named at the bottom and is one click away. This is a living tracking issue, not a…"
+     "excerpt": "[!IMPORTANT] This body is a generated excerpt. The roadmap itself is roadmap/roadmap-113.md — edit that, not this box. The full roadmap is ~1186k characters and a GitHub issue body caps at 65,536, so what follows is the allocation and sequencing view. Everything omitted is named at the bottom and is one click away. This is a living tracking issue, not a…"
     }
    ],
    "issueCount": 62,
    "release": null,
    "ci": [
     {
+     "name": "Field photos from Google Drive",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46220475187",
+     "date": "2026-11-29T03:28:09Z",
+     "event": "schedule"
+    },
+    {
      "name": "Field photos from Dropbox",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46207574146",
-     "date": "2026-11-29T00:41:16Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46219914189",
+     "date": "2026-11-29T03:20:36Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46207474307",
-     "date": "2026-11-29T00:40:05Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46219834307",
+     "date": "2026-11-29T03:19:36Z",
      "event": "schedule"
     },
     {
      "name": "Station health",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46207422482",
-     "date": "2026-11-29T00:40:26Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46219820715",
+     "date": "2026-11-29T03:20:23Z",
      "event": "schedule"
     },
     {
-     "name": "Field photos from Google Drive",
+     "name": "CodeQL",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46207253062",
-     "date": "2026-11-29T00:37:19Z",
-     "event": "schedule"
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46209555039",
+     "date": "2026-11-29T01:10:26Z",
+     "event": "push"
+    },
+    {
+     "name": "Web smoke test",
+     "status": "completed",
+     "conclusion": "failure",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46209555035",
+     "date": "2026-11-29T02:12:00Z",
+     "event": "push"
     }
    ],
-   "version": "20261128a",
+   "version": "20261129a",
    "lastCommit": {
-    "date": "2026-11-28T15:14:22Z"
+    "date": "2026-11-29T01:05:48Z"
    }
   },
   {
@@ -8824,7 +8840,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "286 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "288 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
