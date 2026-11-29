@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29T12:31:06.493Z",
- "hash": "caf76162d5256490",
+ "generated": "2026-11-29T15:27:01.822Z",
+ "hash": "d2b0b86f81b174aa",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -1089,12 +1089,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-11-29T01:05:50Z",
+    "pushed": "2026-11-29T15:10:49Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
+    {
+     "sha": "1feee25",
+     "date": "2026-11-29T15:10:46Z",
+     "msg": "CI doctor: Data archive into R2 — reading_raw days-due timed out; tracked as #303 on the roadmap",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/1feee253978ee6f47c007cfea38b6ebeb465da36"
+    },
     {
      "sha": "39bfec7",
      "date": "2026-11-29T01:05:48Z",
@@ -1160,15 +1166,28 @@
      "date": "2026-11-27T21:44:04Z",
      "msg": "Hold back what a noisy ALERT2 concentrator relays (0126)",
      "url": "https://github.com/cdomotor-g/MegaNet/commit/a929f728a5aad2c990e7b1ed0891f9e99a2dd3d7"
-    },
-    {
-     "sha": "5bd91ec",
-     "date": "2026-11-27T21:05:12Z",
-     "msg": "Field Camera: zoom, pitch and roll, position map, fill the screen on its side, copies saved by default; Look Around: aim at a station, talle",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/5bd91ecab68149e775e8efb8d600e84954effcf3"
     }
    ],
    "issues": [
+    {
+     "n": 303,
+     "raw": "[Standalone] [Opus5/High] CI doctor: Data archive into R2 — the reading_raw \"days due\" question times out",
+     "structure": "standalone",
+     "parent": null,
+     "model": "Opus5",
+     "effort": "High",
+     "human": false,
+     "computer": false,
+     "title": "CI doctor: Data archive into R2 — the reading_raw \"days due\" question times out",
+     "url": "https://github.com/cdomotor-g/MegaNet/issues/303",
+     "updated": "2026-11-29T15:10:42Z",
+     "created": "2026-11-29T15:10:42Z",
+     "comments": 0,
+     "labels": [],
+     "mentions": [
+      "meganet"
+     ]
+    },
     {
      "n": 302,
      "raw": "[Standalone] [Opus5/High] Hold a reading that arrives by a route its station is never heard on, until something backs it up",
@@ -2311,7 +2330,7 @@
      "computer": false,
      "title": "Roadmap — resource allocation & sequencing for all issues",
      "url": "https://github.com/cdomotor-g/MegaNet/issues/113",
-     "updated": "2026-11-29T01:04:31Z",
+     "updated": "2026-11-29T15:11:11Z",
      "created": "2026-08-13T00:13:50Z",
      "comments": 1,
      "labels": [],
@@ -2322,45 +2341,61 @@
      "excerpt": "[!IMPORTANT] This body is a generated excerpt. The roadmap itself is roadmap/roadmap-113.md — edit that, not this box. The full roadmap is ~1186k characters and a GitHub issue body caps at 65,536, so what follows is the allocation and sequencing view. Everything omitted is named at the bottom and is one click away. This is a living tracking issue, not a…"
     }
    ],
-   "issueCount": 62,
+   "issueCount": 63,
    "release": null,
    "ci": [
     {
      "name": "Field photos from Google Drive",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46262500587",
-     "date": "2026-11-29T12:29:16Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46278194384",
+     "date": "2026-11-29T15:24:04Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from Dropbox",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46261865019",
-     "date": "2026-11-29T12:21:52Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46277524171",
+     "date": "2026-11-29T15:17:07Z",
      "event": "schedule"
     },
     {
      "name": "Station health",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46261811453",
-     "date": "2026-11-29T12:21:58Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46277340131",
+     "date": "2026-11-29T15:16:02Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46261796320",
-     "date": "2026-11-29T12:21:07Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46277320148",
+     "date": "2026-11-29T15:14:58Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Roadmap sync",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46276936998",
+     "date": "2026-11-29T15:11:16Z",
+     "event": "push"
+    },
+    {
+     "name": "Data archive into R2",
+     "status": "completed",
+     "conclusion": "failure",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46273910044",
+     "date": "2026-11-29T14:41:20Z",
      "event": "schedule"
     }
    ],
    "version": "20261129a",
    "lastCommit": {
-    "date": "2026-11-29T01:05:48Z"
+    "date": "2026-11-29T15:10:46Z"
    }
   },
   {
@@ -8824,7 +8859,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "288 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "289 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
