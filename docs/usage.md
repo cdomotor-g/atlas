@@ -100,6 +100,14 @@ In Claude Code you can also shrink a session without leaving it:
 
 Plain chats on claude.ai have no such command; start a new chat instead.
 
+## Jobs that ask for lots of approvals
+
+Cloud and phone sessions ask you to press Allow for things like database queries, and each press
+stalls the job. Claude Code on your laptop PC, started with the skip-permissions flag, never asks.
+So when a sizing card option would mean many presses, the card marks it 🔓, adds an **Approvals**
+line, and gives a ready-to-paste prompt for each 🔓 option. Pick the letter, paste that prompt into
+the laptop session, and the work runs without interruptions. A card with no 🔓 needs nothing extra.
+
 ## The "unpushed commits" nudge
 
 Claude Code on the web checks, after every reply, whether the session's working branch (a
