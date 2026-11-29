@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29T03:30:18.814Z",
- "hash": "e4c5beff3da630ec",
+ "generated": "2026-11-29T06:35:17.340Z",
+ "hash": "cee6054e96141a80",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -2326,52 +2326,36 @@
    "release": null,
    "ci": [
     {
-     "name": "Field photos from Google Drive",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46220475187",
-     "date": "2026-11-29T03:28:09Z",
-     "event": "schedule"
-    },
-    {
      "name": "Field photos from Dropbox",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46219914189",
-     "date": "2026-11-29T03:20:36Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46233402167",
+     "date": "2026-11-29T06:25:25Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46219834307",
-     "date": "2026-11-29T03:19:36Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46233328194",
+     "date": "2026-11-29T06:24:29Z",
      "event": "schedule"
     },
     {
      "name": "Station health",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46219820715",
-     "date": "2026-11-29T03:20:23Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46233305765",
+     "date": "2026-11-29T06:24:56Z",
      "event": "schedule"
     },
     {
-     "name": "CodeQL",
+     "name": "Field photos from Google Drive",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46209555039",
-     "date": "2026-11-29T01:10:26Z",
-     "event": "push"
-    },
-    {
-     "name": "Web smoke test",
-     "status": "completed",
-     "conclusion": "failure",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46209555035",
-     "date": "2026-11-29T02:12:00Z",
-     "event": "push"
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46233125605",
+     "date": "2026-11-29T06:21:45Z",
+     "event": "schedule"
     }
    ],
    "version": "20261129a",
