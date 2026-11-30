@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-30T15:27:28.584Z",
- "hash": "7f55d7113405ee66",
+ "generated": "2026-11-30T18:32:25.626Z",
+ "hash": "ba5b49ea8cb16c34",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -1093,12 +1093,24 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-11-30T07:06:52Z",
+    "pushed": "2026-11-30T15:27:36Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
+    {
+     "sha": "30eedca",
+     "date": "2026-11-30T15:27:33Z",
+     "msg": "Version stamp 20261130e for the CI doctor fixes",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/30eedca0e16b0da58d5d2dc78ff937a175bbb591"
+    },
+    {
+     "sha": "174ce4f",
+     "date": "2026-11-30T15:26:22Z",
+     "msg": "CI doctor: Module registries, Shell, Exports — a log array named L read as a Leaflet map, an off-scale 480px breakpoint and a second reduced",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/174ce4faf2c76f0457808e341c1a6ec48157ee00"
+    },
     {
      "sha": "dc9002c",
      "date": "2026-11-30T07:06:50Z",
@@ -1158,21 +1170,30 @@
      "date": "2026-11-29T19:54:27Z",
      "msg": "Look Around map: escape the station name in its dot's tooltip",
      "url": "https://github.com/cdomotor-g/MegaNet/commit/883cb332df5a2a02141a1046c2a9f47bcacc1e66"
-    },
-    {
-     "sha": "bfe71b0",
-     "date": "2026-11-29T19:54:27Z",
-     "msg": "Worker: count a photo upload key's first look-up against the address's allowance before asking the database",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/bfe71b0cc023a0803eadf317fc920d1bd0580556"
-    },
-    {
-     "sha": "fd105ff",
-     "date": "2026-11-29T19:49:13Z",
-     "msg": "CLAUDE.md: say so when the sizing card is skipped",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/fd105ff1bb3b150e9ee1132f64bf84f292a0a1d4"
     }
    ],
    "issues": [
+    {
+     "n": 304,
+     "raw": "[Standalone] [Opus5/High] CI doctor: Digital Twin, Flood water, 3-D view — the map's taller button column covers the twin's compass and flood scale",
+     "structure": "standalone",
+     "parent": null,
+     "model": "Opus5",
+     "effort": "High",
+     "human": false,
+     "computer": false,
+     "title": "CI doctor: Digital Twin, Flood water, 3-D view — the map's taller button column covers the twin's compass and flood scale",
+     "url": "https://github.com/cdomotor-g/MegaNet/issues/304",
+     "updated": "2026-11-30T15:26:15Z",
+     "created": "2026-11-30T15:26:15Z",
+     "comments": 0,
+     "labels": [],
+     "mentions": [],
+     "triage": {
+      "severity": 3,
+      "effort": "2h"
+     }
+    },
     {
      "n": 303,
      "raw": "[Standalone] [Opus5/High] CI doctor: Data archive into R2 — the reading_raw \"days due\" question times out",
@@ -2334,7 +2355,7 @@
      "computer": false,
      "title": "Roadmap — resource allocation & sequencing for all issues",
      "url": "https://github.com/cdomotor-g/MegaNet/issues/113",
-     "updated": "2026-11-29T15:11:11Z",
+     "updated": "2026-11-30T15:27:51Z",
      "created": "2026-08-13T00:13:50Z",
      "comments": 1,
      "labels": [],
@@ -2342,56 +2363,64 @@
       "meganet",
       "rpi_alert"
      ],
-     "excerpt": "[!IMPORTANT] This body is a generated excerpt. The roadmap itself is roadmap/roadmap-113.md — edit that, not this box. The full roadmap is ~1186k characters and a GitHub issue body caps at 65,536, so what follows is the allocation and sequencing view. Everything omitted is named at the bottom and is one click away. This is a living tracking issue, not a…"
+     "excerpt": "[!IMPORTANT] This body is a generated excerpt. The roadmap itself is roadmap/roadmap-113.md — edit that, not this box. The full roadmap is ~1187k characters and a GitHub issue body caps at 65,536, so what follows is the allocation and sequencing view. Everything omitted is named at the bottom and is one click away. This is a living tracking issue, not a…"
     }
    ],
-   "issueCount": 63,
+   "issueCount": 64,
    "release": null,
    "ci": [
-    {
-     "name": "Field photos from Google Drive",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46449902889",
-     "date": "2026-11-30T15:24:20Z",
-     "event": "schedule"
-    },
     {
      "name": "Field photos from Dropbox",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46448670250",
-     "date": "2026-11-30T15:17:58Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Station health",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46448579773",
-     "date": "2026-11-30T15:17:59Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46483579753",
+     "date": "2026-11-30T18:22:36Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46448509697",
-     "date": "2026-11-30T15:17:09Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46483422066",
+     "date": "2026-11-30T18:21:45Z",
      "event": "schedule"
     },
     {
-     "name": "Data archive into R2",
+     "name": "Station health",
      "status": "completed",
-     "conclusion": "failure",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46441211372",
-     "date": "2026-11-30T14:40:20Z",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46483347033",
+     "date": "2026-11-30T18:22:12Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos from Google Drive",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46482895689",
+     "date": "2026-11-30T18:18:56Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Fade margin re-sweep",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46462410773",
+     "date": "2026-11-30T16:30:36Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos into R2",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46460968203",
+     "date": "2026-11-30T16:21:53Z",
      "event": "schedule"
     }
    ],
-   "version": "20261130d",
+   "version": "20261130e",
    "lastCommit": {
-    "date": "2026-11-30T07:06:50Z"
+    "date": "2026-11-30T15:27:33Z"
    }
   },
   {
@@ -8939,8 +8968,8 @@
     "state": "current",
     "since": {
      "date": "2026-11-30",
-     "commit": "dc9002cad74a8fe9f872128c8883aef7f156f1f9",
-     "commitDate": "2026-11-30T07:06:50Z"
+     "commit": "30eedca0e16b0da58d5d2dc78ff937a175bbb591",
+     "commitDate": "2026-11-30T15:27:33Z"
     },
     "behind": 0,
     "commits": [],
@@ -8975,7 +9004,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "302 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "304 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
