@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29T18:29:13.043Z",
- "hash": "94c8a4f2775a25a0",
+ "generated": "2026-11-30T00:49:27.549Z",
+ "hash": "350cf5d8293c6872",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -109,9 +109,10 @@
     },
     "status": {
      "phase": "live",
-     "updated": "2026-11-27",
+     "updated": "2026-11-29",
      "summary": "Live and in daily use (database schema 113): this week added teams and the tasks handed to them, with the SoRT scope builder's hand-off, a driving mode that follows a station's route in 3-D, the agent API's changelog and email list, ACMA licences and radio paths in the API, the Repeaters tab and cuts to database I/O, while account email and the ACMA download link wait on the owner.",
      "now": [
+      "Send from the radio (Path test planner, alert-send.js): a Quansheng V3 on the Serial Monitor sends the test addresses with values picked at random through the firmware's new TX command, and Flood-Net checks each address and value reached a base; a strip follows each burst radio → repeater → base → Flood-Net (path-anim.js), a fade-margin test steps the radio's power down with TX PWR= instead of an attenuator, and the Quansheng Path Test Simulator (quansheng-sim.js, a view beside the ERT-A2 Simulator) runs the same panel against a pretend network; built and tested on the computer, not yet on air",
       "Field photos from other apps and contractors (0127): a photo upload API at /api/upload/v1 with a key per contractor made on the Admin tab, outside the read-only agent API; photos are filed in Field Photos within about fifteen minutes by the same reader as Dropbox and Google Drive, each in the Review panel's log",
       "Noisy ALERT2 concentrator held back (0126): source 33300 relayed legacy reports made of noise, 85 % of what 151.5375 MHz stored; its readings are no longer stored or counted as heard, what it put in is taken out, and #301/#302 make the next one show up by itself",
       "The tabs rationalised (November 2026): 62 tabs are 42 in 10 groups — tools that did one job between them are one tab with their old pages as views across its top (Nearby Transmitters, Signal Sources, the Decoder with a box that works out which decoder a paste needs, Charts, Inspections, Photos, Near Me, Bit Faults, Field Days, the Guide); Offline & Install is a banner button, Views is in Theme & layout, Admin opens with a list of its panels, and a pasted ARRO address in Ctrl+K reopens that page in ARRO admin; old links still land",
@@ -569,7 +570,7 @@
      {
       "id": "decoders",
       "name": "Decoders and Serial Monitor",
-      "what": "The ALERT, ALERT2, HFEM and Quansheng codecs, the off-air SDR decoder, and the Serial Monitor whose receiver cards post what they decode, plus the sdr-pi relay for an RTL-SDR on a Pi.",
+      "what": "The ALERT, ALERT2, HFEM and Quansheng codecs, the off-air SDR decoder, and the Serial Monitor whose receiver cards post what they decode, plus the sdr-pi relay for an RTL-SDR on a Pi, and the Path test planner's send-and-check: a V3 radio on the Serial Monitor sends test addresses and Flood-Net looks for them in the database.",
       "paths": [
        "packets.js",
        "alert-dsp.js",
@@ -583,7 +584,10 @@
        "rtlsdr.js",
        "a2-*.js",
        "sdr-pi.js",
-       "sdr-pi/"
+       "sdr-pi/",
+       "serial-radio.js",
+       "alert-test.js",
+       "alert-send.js"
       ],
       "status": "live"
      },
@@ -821,7 +825,7 @@
      {
       "id": "quansheng-codec",
       "name": "Quansheng ALERT radio codec",
-      "what": "The serial codec for the Quansheng UV-K5 V3 / UV-K1 ALERT receiver firmware (schema 2): its records, its console commands and the station table it keeps.",
+      "what": "The serial codec for the Quansheng UV-K5 V3 / UV-K1 ALERT receiver firmware (schema 2): its records, its console commands (TX test bursts included) and the station table it keeps.",
       "component": "decoders",
       "paths": [
        "quansheng.js"
@@ -981,7 +985,7 @@
        "tools/alert/gen_stations.py"
       ],
       "since": {
-       "date": "2026-10-01"
+       "date": "2026-11-29"
       },
       "on_change": "Bring quansheng.js (and serial-radio.js / sdr-pi.js where a rule is shared) into line with the changed sections; run cd test && npm run quansheng && npm run sdrpi; bump the version stamp."
      },
@@ -1089,12 +1093,66 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-11-29T15:10:49Z",
+    "pushed": "2026-11-29T23:03:56Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
+    {
+     "sha": "0a2da98",
+     "date": "2026-11-29T23:03:54Z",
+     "msg": "CLAUDE.md: point at the sizing card's approvals flag",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/0a2da98e12b2e646af27ffda92ca987f0c5ae8e6"
+    },
+    {
+     "sha": "79ac0b0",
+     "date": "2026-11-29T22:26:22Z",
+     "msg": "Send from the radio: a path strip, a fade-margin test by power steps, and a simulator",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/79ac0b0b211541f135259caa8988a8188c901970"
+    },
+    {
+     "sha": "c1335e2",
+     "date": "2026-11-29T20:44:15Z",
+     "msg": "Path test planner: send the test addresses from a Quansheng radio and check they arrived",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/c1335e260c8e23462a42b4934b0a4793c5711723"
+    },
+    {
+     "sha": "cbf5c50",
+     "date": "2026-11-29T20:21:25Z",
+     "msg": "Refresh ACMA RRL data (weekly, extract 2026-11-29)",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/cbf5c50c2d23507ba82f1fcfad4a0f2f54545c77"
+    },
+    {
+     "sha": "39ca596",
+     "date": "2026-11-29T19:54:31Z",
+     "msg": "Bump the version stamp to 20261129c",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/39ca59697bfbefeb67b882c508f6f3f0010a5df6"
+    },
+    {
+     "sha": "883cb33",
+     "date": "2026-11-29T19:54:27Z",
+     "msg": "Look Around map: escape the station name in its dot's tooltip",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/883cb332df5a2a02141a1046c2a9f47bcacc1e66"
+    },
+    {
+     "sha": "bfe71b0",
+     "date": "2026-11-29T19:54:27Z",
+     "msg": "Worker: count a photo upload key's first look-up against the address's allowance before asking the database",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/bfe71b0cc023a0803eadf317fc920d1bd0580556"
+    },
+    {
+     "sha": "fd105ff",
+     "date": "2026-11-29T19:49:13Z",
+     "msg": "CLAUDE.md: say so when the sizing card is skipped",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/fd105ff1bb3b150e9ee1132f64bf84f292a0a1d4"
+    },
+    {
+     "sha": "dcd9395",
+     "date": "2026-11-29T19:47:41Z",
+     "msg": "Station card: expand button on phones stretches the sheet to nearly full map height",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/dcd9395261ddd90acb31387889757f3c1aff0067"
+    },
     {
      "sha": "1feee25",
      "date": "2026-11-29T15:10:46Z",
@@ -1112,60 +1170,6 @@
      "date": "2026-11-29T01:04:13Z",
      "msg": "0128: the a2 take-out job looks each station up on its own index",
      "url": "https://github.com/cdomotor-g/MegaNet/commit/460461e24210ca675cd15f37ce82013027b6d00a"
-    },
-    {
-     "sha": "f25b263",
-     "date": "2026-11-28T15:14:22Z",
-     "msg": "CI doctor: Route on map — the new 🎯 Aim at it pill (5bd91ec) came between Directions and Route on map; put Route back beside Directions",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/f25b26388d8c6300deb291be80dfb2e59aba6a97"
-    },
-    {
-     "sha": "4915d21",
-     "date": "2026-11-27T22:27:36Z",
-     "msg": "core.js: DB_SCHEMA_VERSION 126 (0126 applied); version stamp 20261127j",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/4915d215e0d1030a8517c4dc67f4c8781c847c26"
-    },
-    {
-     "sha": "289dfa1",
-     "date": "2026-11-27T22:25:02Z",
-     "msg": "0126: take out 33300's readings a day at a time, not in one statement",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/289dfa11c05dc8927fee91a8f679c32296eff97f"
-    },
-    {
-     "sha": "8f5af34",
-     "date": "2026-11-27T22:07:14Z",
-     "msg": "Version stamp 20261127i",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/8f5af342503b1862209f850aa37d8730ca695db4"
-    },
-    {
-     "sha": "769b2ab",
-     "date": "2026-11-27T22:07:03Z",
-     "msg": "Photo upload API: other apps and contractors send field photos in, each with a key",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/769b2ab730ef06a2ce58fcb99e0bbf20961487a7"
-    },
-    {
-     "sha": "58de47e",
-     "date": "2026-11-27T21:59:51Z",
-     "msg": "Version stamp 20261127h",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/58de47e97e706693689e51f349b976b6216ef11c"
-    },
-    {
-     "sha": "6d641c3",
-     "date": "2026-11-27T21:59:44Z",
-     "msg": "Path test planner: ALERT addresses only one repeater answers, stepped fade-margin set, and an arrival check on the Pass Ranges tab",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/6d641c3bdf69f742b176f9e5196a5decfec5e226"
-    },
-    {
-     "sha": "2149524",
-     "date": "2026-11-27T21:59:01Z",
-     "msg": "Field Camera: 🌄 Pano — a panorama swept by hand",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/2149524c43b491d9e45c4b049cb3eaf7243b5533"
-    },
-    {
-     "sha": "a929f72",
-     "date": "2026-11-27T21:44:04Z",
-     "msg": "Hold back what a noisy ALERT2 concentrator relays (0126)",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/a929f728a5aad2c990e7b1ed0891f9e99a2dd3d7"
     }
    ],
    "issues": [
@@ -2345,57 +2349,65 @@
    "release": null,
    "ci": [
     {
-     "name": "Field photos from Google Drive",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46295256974",
-     "date": "2026-11-29T18:26:50Z",
-     "event": "schedule"
-    },
-    {
      "name": "Field photos from Dropbox",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46294528437",
-     "date": "2026-11-29T18:19:08Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Station health",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46294464996",
-     "date": "2026-11-29T18:19:12Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46330426845",
+     "date": "2026-11-30T00:41:48Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46294450471",
-     "date": "2026-11-29T18:18:19Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46330322839",
+     "date": "2026-11-30T00:40:45Z",
      "event": "schedule"
     },
     {
-     "name": "Fade margin re-sweep",
+     "name": "Station health",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46284047253",
-     "date": "2026-11-29T16:27:50Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46330313175",
+     "date": "2026-11-30T00:41:10Z",
      "event": "schedule"
     },
     {
-     "name": "Field photos into R2",
+     "name": "Field photos from Google Drive",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46283329459",
-     "date": "2026-11-29T16:19:30Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46330041281",
+     "date": "2026-11-30T00:37:58Z",
      "event": "schedule"
+    },
+    {
+     "name": "CodeQL",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46317791053",
+     "date": "2026-11-29T22:32:04Z",
+     "event": "push"
+    },
+    {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46317791146",
+     "date": "2026-11-29T22:26:54Z",
+     "event": "push"
+    },
+    {
+     "name": "Web smoke test",
+     "status": "completed",
+     "conclusion": "failure",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46317791099",
+     "date": "2026-11-29T23:32:43Z",
+     "event": "push"
     }
    ],
-   "version": "20261129a",
+   "version": "20261129e",
    "lastCommit": {
-    "date": "2026-11-29T15:10:46Z"
+    "date": "2026-11-29T23:03:54Z"
    }
   },
   {
@@ -3237,8 +3249,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/46187757359",
-     "date": "2026-11-28T20:42:21Z",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/46307949204",
+     "date": "2026-11-29T20:42:09Z",
      "event": "schedule"
     },
     {
@@ -4014,9 +4026,10 @@
     },
     "status": {
      "phase": "beta",
-     "updated": "2026-11-20",
-     "summary": "Receiver v2 decodes on air (22 of 22 bursts) and ships through quansheng_alert_ALL. A usability pass (2026-11-20) gave the screen four layouts, one big reading by default, a clear NEWEST / N NEWER marker, notes that confirm a key, and settings in the radio's own menu style with frequency and squelch first; it is drawn and checked on a computer but not yet tried on the radio.",
+     "updated": "2026-11-29",
+     "summary": "Receiver v2 decodes on air (22 of 22 bursts) and ships through quansheng_alert_ALL. New 2026-11-29: a TX console command makes the radio send a test burst (any address and value) the way a field station does, for Flood-Net's send-and-check path test; it matches three off-air captures bit for bit and decodes through a model of the demodulator, but has not been keyed on a real radio yet.",
      "next": [
+      "Key the new TX command on a real radio into a dummy load or a test receiver, then once on air with Flood-Net's send-and-check test (needs a licence for the frequency)",
       "Try the new layouts on the radio and keep or drop each from the owner's feedback (key 2 cycles them)",
       "Regenerate the built-in station table: Flood-Net now gives 451 sites, not 443",
       "Record which Flood-Net commit the built-in table was generated from",
@@ -4059,6 +4072,18 @@
       "status": "beta"
      },
      {
+      "id": "test-transmit",
+      "name": "Test transmitter",
+      "what": "The console's TX command: the radio sends one ALERT burst (ABF or EIF, any address and value) as a field station would, on the frequency the app listens on, for end-to-end path tests. Built from the BK4819 tone generator at 300 baud; host-checked against off-air captures.",
+      "paths": [
+       "App/app/alert.c",
+       "App/app/alert_decode.c",
+       "App/app/alert_decode.h",
+       "tools/alert/test_tx.py"
+      ],
+      "status": "beta"
+     },
+     {
       "id": "station-table",
       "name": "Station table",
       "what": "A built-in table of 443 South-East Queensland sites generated from Flood-Net, plus a fuller table that can be uploaded to SPI flash.",
@@ -4084,7 +4109,7 @@
      {
       "id": "console",
       "name": "USB serial interface",
-      "what": "Text console and records over USB-C (schema 2): HDR, DEC, BST, STA, EVT, settings, log dump, station upload and screen capture.",
+      "what": "Text console and records over USB-C (schema 2): HDR, DEC, BST, STA, EVT, settings, log dump, station upload, screen capture and TX test bursts.",
       "paths": [
        "App/app/alert_console.c",
        "App/app/alert_console.h",
@@ -4105,7 +4130,7 @@
      {
       "id": "ci",
       "name": "CI build and checks",
-      "what": "Builds the RescueOps image with ENABLE_ALERT=ON, confirms the app is in it, and runs the decoder, layout and menu-wiring checks.",
+      "what": "Builds the RescueOps image with ENABLE_ALERT=ON, confirms the app is in it, and runs the decoder, TX burst, layout and menu-wiring checks.",
       "paths": [
        ".github/workflows/main.yml"
       ],
@@ -4147,7 +4172,7 @@
      {
       "id": "serial-protocol",
       "name": "ALERT serial interface, schema 2",
-      "what": "What the radio sends and accepts on USB-C: line format, records, DTR rule, console commands, screen capture. Flood-Net's quansheng.js and RPi ALERT implement it.",
+      "what": "What the radio sends and accepts on USB-C: line format, records, DTR rule, console commands (TX test bursts included), screen capture. Flood-Net's quansheng.js and RPi ALERT implement it.",
       "component": "console",
       "paths": [
        "docs/ALERT_SERIAL.md",
@@ -4259,12 +4284,24 @@
    "gh": {
     "description": "This is a fork of F4HWN firmware https://github.com/armel/uv-k5-firmware-custom by @muzkr and @armel",
     "archived": false,
-    "pushed": "2026-11-27T05:41:21Z",
+    "pushed": "2026-11-29T21:56:07Z",
     "homepage": null,
     "language": "C",
     "url": "https://github.com/cdomotor-g/quansheng_alert_v3"
    },
    "commits": [
+    {
+     "sha": "62ef6dd",
+     "date": "2026-11-29T21:56:05Z",
+     "msg": "ALERT: TX takes PWR= to send a test burst at a chosen power level",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/62ef6dde361e8098aa2e69f7797c2f03af5f206e"
+    },
+    {
+     "sha": "c405c8e",
+     "date": "2026-11-29T20:27:18Z",
+     "msg": "ALERT: a TX console command that sends a test burst like a field station",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/c405c8e913dfec80b946449ad4a2a80ca2f1f073"
+    },
     {
      "sha": "6125e8d",
      "date": "2026-11-27T05:41:19Z",
@@ -4324,18 +4361,6 @@
      "date": "2026-10-31T22:08:14Z",
      "msg": "Atlas: describe the V3 ALERT firmware for the map of all the repos",
      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/d779c517f96226d6ae57b1fd3f81e9760640274f"
-    },
-    {
-     "sha": "ad166ca",
-     "date": "2026-10-20T00:11:32Z",
-     "msg": "docs: point people setting up a radio at the quansheng_alert_ALL site",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/ad166ca93c17cb5765b17d52a49b1c2c7cc6fb44"
-    },
-    {
-     "sha": "fdd3a6a",
-     "date": "2026-10-13T05:13:30Z",
-     "msg": "Ask agents to mark the closing report with a numbered run-summary heading",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/fdd3a6add695cf75fcafb145f697967cc75ecec0"
     }
    ],
    "issues": [],
@@ -4346,22 +4371,22 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/46194122649",
-     "date": "2026-11-28T21:56:52Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/46314943090",
+     "date": "2026-11-29T21:56:56Z",
      "event": "schedule"
     },
     {
      "name": "Build Firmware",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/45947289232",
-     "date": "2026-11-27T05:42:18Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/46314898705",
+     "date": "2026-11-29T21:56:42Z",
      "event": "push"
     }
    ],
    "version": null,
    "lastCommit": {
-    "date": "2026-11-27T05:41:19Z"
+    "date": "2026-11-29T21:56:05Z"
    }
   },
   {
@@ -4645,12 +4670,18 @@
    "gh": {
     "description": "Firmware repo for quansheng hand-held radio",
     "archived": false,
-    "pushed": "2026-11-05T03:23:59Z",
+    "pushed": "2026-11-29T20:27:34Z",
     "homepage": null,
     "language": "C",
     "url": "https://github.com/cdomotor-g/quansheng_alert"
    },
    "commits": [
+    {
+     "sha": "d09a863",
+     "date": "2026-11-29T20:27:32Z",
+     "msg": "CLAUDE.md: which Quansheng repository is which, and ask when a request lands in the wrong one",
+     "url": "https://github.com/cdomotor-g/quansheng_alert/commit/d09a863f5e0cf8825fbcafcd07220d88b1ab4478"
+    },
     {
      "sha": "a52700f",
      "date": "2026-11-05T03:23:57Z",
@@ -4716,12 +4747,6 @@
      "date": "2026-09-07T00:23:28Z",
      "msg": "fix: see a radio in bootloader mode - stop discarding on an absent checksum",
      "url": "https://github.com/cdomotor-g/quansheng_alert/commit/1d755f69645ca3ab42fafff574235338c4c6c468"
-    },
-    {
-     "sha": "5b4de09",
-     "date": "2026-09-07T00:14:04Z",
-     "msg": "fix: make releasing the serial port possible, visible and unwedgeable",
-     "url": "https://github.com/cdomotor-g/quansheng_alert/commit/5b4de09ee95cc34e80099d6b86071107ed39be9c"
     }
    ],
    "issues": [],
@@ -4729,25 +4754,25 @@
    "release": null,
    "ci": [
     {
-     "name": "build",
-     "status": "completed",
-     "conclusion": "failure",
-     "url": "https://github.com/cdomotor-g/quansheng_alert/actions/runs/45064023537",
-     "date": "2026-11-22T20:02:28Z",
-     "event": "schedule"
-    },
-    {
      "name": "pages build and deployment",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert/actions/runs/41961346892",
-     "date": "2026-11-05T03:24:27Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert/actions/runs/46306614899",
+     "date": "2026-11-29T20:27:57Z",
      "event": "dynamic"
+    },
+    {
+     "name": "build",
+     "status": "completed",
+     "conclusion": "failure",
+     "url": "https://github.com/cdomotor-g/quansheng_alert/actions/runs/46306615602",
+     "date": "2026-11-29T20:28:50Z",
+     "event": "push"
     }
    ],
    "version": null,
    "lastCommit": {
-    "date": "2026-11-05T03:23:57Z"
+    "date": "2026-11-29T20:27:32Z"
    }
   },
   {
@@ -5040,12 +5065,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-11-27T05:41:41Z",
+    "pushed": "2026-11-29T20:27:36Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL"
    },
    "commits": [
+    {
+     "sha": "e1fd2d6",
+     "date": "2026-11-29T20:27:34Z",
+     "msg": "CLAUDE.md: which Quansheng repository is which, and ask when a request lands in the wrong one",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/commit/e1fd2d65321c1a415908d013f2a18facbc700516"
+    },
     {
      "sha": "e025799",
      "date": "2026-11-27T05:41:40Z",
@@ -5111,12 +5142,6 @@
      "date": "2026-11-05T01:05:40Z",
      "msg": "Run summary: start with what was asked",
      "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/commit/a2ad3c32277bfca2be56b44077471e5774207c23"
-    },
-    {
-     "sha": "8a1b487",
-     "date": "2026-11-04T20:12:06Z",
-     "msg": "Run summary: the same closing report as every other repository",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/commit/8a1b48726e37ac2259e037484c8db4952f57a374"
     }
    ],
    "issues": [],
@@ -5131,24 +5156,24 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/46193585845",
-     "date": "2026-11-28T21:50:25Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/46314308232",
+     "date": "2026-11-29T21:50:01Z",
      "event": "schedule"
     },
     {
      "name": "Test the site",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/45947321704",
-     "date": "2026-11-27T05:44:54Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/46306619148",
+     "date": "2026-11-29T20:30:50Z",
      "event": "push"
     },
     {
      "name": "pages build and deployment",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/45947320265",
-     "date": "2026-11-27T05:42:25Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/46306618160",
+     "date": "2026-11-29T20:28:17Z",
      "event": "dynamic"
     },
     {
@@ -5162,7 +5187,7 @@
    ],
    "version": null,
    "lastCommit": {
-    "date": "2026-11-27T05:41:40Z"
+    "date": "2026-11-29T20:27:34Z"
    }
   },
   {
@@ -5699,8 +5724,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/46191994210",
-     "date": "2026-11-28T21:31:34Z",
+     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/46312580316",
+     "date": "2026-11-29T21:31:31Z",
      "event": "schedule"
     },
     {
@@ -6193,8 +6218,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/SoRT/actions/runs/46190638390",
-     "date": "2026-11-28T21:15:41Z",
+     "url": "https://github.com/cdomotor-g/SoRT/actions/runs/46311076862",
+     "date": "2026-11-29T21:15:23Z",
      "event": "schedule"
     },
     {
@@ -7406,31 +7431,22 @@
     "tools/alert/gen_stations.py"
    ],
    "since": {
-    "date": "2026-10-01"
+    "date": "2026-11-29"
    },
    "on_change": "Bring quansheng.js (and serial-radio.js / sdr-pi.js where a rule is shared) into line with the changed sections; run cd test && npm run quansheng && npm run sdrpi; bump the version stamp.",
    "entry": "quansheng-serial-protocol",
    "to": "flood-net",
    "drift": {
-    "state": "behind",
+    "state": "current",
     "since": {
-     "date": "2026-10-01",
-     "commit": "c53066ab54b3909d5b90cfcdd0132c5510ec35e7",
-     "commitDate": "2026-10-01T00:51:14Z"
+     "date": "2026-11-29",
+     "commit": "62ef6dde361e8098aa2e69f7797c2f03af5f206e",
+     "commitDate": "2026-11-29T21:56:05Z"
     },
-    "behind": 1,
-    "commits": [
-     {
-      "sha": "3a6b716",
-      "date": "2026-11-20T13:15:03Z",
-      "msg": "ALERT screens: four layouts, a clear newest marker, radio-style settings",
-      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/3a6b7162651de51041be355f453bfc15cc5a97bd"
-     }
-    ],
-    "files": [
-     "docs/ALERT_SERIAL.md"
-    ],
-    "note": "1 upstream change to watched files since it was last reviewed (2026-10-01)."
+    "behind": 0,
+    "commits": [],
+    "files": [],
+    "note": "Up to date with upstream."
    }
   },
   {
@@ -7686,8 +7702,20 @@
      "commit": "ed3ed3bf4d40c6c4dd4038ef069a04de5fee427c",
      "commitDate": "2026-11-08T03:06:56Z"
     },
-    "behind": 2,
+    "behind": 4,
     "commits": [
+     {
+      "sha": "79ac0b0",
+      "date": "2026-11-29T22:26:22Z",
+      "msg": "Send from the radio: a path strip, a fade-margin test by power steps, and a simulator",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/79ac0b0b211541f135259caa8988a8188c901970"
+     },
+     {
+      "sha": "c1335e2",
+      "date": "2026-11-29T20:44:15Z",
+      "msg": "Path test planner: send the test addresses from a Quansheng radio and check they arrived",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/c1335e260c8e23462a42b4934b0a4793c5711723"
+     },
      {
       "sha": "de76ab2",
       "date": "2026-11-23T07:42:01Z",
@@ -7705,7 +7733,7 @@
      "quansheng.js",
      "alert2.js"
     ],
-    "note": "2 upstream changes to watched files since ed3ed3b."
+    "note": "4 upstream changes to watched files since ed3ed3b."
    }
   },
   {
@@ -7920,8 +7948,20 @@
      "commit": "c53066ab54b3909d5b90cfcdd0132c5510ec35e7",
      "commitDate": "2026-10-01T00:51:14Z"
     },
-    "behind": 3,
+    "behind": 5,
     "commits": [
+     {
+      "sha": "62ef6dd",
+      "date": "2026-11-29T21:56:05Z",
+      "msg": "ALERT: TX takes PWR= to send a test burst at a chosen power level",
+      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/62ef6dde361e8098aa2e69f7797c2f03af5f206e"
+     },
+     {
+      "sha": "c405c8e",
+      "date": "2026-11-29T20:27:18Z",
+      "msg": "ALERT: a TX console command that sends a test burst like a field station",
+      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/c405c8e913dfec80b946449ad4a2a80ca2f1f073"
+     },
      {
       "sha": "6125e8d",
       "date": "2026-11-27T05:41:19Z",
@@ -7943,9 +7983,10 @@
     ],
     "files": [
      "docs/ALERT_SERIAL.md",
-     "tools/alert/V2_SPEC.md"
+     "tools/alert/V2_SPEC.md",
+     "App/app/alert_console.c"
     ],
-    "note": "3 upstream changes to watched files since it was last reviewed (2026-10-06)."
+    "note": "5 upstream changes to watched files since it was last reviewed (2026-10-06)."
    }
   },
   {
@@ -8231,16 +8272,26 @@
    "entry": "v3-decoder",
    "to": "quansheng-v1",
    "drift": {
-    "state": "current",
+    "state": "behind",
     "since": {
      "date": "2026-10-20",
      "commit": "ad166ca93c17cb5765b17d52a49b1c2c7cc6fb44",
      "commitDate": "2026-10-20T00:11:32Z"
     },
-    "behind": 0,
-    "commits": [],
-    "files": [],
-    "note": "10 newer commits upstream since it was last reviewed (2026-10-20), none to watched files."
+    "behind": 1,
+    "commits": [
+     {
+      "sha": "c405c8e",
+      "date": "2026-11-29T20:27:18Z",
+      "msg": "ALERT: a TX console command that sends a test burst like a field station",
+      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/c405c8e913dfec80b946449ad4a2a80ca2f1f073"
+     }
+    ],
+    "files": [
+     "App/app/alert_decode.c",
+     "App/app/alert_decode.h"
+    ],
+    "note": "1 upstream change to watched files since it was last reviewed (2026-10-20)."
    }
   },
   {
@@ -8274,8 +8325,20 @@
      "commit": "2656619",
      "commitDate": "2026-11-20T20:18:19Z"
     },
-    "behind": 1,
+    "behind": 3,
     "commits": [
+     {
+      "sha": "62ef6dd",
+      "date": "2026-11-29T21:56:05Z",
+      "msg": "ALERT: TX takes PWR= to send a test burst at a chosen power level",
+      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/62ef6dde361e8098aa2e69f7797c2f03af5f206e"
+     },
+     {
+      "sha": "c405c8e",
+      "date": "2026-11-29T20:27:18Z",
+      "msg": "ALERT: a TX console command that sends a test burst like a field station",
+      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/c405c8e913dfec80b946449ad4a2a80ca2f1f073"
+     },
      {
       "sha": "6125e8d",
       "date": "2026-11-27T05:41:19Z",
@@ -8286,7 +8349,7 @@
     "files": [
      "App"
     ],
-    "note": "1 upstream change to watched files since 2656619."
+    "note": "3 upstream changes to watched files since 2656619."
    }
   },
   {
@@ -8315,7 +8378,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "3 newer commits upstream since e922375, none to watched files."
+    "note": "4 newer commits upstream since e922375, none to watched files."
    }
   },
   {
@@ -8345,7 +8408,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "Up to date with upstream."
+    "note": "2 newer commits upstream since it was last reviewed (2026-11-27), none to watched files."
    }
   },
   {
@@ -8376,8 +8439,20 @@
      "commit": "ad166ca93c17cb5765b17d52a49b1c2c7cc6fb44",
      "commitDate": "2026-10-20T00:11:32Z"
     },
-    "behind": 4,
+    "behind": 6,
     "commits": [
+     {
+      "sha": "62ef6dd",
+      "date": "2026-11-29T21:56:05Z",
+      "msg": "ALERT: TX takes PWR= to send a test burst at a chosen power level",
+      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/62ef6dde361e8098aa2e69f7797c2f03af5f206e"
+     },
+     {
+      "sha": "c405c8e",
+      "date": "2026-11-29T20:27:18Z",
+      "msg": "ALERT: a TX console command that sends a test burst like a field station",
+      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/c405c8e913dfec80b946449ad4a2a80ca2f1f073"
+     },
      {
       "sha": "6125e8d",
       "date": "2026-11-27T05:41:19Z",
@@ -8406,10 +8481,11 @@
     "files": [
      "tools/alert/V2_SPEC.md",
      "docs/ALERT_SERIAL.md",
+     "tools/alert/alertterm.py",
      "App/app/alert_ui.c",
      "App/app/alert.c"
     ],
-    "note": "4 upstream changes to watched files since it was last reviewed (2026-10-20)."
+    "note": "6 upstream changes to watched files since it was last reviewed (2026-10-20)."
    }
   },
   {
@@ -8438,7 +8514,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "3 newer commits upstream since e922375, none to watched files."
+    "note": "4 newer commits upstream since e922375, none to watched files."
    }
   },
   {
@@ -8466,7 +8542,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "3 newer commits upstream since e922375, none to watched files."
+    "note": "4 newer commits upstream since e922375, none to watched files."
    }
   },
   {
@@ -8531,8 +8607,20 @@
      "commit": "fdd3a6add695cf75fcafb145f697967cc75ecec0",
      "commitDate": "2026-10-13T05:13:30Z"
     },
-    "behind": 2,
+    "behind": 4,
     "commits": [
+     {
+      "sha": "62ef6dd",
+      "date": "2026-11-29T21:56:05Z",
+      "msg": "ALERT: TX takes PWR= to send a test burst at a chosen power level",
+      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/62ef6dde361e8098aa2e69f7797c2f03af5f206e"
+     },
+     {
+      "sha": "c405c8e",
+      "date": "2026-11-29T20:27:18Z",
+      "msg": "ALERT: a TX console command that sends a test burst like a field station",
+      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/c405c8e913dfec80b946449ad4a2a80ca2f1f073"
+     },
      {
       "sha": "3a6b716",
       "date": "2026-11-20T13:15:03Z",
@@ -8550,7 +8638,7 @@
      "README.md",
      "docs/ALERT_SERIAL.md"
     ],
-    "note": "2 upstream changes to watched files since it was last reviewed (2026-10-17)."
+    "note": "4 upstream changes to watched files since it was last reviewed (2026-10-17)."
    }
   },
   {
@@ -8859,7 +8947,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "289 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "298 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
