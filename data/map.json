@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-30T03:32:46.189Z",
- "hash": "d3512ff8ebcef779",
+ "generated": "2026-11-30T06:48:41.140Z",
+ "hash": "2ed3f49fd06dabe5",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -1093,12 +1093,24 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-11-30T03:16:42Z",
+    "pushed": "2026-11-30T05:45:15Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
+    {
+     "sha": "aead811",
+     "date": "2026-11-30T05:45:13Z",
+     "msg": "Automatic test sends: test a station's route by its name, number or address",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/aead81173e72b2a017edea8220d66dfbf0334556"
+    },
+    {
+     "sha": "a40c3b3",
+     "date": "2026-11-30T04:30:11Z",
+     "msg": "Send from the radio: a clear \"under way\" bar with the Stop button",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/a40c3b3ee95840516357bd52cd5143d121c9ad03"
+    },
     {
      "sha": "2d3a551",
      "date": "2026-11-30T03:16:40Z",
@@ -1158,18 +1170,6 @@
      "date": "2026-11-29T19:47:41Z",
      "msg": "Station card: expand button on phones stretches the sheet to nearly full map height",
      "url": "https://github.com/cdomotor-g/MegaNet/commit/dcd9395261ddd90acb31387889757f3c1aff0067"
-    },
-    {
-     "sha": "1feee25",
-     "date": "2026-11-29T15:10:46Z",
-     "msg": "CI doctor: Data archive into R2 — reading_raw days-due timed out; tracked as #303 on the roadmap",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/1feee253978ee6f47c007cfea38b6ebeb465da36"
-    },
-    {
-     "sha": "39bfec7",
-     "date": "2026-11-29T01:05:48Z",
-     "msg": "core.js: DB_SCHEMA_VERSION 128 (0127 and 0128 applied); version stamp 20261129a",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/39bfec70683164e83932bfd54b8c232ce3312126"
     }
    ],
    "issues": [
@@ -2352,54 +2352,54 @@
      "name": "Field photos from Dropbox",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46346745839",
-     "date": "2026-11-30T03:23:21Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46367506429",
+     "date": "2026-11-30T06:36:16Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46346617808",
-     "date": "2026-11-30T03:22:09Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46367476838",
+     "date": "2026-11-30T06:36:06Z",
      "event": "schedule"
     },
     {
      "name": "Station health",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46346580689",
-     "date": "2026-11-30T03:22:36Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46367440777",
+     "date": "2026-11-30T06:36:30Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from Google Drive",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46346336719",
-     "date": "2026-11-30T03:19:33Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46367156216",
+     "date": "2026-11-30T06:33:24Z",
      "event": "schedule"
-    },
-    {
-     "name": "Web smoke test",
-     "status": "in_progress",
-     "conclusion": null,
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46346054509",
-     "date": "2026-11-30T03:16:48Z",
-     "event": "push"
     },
     {
      "name": "CodeQL",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46346054440",
-     "date": "2026-11-30T03:21:24Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46361691239",
+     "date": "2026-11-30T05:49:46Z",
+     "event": "push"
+    },
+    {
+     "name": "Web smoke test",
+     "status": "in_progress",
+     "conclusion": null,
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46361691341",
+     "date": "2026-11-30T05:45:29Z",
      "event": "push"
     }
    ],
-   "version": "20261130a",
+   "version": "20261130c",
    "lastCommit": {
-    "date": "2026-11-30T03:16:40Z"
+    "date": "2026-11-30T05:45:13Z"
    }
   },
   {
@@ -4018,10 +4018,10 @@
     },
     "status": {
      "phase": "beta",
-     "updated": "2026-11-29",
-     "summary": "Receiver v2 decodes on air (22 of 22 bursts) and ships through quansheng_alert_ALL. New 2026-11-29: a TX console command makes the radio send a test burst (any address and value) the way a field station does, for Flood-Net's send-and-check path test; it matches three off-air captures bit for bit and decodes through a model of the demodulator, but has not been keyed on a real radio yet.",
+     "updated": "2026-11-30",
+     "summary": "Receiver v2 decodes on air (22 of 22 bursts) and ships through quansheng_alert_ALL. New 2026-11-29: a TX console command makes the radio send a test burst (any address and value) the way a field station does, for Flood-Net's send-and-check path test; it matches three off-air captures bit for bit and decodes through a model of the demodulator, but has not been keyed on a real radio yet. New 2026-11-30: TX takes TXF=<MHz> to send on one frequency (a repeater's input) and listen again on FREQ_MHZ (its output) straight after; Flood-Net sends with it.",
      "next": [
-      "Key the new TX command on a real radio into a dummy load or a test receiver, then once on air with Flood-Net's send-and-check test (needs a licence for the frequency)",
+      "Key the TX command on a real radio into a dummy load or a test receiver, with and without TXF=, then once on air with Flood-Net's send-and-check test through a repeater (needs a licence for the frequency)",
       "Try the new layouts on the radio and keep or drop each from the owner's feedback (key 2 cycles them)",
       "Regenerate the built-in station table: Flood-Net now gives 451 sites, not 443",
       "Record which Flood-Net commit the built-in table was generated from",
@@ -4276,12 +4276,18 @@
    "gh": {
     "description": "This is a fork of F4HWN firmware https://github.com/armel/uv-k5-firmware-custom by @muzkr and @armel",
     "archived": false,
-    "pushed": "2026-11-29T21:56:07Z",
+    "pushed": "2026-11-30T06:07:06Z",
     "homepage": null,
     "language": "C",
     "url": "https://github.com/cdomotor-g/quansheng_alert_v3"
    },
    "commits": [
+    {
+     "sha": "e6098b6",
+     "date": "2026-11-30T06:07:04Z",
+     "msg": "ALERT: TX takes TXF= to send on one frequency and keep listening on another",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/e6098b61c97819da6b2ab0363fbd44c12bf411af"
+    },
     {
      "sha": "62ef6dd",
      "date": "2026-11-29T21:56:05Z",
@@ -4347,12 +4353,6 @@
      "date": "2026-10-31T22:25:34Z",
      "msg": "Atlas: record blockers with the ways through",
      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/988dfe6811246d791dfc9f0fce39b46b4ebe8162"
-    },
-    {
-     "sha": "d779c51",
-     "date": "2026-10-31T22:08:14Z",
-     "msg": "Atlas: describe the V3 ALERT firmware for the map of all the repos",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/d779c517f96226d6ae57b1fd3f81e9760640274f"
     }
    ],
    "issues": [],
@@ -4363,22 +4363,22 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/46314943090",
-     "date": "2026-11-29T21:56:56Z",
-     "event": "schedule"
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/46364105036",
+     "date": "2026-11-30T06:07:28Z",
+     "event": "push"
     },
     {
      "name": "Build Firmware",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/46314898705",
-     "date": "2026-11-29T21:56:42Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/46364104704",
+     "date": "2026-11-30T06:08:05Z",
      "event": "push"
     }
    ],
    "version": null,
    "lastCommit": {
-    "date": "2026-11-29T21:56:05Z"
+    "date": "2026-11-30T06:07:04Z"
    }
   },
   {
@@ -5795,7 +5795,7 @@
     },
     "status": {
      "phase": "live",
-     "updated": "2026-11-25",
+     "updated": "2026-11-30",
      "summary": "v2 is the Scope Builder since 4 Nov 2026 (/SoRT/ opens /SoRT/v2/; v1 kept at /SoRT/v1/): Flood-Net station lookup with corrections of its particulars for the Word tables, ACMA licences, and the radio path to base with fresh fade margins; the map beside the questions (each pane scrolling on its own) with survey marks and the bridges on it (BR1…, each with who manages it and who to call, tabled in Word), its key under the map in the picture; sessions shared with the whole forum by themselves through Flood-Net's server (no Share button; a forum passphrase, no accounts or tokens), an in-page question editor, a Help guide, the local TBM as a desktop task, and follow-ups handed to Flood-Net's teams as tasks, and on the Water Level table a corrosion category for the infrastructure options (OTE’s three AS 4312 groupings, with the standard’s own table shown beside them), suggested from the site’s distance to the sea on QSpatial’s coastline, and an acid sulfate soil flag (Queensland’s soil maps at the site) that asks the contractor for testing. Since 9 Nov 2026: shared sessions save again (Cloudflare's weak version tags had been refusing every save after a read), pictures pasted into a question go into Word and are shared, a long relocation gets a close-up of each end beside the map and in Word, the road reserve draws out to 1:100,000, rainfall tables have no survey marks, 'N to confirm' lists what to check, and the Sessions window is Sessions Management, where a session can be deleted (Delete, then Confirm delete) — from this browser and, if shared, from the forum's shared sessions for everyone. Since 10 Nov 2026: Sessions Management has two tabs with counts (in this browser / saved to the forum) and a tidy-up of the browser's list; the map mends itself when the imagery comes up grey, goes full screen, and takes the current and new orifice run as drawn lines; the Word preview's rows are clickable (each goes to its question); TX power comes from Flood-Net's radio set-up to be checked. Since 25 Nov 2026: several people can work in one session at once, each on their own computer — each sees the others' answers within about ten seconds and who is in which question, and a question somebody is in is greyed for the others (a soft lock, with Take over); a save that finds another computer saved first merges question by question instead of writing over it. It uses Flood-Net's store as it is (a small who-is-where file per session).",
      "now": [
       "v2 at real forums as the default; v1 kept at /SoRT/v1/ in case"
@@ -6045,6 +6045,21 @@
       "on_change": "Read the new docs/api-changelog.json entries; if a route or field SoRT reads changed, update v2/js/floodnet.js, bump v2's ?v= stamp and look up a station on /SoRT/v2/."
      },
      {
+      "id": "floodnet-acma-extract",
+      "from": "flood-net",
+      "into": "v2-app",
+      "what": "Flood-Net's copy of the ACMA register (data/acma-licensing.json): v2/tools/build-bureau-licences.mjs takes the Bureau of Meteorology's licences from it into v2/data/bureau-licences.json, for the nearest Bureau licence within 30 km shown on the ACMA licensing question when Flood-Net records none for the station.",
+      "how": "generated",
+      "url": "https://floodwarning.net/data/acma-licensing.json",
+      "watch": [
+       "tools/acma_fetch.py"
+      ],
+      "since": {
+       "date": "2026-11-30"
+      },
+      "on_change": "Re-run node v2/tools/build-bureau-licences.mjs, bump v2's ?v= stamp, run the e2e 'acma' scenario."
+     },
+     {
       "id": "floodnet-benchmarks",
       "from": "flood-net",
       "provider": "benchmarks-for-sort",
@@ -6123,12 +6138,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-11-30T03:25:56Z",
+    "pushed": "2026-11-30T06:10:43Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/SoRT"
    },
    "commits": [
+    {
+     "sha": "3755ba9",
+     "date": "2026-11-30T06:10:41Z",
+     "msg": "v2: ACMA question reworked — \"Does remediation scope affect ACMA spectrum licensing requirements?\"",
+     "url": "https://github.com/cdomotor-g/SoRT/commit/3755ba9d7c2a258fbfa6906daf611bdcca0cd104"
+    },
     {
      "sha": "95beed1",
      "date": "2026-11-30T03:25:52Z",
@@ -6194,12 +6215,6 @@
      "date": "2026-11-17T03:25:29Z",
      "msg": "v2: 'Same as last forum' no longer picks up attendees from other chairs' sessions",
      "url": "https://github.com/cdomotor-g/SoRT/commit/10a4ee8c962771b2e87ba3b3e99d5a1cc4c6dc5e"
-    },
-    {
-     "sha": "195b775",
-     "date": "2026-11-17T03:02:54Z",
-     "msg": "v2: ask whether to resume or start a new session on landing; remove Infrastructure options from the Rainfall table",
-     "url": "https://github.com/cdomotor-g/SoRT/commit/195b775885b8222ddfe55d471e74e9f6fc91f8d2"
     }
    ],
    "issues": [],
@@ -6207,25 +6222,25 @@
    "release": null,
    "ci": [
     {
-     "name": "pages build and deployment",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/SoRT/actions/runs/46347032559",
-     "date": "2026-11-30T03:26:37Z",
-     "event": "dynamic"
-    },
-    {
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/SoRT/actions/runs/46311076862",
-     "date": "2026-11-29T21:15:23Z",
-     "event": "schedule"
+     "url": "https://github.com/cdomotor-g/SoRT/actions/runs/46364515642",
+     "date": "2026-11-30T06:11:11Z",
+     "event": "push"
+    },
+    {
+     "name": "pages build and deployment",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/SoRT/actions/runs/46364513708",
+     "date": "2026-11-30T06:11:25Z",
+     "event": "dynamic"
     }
    ],
    "version": null,
    "lastCommit": {
-    "date": "2026-11-30T03:25:52Z"
+    "date": "2026-11-30T06:10:41Z"
    }
   },
   {
@@ -7429,16 +7444,25 @@
    "entry": "quansheng-serial-protocol",
    "to": "flood-net",
    "drift": {
-    "state": "current",
+    "state": "behind",
     "since": {
      "date": "2026-11-29",
      "commit": "62ef6dde361e8098aa2e69f7797c2f03af5f206e",
      "commitDate": "2026-11-29T21:56:05Z"
     },
-    "behind": 0,
-    "commits": [],
-    "files": [],
-    "note": "Up to date with upstream."
+    "behind": 1,
+    "commits": [
+     {
+      "sha": "e6098b6",
+      "date": "2026-11-30T06:07:04Z",
+      "msg": "ALERT: TX takes TXF= to send on one frequency and keep listening on another",
+      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/e6098b61c97819da6b2ab0363fbd44c12bf411af"
+     }
+    ],
+    "files": [
+     "docs/ALERT_SERIAL.md"
+    ],
+    "note": "1 upstream change to watched files since it was last reviewed (2026-11-29)."
    }
   },
   {
@@ -7605,7 +7629,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "33 newer commits upstream since it was last reviewed (2026-11-05), none to watched files."
+    "note": "34 newer commits upstream since it was last reviewed (2026-11-05), none to watched files."
    }
   },
   {
@@ -7940,8 +7964,14 @@
      "commit": "c53066ab54b3909d5b90cfcdd0132c5510ec35e7",
      "commitDate": "2026-10-01T00:51:14Z"
     },
-    "behind": 5,
+    "behind": 6,
     "commits": [
+     {
+      "sha": "e6098b6",
+      "date": "2026-11-30T06:07:04Z",
+      "msg": "ALERT: TX takes TXF= to send on one frequency and keep listening on another",
+      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/e6098b61c97819da6b2ab0363fbd44c12bf411af"
+     },
      {
       "sha": "62ef6dd",
       "date": "2026-11-29T21:56:05Z",
@@ -7978,7 +8008,7 @@
      "tools/alert/V2_SPEC.md",
      "App/app/alert_console.c"
     ],
-    "note": "5 upstream changes to watched files since it was last reviewed (2026-10-06)."
+    "note": "6 upstream changes to watched files since it was last reviewed (2026-10-06)."
    }
   },
   {
@@ -8300,15 +8330,24 @@
    "entry": "v3-firmware",
    "to": "quansheng-all",
    "drift": {
-    "state": "current",
+    "state": "behind",
     "since": {
      "commit": "62ef6dd",
      "commitDate": "2026-11-29T21:56:05Z"
     },
-    "behind": 0,
-    "commits": [],
-    "files": [],
-    "note": "Up to date with upstream."
+    "behind": 1,
+    "commits": [
+     {
+      "sha": "e6098b6",
+      "date": "2026-11-30T06:07:04Z",
+      "msg": "ALERT: TX takes TXF= to send on one frequency and keep listening on another",
+      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/e6098b61c97819da6b2ab0363fbd44c12bf411af"
+     }
+    ],
+    "files": [
+     "App"
+    ],
+    "note": "1 upstream change to watched files since 62ef6dd."
    }
   },
   {
@@ -8367,7 +8406,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "2 newer commits upstream since it was last reviewed (2026-11-27), none to watched files."
+    "note": "3 newer commits upstream since it was last reviewed (2026-11-27), none to watched files."
    }
   },
   {
@@ -8398,8 +8437,14 @@
      "commit": "ad166ca93c17cb5765b17d52a49b1c2c7cc6fb44",
      "commitDate": "2026-10-20T00:11:32Z"
     },
-    "behind": 6,
+    "behind": 7,
     "commits": [
+     {
+      "sha": "e6098b6",
+      "date": "2026-11-30T06:07:04Z",
+      "msg": "ALERT: TX takes TXF= to send on one frequency and keep listening on another",
+      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/e6098b61c97819da6b2ab0363fbd44c12bf411af"
+     },
      {
       "sha": "62ef6dd",
       "date": "2026-11-29T21:56:05Z",
@@ -8444,7 +8489,7 @@
      "App/app/alert_ui.c",
      "App/app/alert.c"
     ],
-    "note": "6 upstream changes to watched files since it was last reviewed (2026-10-20)."
+    "note": "7 upstream changes to watched files since it was last reviewed (2026-10-20)."
    }
   },
   {
@@ -8566,8 +8611,14 @@
      "commit": "fdd3a6add695cf75fcafb145f697967cc75ecec0",
      "commitDate": "2026-10-13T05:13:30Z"
     },
-    "behind": 4,
+    "behind": 5,
     "commits": [
+     {
+      "sha": "e6098b6",
+      "date": "2026-11-30T06:07:04Z",
+      "msg": "ALERT: TX takes TXF= to send on one frequency and keep listening on another",
+      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/e6098b61c97819da6b2ab0363fbd44c12bf411af"
+     },
      {
       "sha": "62ef6dd",
       "date": "2026-11-29T21:56:05Z",
@@ -8597,7 +8648,7 @@
      "README.md",
      "docs/ALERT_SERIAL.md"
     ],
-    "note": "4 upstream changes to watched files since it was last reviewed (2026-10-17)."
+    "note": "5 upstream changes to watched files since it was last reviewed (2026-10-17)."
    }
   },
   {
@@ -8880,6 +8931,35 @@
    }
   },
   {
+   "id": "sort:floodnet-acma-extract",
+   "from": "flood-net",
+   "into": "v2-app",
+   "what": "Flood-Net's copy of the ACMA register (data/acma-licensing.json): v2/tools/build-bureau-licences.mjs takes the Bureau of Meteorology's licences from it into v2/data/bureau-licences.json, for the nearest Bureau licence within 30 km shown on the ACMA licensing question when Flood-Net records none for the station.",
+   "how": "generated",
+   "url": "https://floodwarning.net/data/acma-licensing.json",
+   "watch": [
+    "tools/acma_fetch.py"
+   ],
+   "since": {
+    "date": "2026-11-30"
+   },
+   "on_change": "Re-run node v2/tools/build-bureau-licences.mjs, bump v2's ?v= stamp, run the e2e 'acma' scenario.",
+   "entry": "floodnet-acma-extract",
+   "to": "sort",
+   "drift": {
+    "state": "current",
+    "since": {
+     "date": "2026-11-30",
+     "commit": "aead81173e72b2a017edea8220d66dfbf0334556",
+     "commitDate": "2026-11-30T05:45:13Z"
+    },
+    "behind": 0,
+    "commits": [],
+    "files": [],
+    "note": "Up to date with upstream."
+   }
+  },
+  {
    "id": "sort:floodnet-benchmarks",
    "from": "flood-net",
    "provider": "benchmarks-for-sort",
@@ -8906,7 +8986,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "299 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "301 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
