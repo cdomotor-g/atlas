@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-01T01:03:20.100Z",
- "hash": "7b8791bdf0a9463f",
+ "generated": "2026-12-01T21:34:47.728Z",
+ "hash": "4b1b308f9fc9c4c5",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -1093,12 +1093,24 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-11-30T15:27:36Z",
+    "pushed": "2026-12-01T18:54:37Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
+    {
+     "sha": "13bcfe2",
+     "date": "2026-12-01T18:54:35Z",
+     "msg": "Council cameras: the weekly refresh — 609 cameras from 49 councils",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/13bcfe2c363256d3b773efae46056ca20fbc374e"
+    },
+    {
+     "sha": "139250a",
+     "date": "2026-12-01T11:46:48Z",
+     "msg": "Send from the radio: a Value box for your own value; River Analog: pin C is 24 V, no 12 V wiring",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/139250a162013c6be12bf8f4a9660bbe492e76cb"
+    },
     {
      "sha": "30eedca",
      "date": "2026-11-30T15:27:33Z",
@@ -1158,18 +1170,6 @@
      "date": "2026-11-29T20:21:25Z",
      "msg": "Refresh ACMA RRL data (weekly, extract 2026-11-29)",
      "url": "https://github.com/cdomotor-g/MegaNet/commit/cbf5c50c2d23507ba82f1fcfad4a0f2f54545c77"
-    },
-    {
-     "sha": "39ca596",
-     "date": "2026-11-29T19:54:31Z",
-     "msg": "Bump the version stamp to 20261129c",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/39ca59697bfbefeb67b882c508f6f3f0010a5df6"
-    },
-    {
-     "sha": "883cb33",
-     "date": "2026-11-29T19:54:27Z",
-     "msg": "Look Around map: escape the station name in its dot's tooltip",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/883cb332df5a2a02141a1046c2a9f47bcacc1e66"
     }
    ],
    "issues": [
@@ -1205,9 +1205,9 @@
      "computer": false,
      "title": "CI doctor: Data archive into R2 — the reading_raw \"days due\" question times out",
      "url": "https://github.com/cdomotor-g/MegaNet/issues/303",
-     "updated": "2026-11-30T15:14:32Z",
+     "updated": "2026-12-01T15:10:27Z",
      "created": "2026-11-29T15:10:42Z",
-     "comments": 1,
+     "comments": 2,
      "labels": [],
      "mentions": [
       "meganet"
@@ -2370,41 +2370,97 @@
    "release": null,
    "ci": [
     {
-     "name": "Field photos from Dropbox",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46549077016",
-     "date": "2026-12-01T00:54:57Z",
-     "event": "schedule"
-    },
-    {
      "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46548767689",
-     "date": "2026-12-01T00:52:41Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46731290653",
+     "date": "2026-12-01T19:52:42Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46729990114",
+     "date": "2026-12-01T19:46:33Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos from Dropbox",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46728790334",
+     "date": "2026-12-01T19:39:35Z",
      "event": "schedule"
     },
     {
      "name": "Station health",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46548755888",
-     "date": "2026-12-01T00:53:08Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46723606017",
+     "date": "2026-12-01T19:13:28Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Refresh council cameras",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46719842728",
+     "date": "2026-12-01T18:54:41Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from Google Drive",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46548342715",
-     "date": "2026-12-01T00:49:32Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46694479190",
+     "date": "2026-12-01T16:42:53Z",
      "event": "schedule"
+    },
+    {
+     "name": "Fade margin re-sweep",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46692784081",
+     "date": "2026-12-01T16:35:04Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos into R2",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46691337078",
+     "date": "2026-12-01T16:27:30Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Data archive into R2",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46670277463",
+     "date": "2026-12-01T14:43:45Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Web smoke test",
+     "status": "completed",
+     "conclusion": "failure",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46639735708",
+     "date": "2026-12-01T13:01:29Z",
+     "event": "push"
+    },
+    {
+     "name": "CodeQL",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46639735645",
+     "date": "2026-12-01T11:52:25Z",
+     "event": "push"
     }
    ],
-   "version": "20261130e",
+   "version": "20261201a",
    "lastCommit": {
-    "date": "2026-11-30T15:27:33Z"
+    "date": "2026-12-01T18:54:35Z"
    }
   },
   {
@@ -3246,8 +3302,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/46508887099",
-     "date": "2026-11-30T20:42:26Z",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/46741201593",
+     "date": "2026-12-01T20:45:33Z",
      "event": "schedule"
     },
     {
@@ -4281,12 +4337,18 @@
    "gh": {
     "description": "This is a fork of F4HWN firmware https://github.com/armel/uv-k5-firmware-custom by @muzkr and @armel",
     "archived": false,
-    "pushed": "2026-11-30T06:07:06Z",
+    "pushed": "2026-12-01T11:46:12Z",
     "homepage": null,
     "language": "C",
     "url": "https://github.com/cdomotor-g/quansheng_alert_v3"
    },
    "commits": [
+    {
+     "sha": "adc2302",
+     "date": "2026-12-01T11:46:09Z",
+     "msg": "Carrier offset fingerprint: can the V3 radio measure it? Plan and bench tests",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/adc23028335a4776934a5b0b01f1f697efb7ec93"
+    },
     {
      "sha": "e6098b6",
      "date": "2026-11-30T06:07:04Z",
@@ -4352,12 +4414,6 @@
      "date": "2026-11-04T20:12:08Z",
      "msg": "Run summary: the same closing report as every other repository",
      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/3fcba33b35349277621cb69dee593ccf92fe76e0"
-    },
-    {
-     "sha": "988dfe6",
-     "date": "2026-10-31T22:25:34Z",
-     "msg": "Atlas: record blockers with the ways through",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/988dfe6811246d791dfc9f0fce39b46b4ebe8162"
     }
    ],
    "issues": [],
@@ -4365,25 +4421,25 @@
    "release": null,
    "ci": [
     {
+     "name": "Build Firmware",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/46639633475",
+     "date": "2026-12-01T11:46:56Z",
+     "event": "push"
+    },
+    {
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/46521926063",
      "date": "2026-11-30T21:56:41Z",
      "event": "schedule"
-    },
-    {
-     "name": "Build Firmware",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/46364104704",
-     "date": "2026-11-30T06:08:05Z",
-     "event": "push"
     }
    ],
    "version": null,
    "lastCommit": {
-    "date": "2026-11-30T06:07:04Z"
+    "date": "2026-12-01T11:46:09Z"
    }
   },
   {
@@ -6230,8 +6286,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/SoRT/actions/runs/46514960323",
-     "date": "2026-11-30T21:16:45Z",
+     "url": "https://github.com/cdomotor-g/SoRT/actions/runs/46747881521",
+     "date": "2026-12-01T21:21:47Z",
      "event": "schedule"
     },
     {
@@ -8349,7 +8405,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "Up to date with upstream."
+    "note": "1 newer commit upstream since e6098b6, none to watched files."
    }
   },
   {
@@ -8408,7 +8464,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "3 newer commits upstream since it was last reviewed (2026-11-27), none to watched files."
+    "note": "4 newer commits upstream since it was last reviewed (2026-11-27), none to watched files."
    }
   },
   {
@@ -8958,7 +9014,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "Up to date with upstream."
+    "note": "2 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
    }
   },
   {
@@ -8988,7 +9044,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "304 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "306 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
