@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-01T21:34:47.728Z",
- "hash": "4b1b308f9fc9c4c5",
+ "generated": "2026-12-02T21:45:15.330Z",
+ "hash": "7809d550c56ef554",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -456,43 +456,6 @@
          "by": "agent",
          "effort": "3h",
          "model": "Sonnet5"
-        }
-       ]
-      },
-      {
-       "id": "acma-30km-confirmation",
-       "what": "What a gauge more than 30 km from the licensed repeater it reports to may do is worked out from the law and RALI FX16 (covered by that repeater's licence, unprotected, must not interfere) but not confirmed by ACMA; 203 gauges are in that position and 37 repeaters stand inside another licence's area with no licence at their own site. base stations only receive and need none",
-       "on": "human",
-       "kind": "decision",
-       "since": "2026-11-10",
-       "issue": "#286",
-       "holds": [
-        "licensing decisions for the 203 gauges beyond a licence's area",
-        "whether the 37 repeaters need licences of their own",
-        "#287 only in its wording, not its build"
-       ],
-       "options": [
-        {
-         "what": "Send ACMA's Spectrum Planning Section the question drafted in the Radio Licensing lesson (ACMA's pages, The question to send)",
-         "by": "human",
-         "effort": "10 min",
-         "pros": "a written answer settles it",
-         "cons": "a reply may take weeks",
-         "recommended": true
-        },
-        {
-         "what": "Ask an accredited frequency assigner for their view when the next licence is arranged",
-         "by": "human",
-         "effort": "a phone call",
-         "pros": "practical advice on licensing the nearer repeaters",
-         "cons": "an opinion, not ACMA's answer"
-        },
-        {
-         "what": "Leave it: treat the gauges as covered and unprotected, and act only if interference is reported",
-         "by": "human",
-         "effort": "0",
-         "pros": "nothing to do",
-         "cons": "the reading stays unconfirmed"
         }
        ]
       }
@@ -985,7 +948,7 @@
        "tools/alert/gen_stations.py"
       ],
       "since": {
-       "date": "2026-11-29"
+       "date": "2026-12-02"
       },
       "on_change": "Bring quansheng.js (and serial-radio.js / sdr-pi.js where a rule is shared) into line with the changed sections; run cd test && npm run quansheng && npm run sdrpi; bump the version stamp."
      },
@@ -1093,83 +1056,83 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-01T18:54:37Z",
+    "pushed": "2026-12-02T15:12:05Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
     {
-     "sha": "13bcfe2",
-     "date": "2026-12-01T18:54:35Z",
-     "msg": "Council cameras: the weekly refresh — 609 cameras from 49 councils",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/13bcfe2c363256d3b773efae46056ca20fbc374e"
+     "sha": "10f4906",
+     "date": "2026-12-02T15:12:02Z",
+     "msg": "CI doctor: Shell, Dialogs — an off-scale 480px breakpoint in the repeater card and a native confirm() in the fade report's Forget; 560px, th",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/10f4906448bf5bceeb65e4a94a13ba2fb2d05c19"
     },
     {
-     "sha": "139250a",
-     "date": "2026-12-01T11:46:48Z",
-     "msg": "Send from the radio: a Value box for your own value; River Analog: pin C is 24 V, no 12 V wiring",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/139250a162013c6be12bf8f4a9660bbe492e76cb"
+     "sha": "d878463",
+     "date": "2026-12-02T06:57:17Z",
+     "msg": "ERT-A2 report: no cut-short cells; same-level groups as subheadings",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/d878463dad3c2fa2e1eb4a26ce55d64808da0ccb"
     },
     {
-     "sha": "30eedca",
-     "date": "2026-11-30T15:27:33Z",
-     "msg": "Version stamp 20261130e for the CI doctor fixes",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/30eedca0e16b0da58d5d2dc78ff937a175bbb591"
+     "sha": "631d3e4",
+     "date": "2026-12-02T06:57:01Z",
+     "msg": "Repeater card: show the stations a repeater repeats, range by range",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/631d3e4255f7f3db0d8bfc6a7faf6008a38b954e"
     },
     {
-     "sha": "174ce4f",
-     "date": "2026-11-30T15:26:22Z",
-     "msg": "CI doctor: Module registries, Shell, Exports — a log array named L read as a Leaflet map, an off-scale 480px breakpoint and a second reduced",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/174ce4faf2c76f0457808e341c1a6ec48157ee00"
+     "sha": "2e681cb",
+     "date": "2026-12-02T06:50:22Z",
+     "msg": "ERT-A2 report: Stations at the same level — likely one repeater",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/2e681cbbc1411de3fc150b07cda8b612f430aaf7"
     },
     {
-     "sha": "dc9002c",
-     "date": "2026-11-30T07:06:50Z",
-     "msg": "Automatic test sends: send on the repeater's input, listen on its output",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/dc9002cad74a8fe9f872128c8883aef7f156f1f9"
+     "sha": "0125554",
+     "date": "2026-12-02T06:43:15Z",
+     "msg": "Bump version stamp to 20261202n",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/01255548cfafbbd31d8b7a6831554512b7629a61"
     },
     {
-     "sha": "aead811",
-     "date": "2026-11-30T05:45:13Z",
-     "msg": "Automatic test sends: test a station's route by its name, number or address",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/aead81173e72b2a017edea8220d66dfbf0334556"
+     "sha": "0860bea",
+     "date": "2026-12-02T06:42:48Z",
+     "msg": "Fade margin test: a PDF report to pass on, and the tests kept",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/0860beaa65f23950f6a26427fee6167e3131fc43"
     },
     {
-     "sha": "a40c3b3",
-     "date": "2026-11-30T04:30:11Z",
-     "msg": "Send from the radio: a clear \"under way\" bar with the Stop button",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/a40c3b3ee95840516357bd52cd5143d121c9ad03"
+     "sha": "5b54299",
+     "date": "2026-12-02T06:35:09Z",
+     "msg": "Licensing: ACMA confirms 30 km is a hard limit — a station beyond it needs its own licence (#286)",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/5b542994850061815a42b4f1a7dec31f667c7286"
     },
     {
-     "sha": "2d3a551",
-     "date": "2026-11-30T03:16:40Z",
-     "msg": "Serial Monitor: automatic test sends from a Quansheng radio",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/2d3a5514fcb220f4f11e2bf51e212d04f73b7350"
+     "sha": "39066a0",
+     "date": "2026-12-02T06:10:32Z",
+     "msg": "Bump version stamp to 20261202l",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/39066a0cc837b5a1f8ba2a20f8ec7a0d85f1c7ec"
     },
     {
-     "sha": "0a2da98",
-     "date": "2026-11-29T23:03:54Z",
-     "msg": "CLAUDE.md: point at the sizing card's approvals flag",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/0a2da98e12b2e646af27ffda92ca987f0c5ae8e6"
+     "sha": "61e37fe",
+     "date": "2026-12-02T06:09:42Z",
+     "msg": "Maintainer API: a key per contractor for its own stations' records",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/61e37fe580b3e130fc3de1343c3e92e245fa5e96"
     },
     {
-     "sha": "79ac0b0",
-     "date": "2026-11-29T22:26:22Z",
-     "msg": "Send from the radio: a path strip, a fade-margin test by power steps, and a simulator",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/79ac0b0b211541f135259caa8988a8188c901970"
+     "sha": "5c630f2",
+     "date": "2026-12-02T06:06:48Z",
+     "msg": "ERT-A2 report: measured and predicted fade margin; Heard again table",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/5c630f299ac1b79678985e59e61ef9ad6add7772"
     },
     {
-     "sha": "c1335e2",
-     "date": "2026-11-29T20:44:15Z",
-     "msg": "Path test planner: send the test addresses from a Quansheng radio and check they arrived",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/c1335e260c8e23462a42b4934b0a4793c5711723"
+     "sha": "3abec30",
+     "date": "2026-12-02T05:48:25Z",
+     "msg": "Atlas: Flood-Net caught up with ALERT_SERIAL.md to 2026-12-02 (SQ_DELAY, lead-in rule)",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/3abec309ed1fc24c20cb02d4c4e2f53647d65f21"
     },
     {
-     "sha": "cbf5c50",
-     "date": "2026-11-29T20:21:25Z",
-     "msg": "Refresh ACMA RRL data (weekly, extract 2026-11-29)",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/cbf5c50c2d23507ba82f1fcfad4a0f2f54545c77"
+     "sha": "4d14000",
+     "date": "2026-12-02T05:48:00Z",
+     "msg": "Serial Monitor: each burst's lead-in, \"cut short\", the frequency in readings and the log, SQ_DELAY",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/4d14000be29f11b8200146867d5176cb269d4435"
     }
    ],
    "issues": [
@@ -1409,28 +1372,6 @@
      "triage": {
       "severity": 2,
       "effort": "1 day"
-     }
-    },
-    {
-     "n": 286,
-     "raw": "[Standalone] [Human] Ask ACMA to confirm what a gauge beyond the 30 km service area may do",
-     "structure": "standalone",
-     "parent": null,
-     "model": null,
-     "effort": null,
-     "human": true,
-     "computer": false,
-     "title": "Ask ACMA to confirm what a gauge beyond the 30 km service area may do",
-     "url": "https://github.com/cdomotor-g/MegaNet/issues/286",
-     "updated": "2026-11-10T21:14:53Z",
-     "created": "2026-11-10T20:53:24Z",
-     "comments": 0,
-     "labels": [],
-     "mentions": [],
-     "excerpt": "Flood-Net's 🪪 Radio Licensing lesson (Knowledge base) answers the 30 km question from the documents themselves: - The law sets no distance. The Radiocommunications Licence Conditions (Fixed Licence) Determination 2025 lists what a remote station (a gauge) must do, and none of it is a distance. ACMA's explanatory statement says a licence's unlisted…",
-     "triage": {
-      "severity": 3,
-      "effort": "10 min"
      }
     },
     {
@@ -2355,7 +2296,7 @@
      "computer": false,
      "title": "Roadmap — resource allocation & sequencing for all issues",
      "url": "https://github.com/cdomotor-g/MegaNet/issues/113",
-     "updated": "2026-11-30T15:27:51Z",
+     "updated": "2026-12-02T06:35:27Z",
      "created": "2026-08-13T00:13:50Z",
      "comments": 1,
      "labels": [],
@@ -2363,104 +2304,88 @@
       "meganet",
       "rpi_alert"
      ],
-     "excerpt": "[!IMPORTANT] This body is a generated excerpt. The roadmap itself is roadmap/roadmap-113.md — edit that, not this box. The full roadmap is ~1187k characters and a GitHub issue body caps at 65,536, so what follows is the allocation and sequencing view. Everything omitted is named at the bottom and is one click away. This is a living tracking issue, not a…"
+     "excerpt": "[!IMPORTANT] This body is a generated excerpt. The roadmap itself is roadmap/roadmap-113.md — edit that, not this box. The full roadmap is ~1188k characters and a GitHub issue body caps at 65,536, so what follows is the allocation and sequencing view. Everything omitted is named at the bottom and is one click away. This is a living tracking issue, not a…"
     }
    ],
-   "issueCount": 64,
+   "issueCount": 63,
    "release": null,
    "ci": [
     {
      "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46731290653",
-     "date": "2026-12-01T19:52:42Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46729990114",
-     "date": "2026-12-01T19:46:33Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46919681488",
+     "date": "2026-12-02T15:51:31Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from Dropbox",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46728790334",
-     "date": "2026-12-01T19:39:35Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46918696898",
+     "date": "2026-12-02T15:46:39Z",
      "event": "schedule"
     },
     {
      "name": "Station health",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46723606017",
-     "date": "2026-12-01T19:13:28Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46917883553",
+     "date": "2026-12-02T15:44:17Z",
      "event": "schedule"
-    },
-    {
-     "name": "Refresh council cameras",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46719842728",
-     "date": "2026-12-01T18:54:41Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos from Google Drive",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46694479190",
-     "date": "2026-12-01T16:42:53Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Fade margin re-sweep",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46692784081",
-     "date": "2026-12-01T16:35:04Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos into R2",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46691337078",
-     "date": "2026-12-01T16:27:30Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Data archive into R2",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46670277463",
-     "date": "2026-12-01T14:43:45Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Web smoke test",
-     "status": "completed",
-     "conclusion": "failure",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46639735708",
-     "date": "2026-12-01T13:01:29Z",
-     "event": "push"
     },
     {
      "name": "CodeQL",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46639735645",
-     "date": "2026-12-01T11:52:25Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46911677740",
+     "date": "2026-12-02T15:18:04Z",
      "event": "push"
+    },
+    {
+     "name": "Web smoke test",
+     "status": "completed",
+     "conclusion": "failure",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46911677661",
+     "date": "2026-12-02T16:22:47Z",
+     "event": "push"
+    },
+    {
+     "name": "Field photos from Google Drive",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46899561419",
+     "date": "2026-12-02T14:10:41Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Roadmap sync",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46825810043",
+     "date": "2026-12-02T06:35:31Z",
+     "event": "push"
+    },
+    {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46825810597",
+     "date": "2026-12-02T06:35:43Z",
+     "event": "push"
+    },
+    {
+     "name": "db-migrate",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46822613032",
+     "date": "2026-12-02T06:11:17Z",
+     "event": "workflow_dispatch"
     }
    ],
-   "version": "20261201a",
+   "version": "20261202r",
    "lastCommit": {
-    "date": "2026-12-01T18:54:35Z"
+    "date": "2026-12-02T15:12:02Z"
    }
   },
   {
@@ -4080,7 +4005,7 @@
     "status": {
      "phase": "beta",
      "updated": "2026-11-30",
-     "summary": "Receiver v2 decodes on air (22 of 22 bursts) and ships through quansheng_alert_ALL. New 2026-11-29: a TX console command makes the radio send a test burst (any address and value) the way a field station does, for Flood-Net's send-and-check path test; it matches three off-air captures bit for bit and decodes through a model of the demodulator, but has not been keyed on a real radio yet. New 2026-11-30: TX takes TXF=<MHz> to send on one frequency (a repeater's input) and listen again on FREQ_MHZ (its output) straight after; Flood-Net sends with it.",
+     "summary": "Receiver v2 decodes on air (22 of 22 bursts) and ships through quansheng_alert_ALL. New 2026-11-29: a TX console command makes the radio send a test burst (any address and value) the way a field station does, for Flood-Net's send-and-check path test; it matches three off-air captures bit for bit and decodes through a model of the demodulator, but has not been keyed on a real radio yet. New 2026-11-30: TX takes TXF=<MHz> to send on one frequency (a repeater's input) and listen again on FREQ_MHZ (its output) straight after; Flood-Net sends with it. New 2026-12-02: bursts with short lead-ins decode more often (the idle-bit gate is 10 bits, 4 for table stations), and SQ_DELAY sets the squelch-open delay; built and host-tested, not yet on a real radio.",
      "next": [
       "Key the TX command on a real radio into a dummy load or a test receiver, with and without TXF=, then once on air with Flood-Net's send-and-check test through a repeater (needs a licence for the frequency)",
       "Try the new layouts on the radio and keep or drop each from the owner's feedback (key 2 cycles them)",
@@ -4337,12 +4262,30 @@
    "gh": {
     "description": "This is a fork of F4HWN firmware https://github.com/armel/uv-k5-firmware-custom by @muzkr and @armel",
     "archived": false,
-    "pushed": "2026-12-01T11:46:12Z",
+    "pushed": "2026-12-02T07:15:51Z",
     "homepage": null,
     "language": "C",
     "url": "https://github.com/cdomotor-g/quansheng_alert_v3"
    },
    "commits": [
+    {
+     "sha": "64569de",
+     "date": "2026-12-02T07:15:46Z",
+     "msg": "SQ_DELAY test on air: 5, 2 and 0, 15 minutes each; 2 recommended",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/64569ded99270a5b0f18347ac69f606efee0ee79"
+    },
+    {
+     "sha": "8fb3a05",
+     "date": "2026-12-02T05:48:26Z",
+     "msg": "Atlas: short lead-ins decode more often; SQ_DELAY",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/8fb3a055b07665ba36ec00d57f5077a481bfb78c"
+    },
+    {
+     "sha": "000a540",
+     "date": "2026-12-02T05:43:54Z",
+     "msg": "Short lead-ins: idle-bit gate 12 -> 10 (4 for table stations), SQ DELAY setting",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/000a5409bc49a3e31a632d4ac34d49a30d22e56b"
+    },
     {
      "sha": "adc2302",
      "date": "2026-12-01T11:46:09Z",
@@ -4396,24 +4339,6 @@
      "date": "2026-11-20T13:15:03Z",
      "msg": "ALERT screens: four layouts, a clear newest marker, radio-style settings",
      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/3a6b7162651de51041be355f453bfc15cc5a97bd"
-    },
-    {
-     "sha": "41ed970",
-     "date": "2026-11-05T03:24:01Z",
-     "msg": "Shared instructions: load them from the Atlas",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/41ed970ea023a995572b168ed6268c571eab6d52"
-    },
-    {
-     "sha": "120a7e2",
-     "date": "2026-11-05T01:05:42Z",
-     "msg": "Run summary: start with what was asked",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/120a7e27c4eb9ffddeabf7009a53176b8ab6e18e"
-    },
-    {
-     "sha": "3fcba33",
-     "date": "2026-11-04T20:12:08Z",
-     "msg": "Run summary: the same closing report as every other repository",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/3fcba33b35349277621cb69dee593ccf92fe76e0"
     }
    ],
    "issues": [],
@@ -4424,22 +4349,22 @@
      "name": "Build Firmware",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/46639633475",
-     "date": "2026-12-01T11:46:56Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/46831232143",
+     "date": "2026-12-02T07:16:33Z",
      "event": "push"
     },
     {
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/46521926063",
-     "date": "2026-11-30T21:56:41Z",
-     "event": "schedule"
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/46819820923",
+     "date": "2026-12-02T05:48:54Z",
+     "event": "push"
     }
    ],
    "version": null,
    "lastCommit": {
-    "date": "2026-12-01T11:46:09Z"
+    "date": "2026-12-02T07:15:46Z"
    }
   },
   {
@@ -5209,8 +5134,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/46520879961",
-     "date": "2026-11-30T21:50:32Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/46753355529",
+     "date": "2026-12-01T21:51:07Z",
      "event": "schedule"
     },
     {
@@ -5777,8 +5702,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/46517582125",
-     "date": "2026-11-30T21:31:35Z",
+     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/46750371437",
+     "date": "2026-12-01T21:35:07Z",
      "event": "schedule"
     },
     {
@@ -7499,31 +7424,22 @@
     "tools/alert/gen_stations.py"
    ],
    "since": {
-    "date": "2026-11-29"
+    "date": "2026-12-02"
    },
    "on_change": "Bring quansheng.js (and serial-radio.js / sdr-pi.js where a rule is shared) into line with the changed sections; run cd test && npm run quansheng && npm run sdrpi; bump the version stamp.",
    "entry": "quansheng-serial-protocol",
    "to": "flood-net",
    "drift": {
-    "state": "behind",
+    "state": "current",
     "since": {
-     "date": "2026-11-29",
-     "commit": "62ef6dde361e8098aa2e69f7797c2f03af5f206e",
-     "commitDate": "2026-11-29T21:56:05Z"
+     "date": "2026-12-02",
+     "commit": "64569ded99270a5b0f18347ac69f606efee0ee79",
+     "commitDate": "2026-12-02T07:15:46Z"
     },
-    "behind": 1,
-    "commits": [
-     {
-      "sha": "e6098b6",
-      "date": "2026-11-30T06:07:04Z",
-      "msg": "ALERT: TX takes TXF= to send on one frequency and keep listening on another",
-      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/e6098b61c97819da6b2ab0363fbd44c12bf411af"
-     }
-    ],
-    "files": [
-     "docs/ALERT_SERIAL.md"
-    ],
-    "note": "1 upstream change to watched files since it was last reviewed (2026-11-29)."
+    "behind": 0,
+    "commits": [],
+    "files": [],
+    "note": "Up to date with upstream."
    }
   },
   {
@@ -7779,8 +7695,62 @@
      "commit": "ed3ed3bf4d40c6c4dd4038ef069a04de5fee427c",
      "commitDate": "2026-11-08T03:06:56Z"
     },
-    "behind": 5,
+    "behind": 14,
     "commits": [
+     {
+      "sha": "d878463",
+      "date": "2026-12-02T06:57:17Z",
+      "msg": "ERT-A2 report: no cut-short cells; same-level groups as subheadings",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/d878463dad3c2fa2e1eb4a26ce55d64808da0ccb"
+     },
+     {
+      "sha": "2e681cb",
+      "date": "2026-12-02T06:50:22Z",
+      "msg": "ERT-A2 report: Stations at the same level — likely one repeater",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/2e681cbbc1411de3fc150b07cda8b612f430aaf7"
+     },
+     {
+      "sha": "5c630f2",
+      "date": "2026-12-02T06:06:48Z",
+      "msg": "ERT-A2 report: measured and predicted fade margin; Heard again table",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/5c630f299ac1b79678985e59e61ef9ad6add7772"
+     },
+     {
+      "sha": "4d14000",
+      "date": "2026-12-02T05:48:00Z",
+      "msg": "Serial Monitor: each burst's lead-in, \"cut short\", the frequency in readings and the log, SQ_DELAY",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/4d14000be29f11b8200146867d5176cb269d4435"
+     },
+     {
+      "sha": "3f46edc",
+      "date": "2026-12-02T03:44:25Z",
+      "msg": "ERT-A2 report: satellite map; names under the pins, placed clear of each other",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/3f46edcc4f9dde6867a6d262968850acb2515b6e"
+     },
+     {
+      "sha": "8808fff",
+      "date": "2026-12-02T02:52:29Z",
+      "msg": "ERT-A2 report: receiver location and description, and the testing period, on page 1",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/8808fffbb08fe9d351053366837f907ae30f3a2c"
+     },
+     {
+      "sha": "34e0e1c",
+      "date": "2026-12-02T02:49:05Z",
+      "msg": "ERT-A2 decoder: a Receiver location box — distances from the receiver",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/34e0e1c14f2e0f49c516579a48152cde0f5129cc"
+     },
+     {
+      "sha": "9ee401b",
+      "date": "2026-12-02T02:14:26Z",
+      "msg": "ERT-A2 PDF report: map tiles, a Stations heard summary, banded headings",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/9ee401bf3cf3a5b580954fc91780cf65a953414f"
+     },
+     {
+      "sha": "53e1eaf",
+      "date": "2026-12-01T23:14:28Z",
+      "msg": "ERT-A2 decoder: paste a data logger's table, read by its headings; Export PDF",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/53e1eafb1b6f84134c9bdc487a1863ba3fd0cc79"
+     },
      {
       "sha": "dc9002c",
       "date": "2026-11-30T07:06:50Z",
@@ -7816,7 +7786,7 @@
      "quansheng.js",
      "alert2.js"
     ],
-    "note": "5 upstream changes to watched files since ed3ed3b."
+    "note": "14 upstream changes to watched files since ed3ed3b."
    }
   },
   {
@@ -7846,8 +7816,20 @@
      "commit": "87ab6ed00b060b13b3c91019f58a6da6d56c129d",
      "commitDate": "2026-11-01T23:59:08Z"
     },
-    "behind": 4,
+    "behind": 5,
     "commits": [
+     {
+      "sha": "61e37fe",
+      "date": "2026-12-02T06:09:42Z",
+      "msg": "Maintainer API: a key per contractor for its own stations' records",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/61e37fe580b3e130fc3de1343c3e92e245fa5e96"
+     },
+     {
+      "sha": "bcc4ba8",
+      "date": "2026-12-02T00:38:54Z",
+      "msg": "Station Health: open from a shared snapshot, Refresh renews it for everyone",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/bcc4ba864582ba232c3a284ba4c2dbe5092fc99b"
+     },
      {
       "sha": "769b2ab",
       "date": "2026-11-27T22:07:03Z",
@@ -7865,18 +7847,12 @@
       "date": "2026-11-08T21:58:26Z",
       "msg": "Worker: database proxy refuses an encoded slash inside a path segment",
       "url": "https://github.com/cdomotor-g/MegaNet/commit/05bd80ff73ada8e8406b9603f66e9a9dea42a172"
-     },
-     {
-      "sha": "6414905",
-      "date": "2026-11-08T01:40:06Z",
-      "msg": "Worker: /api/canopy (tree heights, read-only pass-through) and /api/ground (map tiles in R2) for #278",
-      "url": "https://github.com/cdomotor-g/MegaNet/commit/64149056b5d05e8452b9a233038df3a0aa625f3d"
      }
     ],
     "files": [
      "worker/index.js"
     ],
-    "note": "4 upstream changes to watched files since it was last reviewed (2026-11-01)."
+    "note": "5 upstream changes to watched files since it was last reviewed (2026-11-01)."
    }
   },
   {
@@ -7904,7 +7880,7 @@
      "commit": "28325c4bc9fbe0bdd23e959f6e388952cf46df52",
      "commitDate": "2026-10-25T19:51:36Z"
     },
-    "behind": 12,
+    "behind": 10,
     "commits": [
      {
       "sha": "fd08d16",
@@ -7965,25 +7941,13 @@
       "date": "2026-11-08T03:06:56Z",
       "msg": "Decoder: device rates that are not whole multiples of 240k (288k, 300k)",
       "url": "https://github.com/cdomotor-g/MegaNet/commit/ed3ed3bf4d40c6c4dd4038ef069a04de5fee427c"
-     },
-     {
-      "sha": "a1e4531",
-      "date": "2026-11-08T00:23:44Z",
-      "msg": "Base Stations: a station's panel with tabs, its settings folded",
-      "url": "https://github.com/cdomotor-g/MegaNet/commit/a1e453180c9dbbe158c61e5be0f2fe1cdea03b35"
-     },
-     {
-      "sha": "aa9bdca",
-      "date": "2026-11-07T23:11:28Z",
-      "msg": "Base Stations: each stick's channels and window limits, and what it decodes now",
-      "url": "https://github.com/cdomotor-g/MegaNet/commit/aa9bdca683c8814aed8044e0bef01852364dc33a"
      }
     ],
     "files": [
      "docs/base-stations.md",
      "base-stations.js"
     ],
-    "note": "12 upstream changes to watched files since it was last reviewed (2026-10-25)."
+    "note": "10 upstream changes to watched files since it was last reviewed (2026-10-25)."
    }
   },
   {
@@ -8031,8 +7995,14 @@
      "commit": "c53066ab54b3909d5b90cfcdd0132c5510ec35e7",
      "commitDate": "2026-10-01T00:51:14Z"
     },
-    "behind": 6,
+    "behind": 7,
     "commits": [
+     {
+      "sha": "000a540",
+      "date": "2026-12-02T05:43:54Z",
+      "msg": "Short lead-ins: idle-bit gate 12 -> 10 (4 for table stations), SQ DELAY setting",
+      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/000a5409bc49a3e31a632d4ac34d49a30d22e56b"
+     },
      {
       "sha": "e6098b6",
       "date": "2026-11-30T06:07:04Z",
@@ -8075,7 +8045,7 @@
      "tools/alert/V2_SPEC.md",
      "App/app/alert_console.c"
     ],
-    "note": "6 upstream changes to watched files since it was last reviewed (2026-10-06)."
+    "note": "7 upstream changes to watched files since it was last reviewed (2026-10-06)."
    }
   },
   {
@@ -8397,15 +8367,24 @@
    "entry": "v3-firmware",
    "to": "quansheng-all",
    "drift": {
-    "state": "current",
+    "state": "behind",
     "since": {
      "commit": "e6098b6",
      "commitDate": "2026-11-30T06:07:04Z"
     },
-    "behind": 0,
-    "commits": [],
-    "files": [],
-    "note": "1 newer commit upstream since e6098b6, none to watched files."
+    "behind": 1,
+    "commits": [
+     {
+      "sha": "000a540",
+      "date": "2026-12-02T05:43:54Z",
+      "msg": "Short lead-ins: idle-bit gate 12 -> 10 (4 for table stations), SQ DELAY setting",
+      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/000a5409bc49a3e31a632d4ac34d49a30d22e56b"
+     }
+    ],
+    "files": [
+     "App"
+    ],
+    "note": "1 upstream change to watched files since e6098b6."
    }
   },
   {
@@ -8464,7 +8443,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "4 newer commits upstream since it was last reviewed (2026-11-27), none to watched files."
+    "note": "7 newer commits upstream since it was last reviewed (2026-11-27), none to watched files."
    }
   },
   {
@@ -8495,8 +8474,14 @@
      "commit": "ad166ca93c17cb5765b17d52a49b1c2c7cc6fb44",
      "commitDate": "2026-10-20T00:11:32Z"
     },
-    "behind": 7,
+    "behind": 8,
     "commits": [
+     {
+      "sha": "000a540",
+      "date": "2026-12-02T05:43:54Z",
+      "msg": "Short lead-ins: idle-bit gate 12 -> 10 (4 for table stations), SQ DELAY setting",
+      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/000a5409bc49a3e31a632d4ac34d49a30d22e56b"
+     },
      {
       "sha": "e6098b6",
       "date": "2026-11-30T06:07:04Z",
@@ -8547,7 +8532,7 @@
      "App/app/alert_ui.c",
      "App/app/alert.c"
     ],
-    "note": "7 upstream changes to watched files since it was last reviewed (2026-10-20)."
+    "note": "8 upstream changes to watched files since it was last reviewed (2026-10-20)."
    }
   },
   {
@@ -8669,8 +8654,14 @@
      "commit": "fdd3a6add695cf75fcafb145f697967cc75ecec0",
      "commitDate": "2026-10-13T05:13:30Z"
     },
-    "behind": 5,
+    "behind": 6,
     "commits": [
+     {
+      "sha": "000a540",
+      "date": "2026-12-02T05:43:54Z",
+      "msg": "Short lead-ins: idle-bit gate 12 -> 10 (4 for table stations), SQ DELAY setting",
+      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/000a5409bc49a3e31a632d4ac34d49a30d22e56b"
+     },
      {
       "sha": "e6098b6",
       "date": "2026-11-30T06:07:04Z",
@@ -8706,7 +8697,7 @@
      "README.md",
      "docs/ALERT_SERIAL.md"
     ],
-    "note": "5 upstream changes to watched files since it was last reviewed (2026-10-17)."
+    "note": "6 upstream changes to watched files since it was last reviewed (2026-10-17)."
    }
   },
   {
@@ -8941,8 +8932,14 @@
      "commit": "87ab6ed00b060b13b3c91019f58a6da6d56c129d",
      "commitDate": "2026-11-01T23:59:08Z"
     },
-    "behind": 6,
+    "behind": 7,
     "commits": [
+     {
+      "sha": "61e37fe",
+      "date": "2026-12-02T06:09:42Z",
+      "msg": "Maintainer API: a key per contractor for its own stations' records",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/61e37fe580b3e130fc3de1343c3e92e245fa5e96"
+     },
      {
       "sha": "769b2ab",
       "date": "2026-11-27T22:07:03Z",
@@ -8985,7 +8982,7 @@
      "worker/api.js",
      "worker/radio-path.js"
     ],
-    "note": "6 upstream changes to watched files since it was last reviewed (2026-11-01)."
+    "note": "7 upstream changes to watched files since it was last reviewed (2026-11-01)."
    }
   },
   {
@@ -9014,7 +9011,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "2 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
+    "note": "25 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
    }
   },
   {
@@ -9044,7 +9041,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "306 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "329 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
