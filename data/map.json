@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-04T13:49:38.643Z",
- "hash": "9adb7376966eec3c",
+ "generated": "2026-12-04T22:38:20.320Z",
+ "hash": "4b8df8accd51cefb",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -1056,12 +1056,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-04T11:05:56Z",
+    "pushed": "2026-12-04T15:11:17Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
+    {
+     "sha": "42e523f",
+     "date": "2026-12-04T15:11:14Z",
+     "msg": "CI doctor: Card handles — the drag aimed at a handle still below the window on a slow runner; wait for it to be on screen, re-scrolling, bef",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/42e523ffe5f828060d8a921750af5b790480ec1d"
+    },
     {
      "sha": "8c00a8a",
      "date": "2026-12-04T11:05:53Z",
@@ -1127,12 +1133,6 @@
      "date": "2026-12-02T06:09:42Z",
      "msg": "Maintainer API: a key per contractor for its own stations' records",
      "url": "https://github.com/cdomotor-g/MegaNet/commit/61e37fe580b3e130fc3de1343c3e92e245fa5e96"
-    },
-    {
-     "sha": "5c630f2",
-     "date": "2026-12-02T06:06:48Z",
-     "msg": "ERT-A2 report: measured and predicted fade margin; Heard again table",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/5c630f299ac1b79678985e59e61ef9ad6add7772"
     }
    ],
    "issues": [
@@ -2311,52 +2311,60 @@
    "release": null,
    "ci": [
     {
-     "name": "CodeQL",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47322060260",
-     "date": "2026-12-04T11:10:54Z",
-     "event": "push"
-    },
-    {
-     "name": "Web smoke test",
+     "name": "Data archive into R2",
      "status": "completed",
      "conclusion": "failure",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47322060279",
-     "date": "2026-12-04T12:08:20Z",
-     "event": "push"
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47435193301",
+     "date": "2026-12-04T22:09:20Z",
+     "event": "schedule"
     },
     {
      "name": "Station health",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47306690960",
-     "date": "2026-12-04T09:28:57Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos from the upload API",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47305205695",
-     "date": "2026-12-04T09:17:59Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47396915753",
+     "date": "2026-12-04T18:23:21Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from Dropbox",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47305159380",
-     "date": "2026-12-04T09:17:41Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47395221922",
+     "date": "2026-12-04T18:12:35Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos from the upload API",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47394813936",
+     "date": "2026-12-04T18:10:19Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from Google Drive",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47302701451",
-     "date": "2026-12-04T09:01:49Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47391604429",
+     "date": "2026-12-04T17:52:13Z",
      "event": "schedule"
+    },
+    {
+     "name": "CodeQL",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47362027720",
+     "date": "2026-12-04T15:15:27Z",
+     "event": "push"
+    },
+    {
+     "name": "Web smoke test",
+     "status": "completed",
+     "conclusion": "failure",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47362028036",
+     "date": "2026-12-04T16:16:30Z",
+     "event": "push"
     },
     {
      "name": "Atlas",
@@ -2383,33 +2391,17 @@
      "event": "schedule"
     },
     {
-     "name": "Data archive into R2",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47154918783",
-     "date": "2026-12-03T16:52:09Z",
-     "event": "schedule"
-    },
-    {
      "name": "Roadmap sync",
      "status": "completed",
      "conclusion": "success",
      "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46825810043",
      "date": "2026-12-02T06:35:31Z",
      "event": "push"
-    },
-    {
-     "name": "db-migrate",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46822613032",
-     "date": "2026-12-02T06:11:17Z",
-     "event": "workflow_dispatch"
     }
    ],
    "version": "20261204b",
    "lastCommit": {
-    "date": "2026-12-04T11:05:53Z"
+    "date": "2026-12-04T15:11:14Z"
    }
   },
   {
@@ -7958,7 +7950,7 @@
      "commit": "28325c4bc9fbe0bdd23e959f6e388952cf46df52",
      "commitDate": "2026-10-25T19:51:36Z"
     },
-    "behind": 10,
+    "behind": 9,
     "commits": [
      {
       "sha": "fd08d16",
@@ -8013,19 +8005,13 @@
       "date": "2026-11-08T03:55:03Z",
       "msg": "Base Stations: a wider window hears weak bursts a little better — say so",
       "url": "https://github.com/cdomotor-g/MegaNet/commit/5de3cff00576084b655af8383bde6492b878cfeb"
-     },
-     {
-      "sha": "ed3ed3b",
-      "date": "2026-11-08T03:06:56Z",
-      "msg": "Decoder: device rates that are not whole multiples of 240k (288k, 300k)",
-      "url": "https://github.com/cdomotor-g/MegaNet/commit/ed3ed3bf4d40c6c4dd4038ef069a04de5fee427c"
      }
     ],
     "files": [
      "docs/base-stations.md",
      "base-stations.js"
     ],
-    "note": "10 upstream changes to watched files since it was last reviewed (2026-10-25)."
+    "note": "9 upstream changes to watched files since it was last reviewed (2026-10-25)."
    }
   },
   {
@@ -8976,7 +8962,7 @@
      "commit": "7309891c638d1050f0163f19dc8284ef7f54a7ca",
      "commitDate": "2026-10-17T09:50:24Z"
     },
-    "behind": 3,
+    "behind": 2,
     "commits": [
      {
       "sha": "c739de4",
@@ -8989,19 +8975,13 @@
       "date": "2026-11-15T19:55:06Z",
       "msg": "ALERT2 plan: hold a loaded scenario's figures to the card's ranges",
       "url": "https://github.com/cdomotor-g/MegaNet/commit/d80155a503fce32a1bf41e946b9d36139e45f856"
-     },
-     {
-      "sha": "ed3ed3b",
-      "date": "2026-11-08T03:06:56Z",
-      "msg": "Decoder: device rates that are not whole multiples of 240k (288k, 300k)",
-      "url": "https://github.com/cdomotor-g/MegaNet/commit/ed3ed3bf4d40c6c4dd4038ef069a04de5fee427c"
      }
     ],
     "files": [
      "alert2-plan.js",
      "alert-dsp.js"
     ],
-    "note": "3 upstream changes to watched files since it was last reviewed (2026-10-17)."
+    "note": "2 upstream changes to watched files since it was last reviewed (2026-10-17)."
    }
   },
   {
@@ -9146,7 +9126,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "27 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
+    "note": "28 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
    }
   },
   {
@@ -9176,7 +9156,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "331 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "332 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
