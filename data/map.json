@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-04T01:15:23.447Z",
- "hash": "20680dd02e7e9355",
+ "generated": "2026-12-04T13:49:38.643Z",
+ "hash": "9adb7376966eec3c",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -1056,12 +1056,24 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-02T15:12:05Z",
+    "pushed": "2026-12-04T11:05:56Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
+    {
+     "sha": "8c00a8a",
+     "date": "2026-12-04T11:05:53Z",
+     "msg": "Serial Monitor: every COM-port session saved as it runs, recovered after a crash, and replayed",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/8c00a8a4e4768982252ff05e0e5f1ab845b42e99"
+    },
+    {
+     "sha": "c739de4",
+     "date": "2026-12-04T05:20:22Z",
+     "msg": "Radio: Enhanced IFLOWS now decodes and sends correctly; pick the send format; hear any format; station clashes settled by distance",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/c739de42681c294bb89529eac73273b40067878a"
+    },
     {
      "sha": "10f4906",
      "date": "2026-12-02T15:12:02Z",
@@ -1121,18 +1133,6 @@
      "date": "2026-12-02T06:06:48Z",
      "msg": "ERT-A2 report: measured and predicted fade margin; Heard again table",
      "url": "https://github.com/cdomotor-g/MegaNet/commit/5c630f299ac1b79678985e59e61ef9ad6add7772"
-    },
-    {
-     "sha": "3abec30",
-     "date": "2026-12-02T05:48:25Z",
-     "msg": "Atlas: Flood-Net caught up with ALERT_SERIAL.md to 2026-12-02 (SQ_DELAY, lead-in rule)",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/3abec309ed1fc24c20cb02d4c4e2f53647d65f21"
-    },
-    {
-     "sha": "4d14000",
-     "date": "2026-12-02T05:48:00Z",
-     "msg": "Serial Monitor: each burst's lead-in, \"cut short\", the frequency in readings and the log, SQ_DELAY",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/4d14000be29f11b8200146867d5176cb269d4435"
     }
    ],
    "issues": [
@@ -2311,6 +2311,54 @@
    "release": null,
    "ci": [
     {
+     "name": "CodeQL",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47322060260",
+     "date": "2026-12-04T11:10:54Z",
+     "event": "push"
+    },
+    {
+     "name": "Web smoke test",
+     "status": "completed",
+     "conclusion": "failure",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47322060279",
+     "date": "2026-12-04T12:08:20Z",
+     "event": "push"
+    },
+    {
+     "name": "Station health",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47306690960",
+     "date": "2026-12-04T09:28:57Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos from the upload API",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47305205695",
+     "date": "2026-12-04T09:17:59Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos from Dropbox",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47305159380",
+     "date": "2026-12-04T09:17:41Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos from Google Drive",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47302701451",
+     "date": "2026-12-04T09:01:49Z",
+     "event": "schedule"
+    },
+    {
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
@@ -2335,60 +2383,12 @@
      "event": "schedule"
     },
     {
-     "name": "Station health",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47166062941",
-     "date": "2026-12-03T17:47:33Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos from Dropbox",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47165266603",
-     "date": "2026-12-03T17:41:35Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos from the upload API",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47163869997",
-     "date": "2026-12-03T17:35:08Z",
-     "event": "schedule"
-    },
-    {
      "name": "Data archive into R2",
      "status": "completed",
      "conclusion": "success",
      "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47154918783",
      "date": "2026-12-03T16:52:09Z",
      "event": "schedule"
-    },
-    {
-     "name": "Field photos from Google Drive",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47153342043",
-     "date": "2026-12-03T16:40:26Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Web smoke test",
-     "status": "completed",
-     "conclusion": "failure",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46911677661",
-     "date": "2026-12-02T16:22:47Z",
-     "event": "push"
-    },
-    {
-     "name": "CodeQL",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46911677740",
-     "date": "2026-12-02T15:18:04Z",
-     "event": "push"
     },
     {
      "name": "Roadmap sync",
@@ -2407,9 +2407,9 @@
      "event": "workflow_dispatch"
     }
    ],
-   "version": "20261202r",
+   "version": "20261204b",
    "lastCommit": {
-    "date": "2026-12-02T15:12:02Z"
+    "date": "2026-12-04T11:05:53Z"
    }
   },
   {
@@ -4286,12 +4286,18 @@
    "gh": {
     "description": "This is a fork of F4HWN firmware https://github.com/armel/uv-k5-firmware-custom by @muzkr and @armel",
     "archived": false,
-    "pushed": "2026-12-02T07:15:51Z",
+    "pushed": "2026-12-04T05:20:38Z",
     "homepage": null,
     "language": "C",
     "url": "https://github.com/cdomotor-g/quansheng_alert_v3"
    },
    "commits": [
+    {
+     "sha": "4e5f324",
+     "date": "2026-12-04T05:20:36Z",
+     "msg": "IFLOWS fixed, a send screen on the handset, and station clashes settled by distance",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/4e5f324622fe961e6fdb4b247b4591cce65128c7"
+    },
     {
      "sha": "64569de",
      "date": "2026-12-02T07:15:46Z",
@@ -4357,12 +4363,6 @@
      "date": "2026-11-20T13:17:58Z",
      "msg": "screens.py: the settings picture with four decimals, as the firmware shows",
      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/e673028f6fae7e3144ccc143c896a794cf0675e8"
-    },
-    {
-     "sha": "3a6b716",
-     "date": "2026-11-20T13:15:03Z",
-     "msg": "ALERT screens: four layouts, a clear newest marker, radio-style settings",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/3a6b7162651de51041be355f453bfc15cc5a97bd"
     }
    ],
    "issues": [],
@@ -4373,22 +4373,22 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/47204295556",
-     "date": "2026-12-03T21:13:47Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/47319621988",
+     "date": "2026-12-04T10:50:31Z",
      "event": "schedule"
     },
     {
      "name": "Build Firmware",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/46831232143",
-     "date": "2026-12-02T07:16:33Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/47273165961",
+     "date": "2026-12-04T05:22:04Z",
      "event": "push"
     }
    ],
    "version": null,
    "lastCommit": {
-    "date": "2026-12-02T07:15:46Z"
+    "date": "2026-12-04T05:20:36Z"
    }
   },
   {
@@ -5067,12 +5067,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-11-30T07:01:21Z",
+    "pushed": "2026-12-04T05:24:06Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL"
    },
    "commits": [
+    {
+     "sha": "2d11b0b",
+     "date": "2026-12-04T05:24:04Z",
+     "msg": "Guide: turn the volume to three-quarters before the census; the four new send rows",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/commit/2d11b0b0cda29a68245ea686e50be53cbeeb31ac"
+    },
     {
      "sha": "5785b13",
      "date": "2026-11-30T07:01:20Z",
@@ -5138,16 +5144,30 @@
      "date": "2026-11-20T13:18:00Z",
      "msg": "Guide: the receiver's new screens, keys and settings order",
      "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/commit/cf0f6231d5d1fcb88bb5c1f28ec92fbe49debfa6"
-    },
-    {
-     "sha": "1e99b45",
-     "date": "2026-11-09T03:25:19Z",
-     "msg": "firmware: refresh (quansheng_alert@a52700f, quansheng_alert_v3@41ed970)",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/commit/1e99b45c6e742cf5be47bc2a2086c1c4f69c4655"
     }
    ],
-   "issues": [],
-   "issueCount": 0,
+   "issues": [
+    {
+     "n": 1,
+     "raw": "[Standalone] [Sonnet5/Med] Upstream moved: quansheng_alert_v3 changed screens",
+     "structure": "standalone",
+     "parent": null,
+     "model": "Sonnet5",
+     "effort": "Med",
+     "human": false,
+     "computer": false,
+     "title": "Upstream moved: quansheng_alert_v3 changed screens",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/issues/1",
+     "updated": "2026-12-04T10:49:58Z",
+     "created": "2026-12-04T10:49:58Z",
+     "comments": 0,
+     "labels": [],
+     "mentions": [
+      "quansheng_alert_v3"
+     ]
+    }
+   ],
+   "issueCount": 1,
    "release": {
     "tag": "release",
     "date": "2026-10-20T01:05:37Z",
@@ -5158,16 +5178,24 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/47204098882",
-     "date": "2026-12-03T21:12:42Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/47319545888",
+     "date": "2026-12-04T10:50:02Z",
      "event": "schedule"
+    },
+    {
+     "name": "Test the site",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/47273585293",
+     "date": "2026-12-04T05:27:54Z",
+     "event": "push"
     },
     {
      "name": "pages build and deployment",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/46370586510",
-     "date": "2026-11-30T07:02:01Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/47273583626",
+     "date": "2026-12-04T05:24:49Z",
      "event": "dynamic"
     },
     {
@@ -5177,19 +5205,11 @@
      "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/46370428724",
      "date": "2026-11-30T07:01:26Z",
      "event": "workflow_dispatch"
-    },
-    {
-     "name": "Test the site",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/46306619148",
-     "date": "2026-11-29T20:30:50Z",
-     "event": "push"
     }
    ],
    "version": null,
    "lastCommit": {
-    "date": "2026-11-30T07:01:20Z"
+    "date": "2026-12-04T05:24:04Z"
    }
   },
   {
@@ -5726,8 +5746,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/47202443922",
-     "date": "2026-12-03T21:03:29Z",
+     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/47318480936",
+     "date": "2026-12-04T10:43:20Z",
      "event": "schedule"
     },
     {
@@ -6236,8 +6256,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/SoRT/actions/runs/47201785865",
-     "date": "2026-12-03T20:59:50Z",
+     "url": "https://github.com/cdomotor-g/SoRT/actions/runs/47317769513",
+     "date": "2026-12-04T10:38:32Z",
      "event": "schedule"
     },
     {
@@ -7455,16 +7475,26 @@
    "entry": "quansheng-serial-protocol",
    "to": "flood-net",
    "drift": {
-    "state": "current",
+    "state": "behind",
     "since": {
      "date": "2026-12-02",
      "commit": "64569ded99270a5b0f18347ac69f606efee0ee79",
      "commitDate": "2026-12-02T07:15:46Z"
     },
-    "behind": 0,
-    "commits": [],
-    "files": [],
-    "note": "Up to date with upstream."
+    "behind": 1,
+    "commits": [
+     {
+      "sha": "4e5f324",
+      "date": "2026-12-04T05:20:36Z",
+      "msg": "IFLOWS fixed, a send screen on the handset, and station clashes settled by distance",
+      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/4e5f324622fe961e6fdb4b247b4591cce65128c7"
+     }
+    ],
+    "files": [
+     "docs/ALERT_SERIAL.md",
+     "tools/alert/gen_stations.py"
+    ],
+    "note": "1 upstream change to watched files since it was last reviewed (2026-12-02)."
    }
   },
   {
@@ -7729,8 +7759,20 @@
      "commit": "ed3ed3bf4d40c6c4dd4038ef069a04de5fee427c",
      "commitDate": "2026-11-08T03:06:56Z"
     },
-    "behind": 14,
+    "behind": 16,
     "commits": [
+     {
+      "sha": "8c00a8a",
+      "date": "2026-12-04T11:05:53Z",
+      "msg": "Serial Monitor: every COM-port session saved as it runs, recovered after a crash, and replayed",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/8c00a8a4e4768982252ff05e0e5f1ab845b42e99"
+     },
+     {
+      "sha": "c739de4",
+      "date": "2026-12-04T05:20:22Z",
+      "msg": "Radio: Enhanced IFLOWS now decodes and sends correctly; pick the send format; hear any format; station clashes settled by distance",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/c739de42681c294bb89529eac73273b40067878a"
+     },
      {
       "sha": "d878463",
       "date": "2026-12-02T06:57:17Z",
@@ -7817,10 +7859,12 @@
      }
     ],
     "files": [
+     "alert-dsp.js",
      "quansheng.js",
-     "alert2.js"
+     "alert2.js",
+     "serial-gps.js"
     ],
-    "note": "14 upstream changes to watched files since ed3ed3b."
+    "note": "16 upstream changes to watched files since ed3ed3b."
    }
   },
   {
@@ -8029,8 +8073,14 @@
      "commit": "c53066ab54b3909d5b90cfcdd0132c5510ec35e7",
      "commitDate": "2026-10-01T00:51:14Z"
     },
-    "behind": 7,
+    "behind": 8,
     "commits": [
+     {
+      "sha": "4e5f324",
+      "date": "2026-12-04T05:20:36Z",
+      "msg": "IFLOWS fixed, a send screen on the handset, and station clashes settled by distance",
+      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/4e5f324622fe961e6fdb4b247b4591cce65128c7"
+     },
      {
       "sha": "000a540",
       "date": "2026-12-02T05:43:54Z",
@@ -8079,7 +8129,7 @@
      "tools/alert/V2_SPEC.md",
      "App/app/alert_console.c"
     ],
-    "note": "7 upstream changes to watched files since it was last reviewed (2026-10-06)."
+    "note": "8 upstream changes to watched files since it was last reviewed (2026-10-06)."
    }
   },
   {
@@ -8217,8 +8267,14 @@
      "commit": "2299acc0c89445ce27d78e1999a0f733d457a63e",
      "commitDate": "2026-10-01T20:05:31Z"
     },
-    "behind": 1,
+    "behind": 2,
     "commits": [
+     {
+      "sha": "c739de4",
+      "date": "2026-12-04T05:20:22Z",
+      "msg": "Radio: Enhanced IFLOWS now decodes and sends correctly; pick the send format; hear any format; station clashes settled by distance",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/c739de42681c294bb89529eac73273b40067878a"
+     },
      {
       "sha": "8f8f983",
       "date": "2026-11-11T00:07:56Z",
@@ -8229,7 +8285,7 @@
     "files": [
      "packets.js"
     ],
-    "note": "1 upstream change to watched files since it was last reviewed (2026-10-01)."
+    "note": "2 upstream changes to watched files since it was last reviewed (2026-10-01)."
    }
   },
   {
@@ -8319,8 +8375,14 @@
      "commit": "2299acc0c89445ce27d78e1999a0f733d457a63e",
      "commitDate": "2026-10-01T20:05:31Z"
     },
-    "behind": 1,
+    "behind": 2,
     "commits": [
+     {
+      "sha": "c739de4",
+      "date": "2026-12-04T05:20:22Z",
+      "msg": "Radio: Enhanced IFLOWS now decodes and sends correctly; pick the send format; hear any format; station clashes settled by distance",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/c739de42681c294bb89529eac73273b40067878a"
+     },
      {
       "sha": "8f8f983",
       "date": "2026-11-11T00:07:56Z",
@@ -8331,7 +8393,7 @@
     "files": [
      "packets.js"
     ],
-    "note": "1 upstream change to watched files since it was last reviewed (2026-10-01)."
+    "note": "2 upstream changes to watched files since it was last reviewed (2026-10-01)."
    }
   },
   {
@@ -8359,8 +8421,14 @@
      "commit": "ad166ca93c17cb5765b17d52a49b1c2c7cc6fb44",
      "commitDate": "2026-10-20T00:11:32Z"
     },
-    "behind": 1,
+    "behind": 2,
     "commits": [
+     {
+      "sha": "4e5f324",
+      "date": "2026-12-04T05:20:36Z",
+      "msg": "IFLOWS fixed, a send screen on the handset, and station clashes settled by distance",
+      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/4e5f324622fe961e6fdb4b247b4591cce65128c7"
+     },
      {
       "sha": "c405c8e",
       "date": "2026-11-29T20:27:18Z",
@@ -8372,7 +8440,7 @@
      "App/app/alert_decode.c",
      "App/app/alert_decode.h"
     ],
-    "note": "1 upstream change to watched files since it was last reviewed (2026-10-20)."
+    "note": "2 upstream changes to watched files since it was last reviewed (2026-10-20)."
    }
   },
   {
@@ -8406,8 +8474,14 @@
      "commit": "e6098b6",
      "commitDate": "2026-11-30T06:07:04Z"
     },
-    "behind": 1,
+    "behind": 2,
     "commits": [
+     {
+      "sha": "4e5f324",
+      "date": "2026-12-04T05:20:36Z",
+      "msg": "IFLOWS fixed, a send screen on the handset, and station clashes settled by distance",
+      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/4e5f324622fe961e6fdb4b247b4591cce65128c7"
+     },
      {
       "sha": "000a540",
       "date": "2026-12-02T05:43:54Z",
@@ -8418,7 +8492,7 @@
     "files": [
      "App"
     ],
-    "note": "1 upstream change to watched files since e6098b6."
+    "note": "2 upstream changes to watched files since e6098b6."
    }
   },
   {
@@ -8468,16 +8542,25 @@
    "entry": "v3-screens",
    "to": "quansheng-all",
    "drift": {
-    "state": "current",
+    "state": "behind",
     "since": {
      "date": "2026-11-27",
      "commit": "6125e8dab539c7e0d0570cfcc75e115d5382d1dc",
      "commitDate": "2026-11-27T05:41:19Z"
     },
-    "behind": 0,
-    "commits": [],
-    "files": [],
-    "note": "7 newer commits upstream since it was last reviewed (2026-11-27), none to watched files."
+    "behind": 1,
+    "commits": [
+     {
+      "sha": "4e5f324",
+      "date": "2026-12-04T05:20:36Z",
+      "msg": "IFLOWS fixed, a send screen on the handset, and station clashes settled by distance",
+      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/4e5f324622fe961e6fdb4b247b4591cce65128c7"
+     }
+    ],
+    "files": [
+     "tools/alert/screens"
+    ],
+    "note": "1 upstream change to watched files since it was last reviewed (2026-11-27)."
    }
   },
   {
@@ -8508,8 +8591,14 @@
      "commit": "ad166ca93c17cb5765b17d52a49b1c2c7cc6fb44",
      "commitDate": "2026-10-20T00:11:32Z"
     },
-    "behind": 8,
+    "behind": 9,
     "commits": [
+     {
+      "sha": "4e5f324",
+      "date": "2026-12-04T05:20:36Z",
+      "msg": "IFLOWS fixed, a send screen on the handset, and station clashes settled by distance",
+      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/4e5f324622fe961e6fdb4b247b4591cce65128c7"
+     },
      {
       "sha": "000a540",
       "date": "2026-12-02T05:43:54Z",
@@ -8566,7 +8655,7 @@
      "App/app/alert_ui.c",
      "App/app/alert.c"
     ],
-    "note": "8 upstream changes to watched files since it was last reviewed (2026-10-20)."
+    "note": "9 upstream changes to watched files since it was last reviewed (2026-10-20)."
    }
   },
   {
@@ -8688,8 +8777,14 @@
      "commit": "fdd3a6add695cf75fcafb145f697967cc75ecec0",
      "commitDate": "2026-10-13T05:13:30Z"
     },
-    "behind": 6,
+    "behind": 7,
     "commits": [
+     {
+      "sha": "4e5f324",
+      "date": "2026-12-04T05:20:36Z",
+      "msg": "IFLOWS fixed, a send screen on the handset, and station clashes settled by distance",
+      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/4e5f324622fe961e6fdb4b247b4591cce65128c7"
+     },
      {
       "sha": "000a540",
       "date": "2026-12-02T05:43:54Z",
@@ -8731,7 +8826,7 @@
      "README.md",
      "docs/ALERT_SERIAL.md"
     ],
-    "note": "6 upstream changes to watched files since it was last reviewed (2026-10-17)."
+    "note": "7 upstream changes to watched files since it was last reviewed (2026-10-17)."
    }
   },
   {
@@ -8881,8 +8976,14 @@
      "commit": "7309891c638d1050f0163f19dc8284ef7f54a7ca",
      "commitDate": "2026-10-17T09:50:24Z"
     },
-    "behind": 2,
+    "behind": 3,
     "commits": [
+     {
+      "sha": "c739de4",
+      "date": "2026-12-04T05:20:22Z",
+      "msg": "Radio: Enhanced IFLOWS now decodes and sends correctly; pick the send format; hear any format; station clashes settled by distance",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/c739de42681c294bb89529eac73273b40067878a"
+     },
      {
       "sha": "d80155a",
       "date": "2026-11-15T19:55:06Z",
@@ -8900,7 +9001,7 @@
      "alert2-plan.js",
      "alert-dsp.js"
     ],
-    "note": "2 upstream changes to watched files since it was last reviewed (2026-10-17)."
+    "note": "3 upstream changes to watched files since it was last reviewed (2026-10-17)."
    }
   },
   {
@@ -9045,7 +9146,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "25 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
+    "note": "27 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
    }
   },
   {
@@ -9075,7 +9176,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "329 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "331 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
@@ -9268,6 +9369,13 @@
    "n": 1,
    "title": "Take MegaNet's ALERT2 field fix — stop dropping ALERT2 self-reports on the Pi",
    "url": "https://github.com/cdomotor-g/RPi_ALERT/issues/1"
+  },
+  {
+   "in": "quansheng-all",
+   "about": "quansheng-v3",
+   "n": 1,
+   "title": "Upstream moved: quansheng_alert_v3 changed screens",
+   "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/issues/1"
   }
  ],
  "asks": [
