@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-02T21:45:15.330Z",
- "hash": "7809d550c56ef554",
+ "generated": "2026-12-04T01:15:23.447Z",
+ "hash": "20680dd02e7e9355",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -2311,36 +2311,68 @@
    "release": null,
    "ci": [
     {
-     "name": "Field photos from the upload API",
+     "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46919681488",
-     "date": "2026-12-02T15:51:31Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47194326771",
+     "date": "2026-12-03T20:18:01Z",
      "event": "schedule"
     },
     {
-     "name": "Field photos from Dropbox",
+     "name": "Fade margin re-sweep",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46918696898",
-     "date": "2026-12-02T15:46:39Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47172380168",
+     "date": "2026-12-03T18:20:41Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos into R2",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47170379304",
+     "date": "2026-12-03T18:08:47Z",
      "event": "schedule"
     },
     {
      "name": "Station health",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46917883553",
-     "date": "2026-12-02T15:44:17Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47166062941",
+     "date": "2026-12-03T17:47:33Z",
      "event": "schedule"
     },
     {
-     "name": "CodeQL",
+     "name": "Field photos from Dropbox",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46911677740",
-     "date": "2026-12-02T15:18:04Z",
-     "event": "push"
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47165266603",
+     "date": "2026-12-03T17:41:35Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos from the upload API",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47163869997",
+     "date": "2026-12-03T17:35:08Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Data archive into R2",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47154918783",
+     "date": "2026-12-03T16:52:09Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos from Google Drive",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47153342043",
+     "date": "2026-12-03T16:40:26Z",
+     "event": "schedule"
     },
     {
      "name": "Web smoke test",
@@ -2351,12 +2383,12 @@
      "event": "push"
     },
     {
-     "name": "Field photos from Google Drive",
+     "name": "CodeQL",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46899561419",
-     "date": "2026-12-02T14:10:41Z",
-     "event": "schedule"
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46911677740",
+     "date": "2026-12-02T15:18:04Z",
+     "event": "push"
     },
     {
      "name": "Roadmap sync",
@@ -2364,14 +2396,6 @@
      "conclusion": "success",
      "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46825810043",
      "date": "2026-12-02T06:35:31Z",
-     "event": "push"
-    },
-    {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/46825810597",
-     "date": "2026-12-02T06:35:43Z",
      "event": "push"
     },
     {
@@ -3169,7 +3193,7 @@
      "computer": false,
      "title": "Upstream moved: MegaNet changed quansheng.js, alert2.js",
      "url": "https://github.com/cdomotor-g/RPi_ALERT/issues/4",
-     "updated": "2026-11-30T20:42:22Z",
+     "updated": "2026-12-03T20:43:39Z",
      "created": "2026-11-21T20:41:57Z",
      "comments": 0,
      "labels": [],
@@ -3227,8 +3251,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/46741201593",
-     "date": "2026-12-01T20:45:33Z",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/47198945806",
+     "date": "2026-12-03T20:43:43Z",
      "event": "schedule"
     },
     {
@@ -3957,7 +3981,7 @@
      "status": "completed",
      "conclusion": "success",
      "url": "https://github.com/cdomotor-g/ALERT1v3/actions/runs/25589266423",
-     "date": "2026-05-09T02:33:48Z",
+     "date": "2026-12-03T04:51:03Z",
      "event": "push"
     }
    ],
@@ -4346,19 +4370,19 @@
    "release": null,
    "ci": [
     {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/47204295556",
+     "date": "2026-12-03T21:13:47Z",
+     "event": "schedule"
+    },
+    {
      "name": "Build Firmware",
      "status": "completed",
      "conclusion": "success",
      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/46831232143",
      "date": "2026-12-02T07:16:33Z",
-     "event": "push"
-    },
-    {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/46819820923",
-     "date": "2026-12-02T05:48:54Z",
      "event": "push"
     }
    ],
@@ -5134,8 +5158,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/46753355529",
-     "date": "2026-12-01T21:51:07Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/47204098882",
+     "date": "2026-12-03T21:12:42Z",
      "event": "schedule"
     },
     {
@@ -5702,8 +5726,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/46750371437",
-     "date": "2026-12-01T21:35:07Z",
+     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/47202443922",
+     "date": "2026-12-03T21:03:29Z",
      "event": "schedule"
     },
     {
@@ -5781,15 +5805,16 @@
     },
     "status": {
      "phase": "live",
-     "updated": "2026-11-30",
-     "summary": "v2 is the Scope Builder since 4 Nov 2026 (/SoRT/ opens /SoRT/v2/; v1 kept at /SoRT/v1/): Flood-Net station lookup with corrections of its particulars for the Word tables, ACMA licences, and the radio path to base with fresh fade margins; the map beside the questions (each pane scrolling on its own) with survey marks and the bridges on it (BR1…, each with who manages it and who to call, tabled in Word), its key under the map in the picture; sessions shared with the whole forum by themselves through Flood-Net's server (no Share button; a forum passphrase, no accounts or tokens), an in-page question editor, a Help guide, the local TBM as a desktop task, and follow-ups handed to Flood-Net's teams as tasks, and on the Water Level table a corrosion category for the infrastructure options (OTE’s three AS 4312 groupings, with the standard’s own table shown beside them), suggested from the site’s distance to the sea on QSpatial’s coastline, and an acid sulfate soil flag (Queensland’s soil maps at the site) that asks the contractor for testing. Since 9 Nov 2026: shared sessions save again (Cloudflare's weak version tags had been refusing every save after a read), pictures pasted into a question go into Word and are shared, a long relocation gets a close-up of each end beside the map and in Word, the road reserve draws out to 1:100,000, rainfall tables have no survey marks, 'N to confirm' lists what to check, and the Sessions window is Sessions Management, where a session can be deleted (Delete, then Confirm delete) — from this browser and, if shared, from the forum's shared sessions for everyone. Since 10 Nov 2026: Sessions Management has two tabs with counts (in this browser / saved to the forum) and a tidy-up of the browser's list; the map mends itself when the imagery comes up grey, goes full screen, and takes the current and new orifice run as drawn lines; the Word preview's rows are clickable (each goes to its question); TX power comes from Flood-Net's radio set-up to be checked. Since 25 Nov 2026: several people can work in one session at once, each on their own computer — each sees the others' answers within about ten seconds and who is in which question, and a question somebody is in is greyed for the others (a soft lock, with Take over); a save that finds another computer saved first merges question by question instead of writing over it. It uses Flood-Net's store as it is (a small who-is-where file per session).",
+     "updated": "2026-12-03",
+     "summary": "v2 is the Scope Builder since 4 Nov 2026 (/SoRT/ opens /SoRT/v2/; v1 kept at /SoRT/v1/): Flood-Net station lookup with corrections of its particulars for the Word tables, ACMA licences, and the radio path to base with fresh fade margins; the map beside the questions (each pane scrolling on its own) with survey marks and the bridges on it (BR1…, each with who manages it and who to call, tabled in Word), its key under the map in the picture; sessions shared with the whole forum by themselves through Flood-Net's server (no Share button; a forum passphrase, no accounts or tokens), an in-page question editor, a Help guide, the local TBM as a desktop task, and follow-ups handed to Flood-Net's teams as tasks, and on the Water Level table a corrosion category for the infrastructure options (OTE’s three AS 4312 groupings, with the standard’s own table shown beside them), suggested from the site’s distance to the sea on QSpatial’s coastline, and an acid sulfate soil flag (Queensland’s soil maps at the site) that asks the contractor for testing. Since 9 Nov 2026: shared sessions save again (Cloudflare's weak version tags had been refusing every save after a read), pictures pasted into a question go into Word and are shared, a long relocation gets a close-up of each end beside the map and in Word, the road reserve draws out to 1:100,000, rainfall tables have no survey marks, 'N to confirm' lists what to check, and the Sessions window is Sessions Management, where a session can be deleted (Delete, then Confirm delete) — from this browser and, if shared, from the forum's shared sessions for everyone. Since 10 Nov 2026: Sessions Management has two tabs with counts (in this browser / saved to the forum) and a tidy-up of the browser's list; the map mends itself when the imagery comes up grey, goes full screen, and takes the current and new orifice run as drawn lines; the Word preview's rows are clickable (each goes to its question); TX power comes from Flood-Net's radio set-up to be checked. Since 25 Nov 2026: several people can work in one session at once, each on their own computer — each sees the others' answers within about ten seconds and who is in which question, and a question somebody is in is greyed for the others (a soft lock, with Take over); a save that finds another computer saved first merges question by question instead of writing over it. It uses Flood-Net's store as it is (a small who-is-where file per session). Since 3 Dec 2026: the map and its suggestions work across Australia — New South Wales has its own imagery, contours, cadastre, rail, SCIMS survey marks, bridges with who manages them (Transport for NSW or the council), coastline and acid sulfate soil maps, like Queensland; any other state gets world imagery and place names and says which layers it lacks (js/regions.js holds each state's services in one table).",
      "now": [
       "v2 at real forums as the default; v1 kept at /SoRT/v1/ in case"
      ],
      "next": [
       "Several people in one session: try it at a real forum with two or three computers, and watch Flood-Net's 120-requests-a-minute brake for an office",
       "Playbook: push the five seeded stations once the private repo exists; import more Word reports in batches",
-      "Corrosion guide: OTE to confirm that its surf 1–10 km band (C4, where AS 4312 Table 4.1 gives C3) is deliberate; the guide shows both tables and the six bands where OTE is stricter"
+      "Corrosion guide: OTE to confirm that its surf 1–10 km band (C4, where AS 4312 Table 4.1 gives C3) is deliberate; the guide shows both tables and the six bands where OTE is stricter",
+      "Other states' map layers (Victoria, SA, WA, Tasmania, NT, ACT): fill in their entries in v2/js/regions.js — cadastre and imagery first"
      ],
      "later": [
       "A Dataverse import keyed on v2's permanent question and option codes (v2/playbook/export_tables.mjs writes the tables)"
@@ -6124,12 +6149,30 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-11-30T06:10:43Z",
+    "pushed": "2026-12-03T09:38:05Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/SoRT"
    },
    "commits": [
+    {
+     "sha": "e138ddf",
+     "date": "2026-12-03T09:38:03Z",
+     "msg": "Map: South Australia's contours, property boundaries and rail (Location SA open services); Victoria and SA end-to-end tests",
+     "url": "https://github.com/cdomotor-g/SoRT/commit/e138ddf2a1c2083b930a24c37313698431fde95a"
+    },
+    {
+     "sha": "6795e0b",
+     "date": "2026-12-03T09:27:16Z",
+     "msg": "Map: Victoria's property boundaries, contours, rail, survey marks and road bridges (Vicmap open data)",
+     "url": "https://github.com/cdomotor-g/SoRT/commit/6795e0b3bb424303897f53df54ab7839315f983a"
+    },
+    {
+     "sha": "013966c",
+     "date": "2026-12-03T07:04:39Z",
+     "msg": "Map works across Australia: NSW layers, and any state found by its outline",
+     "url": "https://github.com/cdomotor-g/SoRT/commit/013966c2b9aba517d8c2dbfe118ec2393812b1ba"
+    },
     {
      "sha": "3755ba9",
      "date": "2026-11-30T06:10:41Z",
@@ -6183,24 +6226,6 @@
      "date": "2026-11-24T23:26:10Z",
      "msg": "Water level sensors: Amazon bubbler takes BU07 only, HS40 defaults to GCO",
      "url": "https://github.com/cdomotor-g/SoRT/commit/91d91edc9eb126545fa9c79fc7aaa7961f374864"
-    },
-    {
-     "sha": "6699b55",
-     "date": "2026-11-20T05:57:33Z",
-     "msg": "Sensor range options now follow the sensor chosen (HS40, bubbler, Vega C23)",
-     "url": "https://github.com/cdomotor-g/SoRT/commit/6699b5571277480737a8366b6e0a9d4670b349d5"
-    },
-    {
-     "sha": "0753b4c",
-     "date": "2026-11-20T05:19:59Z",
-     "msg": "Add Gauge zero (AHD) question, filled from Flood-Net where it holds the figure",
-     "url": "https://github.com/cdomotor-g/SoRT/commit/0753b4cc2428e5a459f3a65bd571e723535e32ba"
-    },
-    {
-     "sha": "10a4ee8",
-     "date": "2026-11-17T03:25:29Z",
-     "msg": "v2: 'Same as last forum' no longer picks up attendees from other chairs' sessions",
-     "url": "https://github.com/cdomotor-g/SoRT/commit/10a4ee8c962771b2e87ba3b3e99d5a1cc4c6dc5e"
     }
    ],
    "issues": [],
@@ -6211,22 +6236,22 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/SoRT/actions/runs/46747881521",
-     "date": "2026-12-01T21:21:47Z",
+     "url": "https://github.com/cdomotor-g/SoRT/actions/runs/47201785865",
+     "date": "2026-12-03T20:59:50Z",
      "event": "schedule"
     },
     {
      "name": "pages build and deployment",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/SoRT/actions/runs/46364513708",
-     "date": "2026-11-30T06:11:25Z",
+     "url": "https://github.com/cdomotor-g/SoRT/actions/runs/47077966979",
+     "date": "2026-12-03T09:38:49Z",
      "event": "dynamic"
     }
    ],
    "version": null,
    "lastCommit": {
-    "date": "2026-11-30T06:10:41Z"
+    "date": "2026-12-03T09:38:03Z"
    }
   },
   {
@@ -7597,16 +7622,25 @@
    "entry": "sort-corrosion",
    "to": "flood-net",
    "drift": {
-    "state": "current",
+    "state": "behind",
     "since": {
      "date": "2026-11-05",
      "commit": "c05370e82e8b2e1bdaf33eca59696d2bca3297ef",
      "commitDate": "2026-11-05T06:58:30Z"
     },
-    "behind": 0,
-    "commits": [],
-    "files": [],
-    "note": "34 newer commits upstream since it was last reviewed (2026-11-05), none to watched files."
+    "behind": 1,
+    "commits": [
+     {
+      "sha": "013966c",
+      "date": "2026-12-03T07:04:39Z",
+      "msg": "Map works across Australia: NSW layers, and any state found by its outline",
+      "url": "https://github.com/cdomotor-g/SoRT/commit/013966c2b9aba517d8c2dbfe118ec2393812b1ba"
+     }
+    ],
+    "files": [
+     "v2/tools/build-surf-coast.mjs"
+    ],
+    "note": "1 upstream change to watched files since it was last reviewed (2026-11-05)."
    }
   },
   {
