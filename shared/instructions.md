@@ -1,25 +1,29 @@
 # Shared instructions — every one of cdomotor-g's repositories
 
-These hold in every repository I own. They live in one file in the Atlas
-(<https://github.com/cdomotor-g/atlas/blob/main/shared/instructions.md>) and are loaded when a
-session starts. Where a repository's own `CLAUDE.md` says something different, the
-repository's file wins.
+These hold in every repository I own, and are loaded when a session starts. Where a repository's
+own `CLAUDE.md` says something different, the repository's file wins.
+
+## Name every chat — first thing, every chat
+Every chat, whether I start it or it is a hand-over, gets a code in its name before anything else you do:
+- Name it `H-xxxxxx · repo · short title` (repo: `game1`, `meganet`) with `set_session_title`. No such tool: state the name in your first line.
+- xxxxxx is the first six characters of the SHA-1 of my first message, computed, never guessed: `printf %s "$TEXT" | sha1sum | cut -c1-6`.
+- A chat started from a hand-over keeps its chain's code, `H-xxxxxx-n`, n one more than the last (-1, -2, -3). Handing over to several chats at once nests under this chat's code (`-2.1`, `-2.2`; their next ones `-2.1.1`).
 
 ## Pushing
 - Push straight to `main` after a patch, without asking: `git pull --rebase origin main` first (other sessions and workflows commit to `main` too), then push. No pull requests, and no branches unless I ask.
 - Run the repository's own checks first.
-- **Work on `main` from the start.** If the session put you on a `claude/…` branch, switch before your first commit: `git fetch origin main && git checkout -B main origin/main`, (else a check nudges every reply). If you end up on one anyway, after pushing run `git branch -u origin/main`. When an automatic check nudges and nothing needs doing, answer in one line: no run summary.
+- **Work on `main` from the start.** If the session put you on a `claude/…` branch, switch before your first commit: `git fetch origin main && git checkout -B main origin/main`,. If you end up on one anyway, after pushing run `git branch -u origin/main`. When a check nudges and nothing needs doing, answer in one line, no run summary.
 
 ## Plain words
 - I'm not a software engineer. In anything a person reads (page, message, doc, issue, commit message, report) prefer the everyday word.
-- On a page, give a word that means something particular there its meaning on hover (`title`), and list the meanings where a finger can read them too (a key, or a *what the words mean* fold).
+- On a page, give a special word its meaning on hover (`title`) and in a key or *what the words mean* fold, where a finger can read it.
 
 ## Private data and names
 - Nothing private goes in a public repository (files, issues, commits): no landholder names or contact details, no site codes (gate, padlock, logger or key codes), no passwords, keys or tokens, nothing copied from a private repository.
 - The Flood-Net app is **Flood-Net** in anything a person reads; its repository is `cdomotor-g/MegaNet`.
 
 ## Mock-ups
-- Show mock-ups in the chat (an image as a file, an interactive one as a page I can open), not the repository. Commit only once I approve.
+- Show mock-ups in the chat (an image, or a page I can open), not the repository. Commit only once I approve.
 
 ## Who clears what
 - `human` (and **Y** in the run summary) only for what needs my hands, money or say: hardware, a site, an order, a decision.
@@ -110,5 +114,5 @@ When you finish a piece of work, end your reply with this report, filled in. A s
 ## Hand-over — when a new chat is cheaper
 After the last section, judge whether a fresh chat would cost less than carrying on. Signs: work pushed and the next job differs; many files or long outputs read; many turns; past about 200,000 tokens. If not, add nothing.
 If so, add a final `## 🔁 Hand-over` (nothing after it): one line on why, then one code block I can tap and copy, a whole prompt for a new agent: the goal; where things stand (what's pushed, with links); next steps; files to read first; rules that matter; and **Settled / Open**. Each open question lists its options with my likely answer pre-ticked, like `Q1: Q1.2 (recommended)`. Tell the new agent to treat ticked answers as mine, ask only what is blank, and size the job first. If an answer changes the plan much, ask first and hand over next reply.
-- **Chat code.** Name every chat `H-xxxxxx · repo · short title` (repo: `game1`, `meganet`) with `set_session_title` (no such tool: state the code first). xxxxxx is the first six characters of the SHA-1 of my first message (`printf %s "$TEXT" | sha1sum | cut -c1-6`) — computed. A hand-over keeps its chain's hash: its chat is `H-xxxxxx-n`, n one more than the last (-1, -2, -3), and the prompt's first line is `Hand-over H-xxxxxx-n`. Handing over to several chats at once nests under this chat's code (`-2.1`, `-2.2`; their next ones `-2.1.1`). A chat started from a hand-over uses the code in it.
+- **Chat code.** The prompt's first line is `Hand-over H-xxxxxx-n` (see *Name every chat*).
 - **Where the work is.** If the repository has a `ROADMAP.md`, the prompt says "step N of M", every step in one line, which step this run moved, which is next.
