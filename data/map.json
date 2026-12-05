@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-05T18:11:43.419Z",
- "hash": "50b140b86f4abbd4",
+ "generated": "2026-12-05T20:07:31.974Z",
+ "hash": "d73c5aa711f96d5a",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -2311,6 +2311,14 @@
    "release": null,
    "ci": [
     {
+     "name": "Station health",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47553547960",
+     "date": "2026-12-05T18:26:49Z",
+     "event": "schedule"
+    },
+    {
      "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
@@ -2332,14 +2340,6 @@
      "conclusion": "success",
      "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47547927954",
      "date": "2026-12-05T17:27:23Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Station health",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47504432507",
-     "date": "2026-12-05T09:30:35Z",
      "event": "schedule"
     },
     {
