@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-05T08:03:30.068Z",
- "hash": "e2edf9be0a869aee",
+ "generated": "2026-12-05T18:11:43.419Z",
+ "hash": "50b140b86f4abbd4",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -1168,9 +1168,9 @@
      "computer": false,
      "title": "CI doctor: Data archive into R2 — the reading_raw \"days due\" question times out",
      "url": "https://github.com/cdomotor-g/MegaNet/issues/303",
-     "updated": "2026-12-01T15:10:27Z",
+     "updated": "2026-12-05T15:09:39Z",
      "created": "2026-11-29T15:10:42Z",
-     "comments": 2,
+     "comments": 3,
      "labels": [],
      "mentions": [
       "meganet"
@@ -2311,43 +2311,43 @@
    "release": null,
    "ci": [
     {
-     "name": "Atlas",
+     "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47465183503",
-     "date": "2026-12-05T02:03:47Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Station health",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47459643232",
-     "date": "2026-12-05T01:13:06Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47550592612",
+     "date": "2026-12-05T17:55:10Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from Dropbox",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47458035472",
-     "date": "2026-12-05T00:57:12Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos from the upload API",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47457944295",
-     "date": "2026-12-05T00:56:24Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47548971860",
+     "date": "2026-12-05T17:38:07Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from Google Drive",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47457249891",
-     "date": "2026-12-05T00:50:31Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47547927954",
+     "date": "2026-12-05T17:27:23Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Station health",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47504432507",
+     "date": "2026-12-05T09:30:35Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47465183503",
+     "date": "2026-12-05T02:03:47Z",
      "event": "schedule"
     },
     {
