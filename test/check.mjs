@@ -10,6 +10,7 @@ import { execFileSync } from 'node:child_process';
 import { createRequire } from 'node:module';
 import { ROOT, validate, crossCheck, parseTitle, watchMatches, blockerMark, triageMark, linkFor } from '../tools/lib.mjs';
 import { section, apply, settings, hook, FILES, RAW, LIMIT } from '../tools/shared.mjs';
+import { code as chatCode, firstUser, named, lastAssistant } from '../shared/chatcode.mjs';
 import { brief, waiting, datesIn, startHere } from '../tools/brief.mjs';
 
 const fails = [];
@@ -48,7 +49,7 @@ for (const f of existsSync(join(ROOT, 'data/fallback')) ? readdirSync(join(ROOT,
   check(ids.has(m.id), `fallback ${f}: ${m.id} is not in the registry`);
 }
 
-for (const f of ['assets/atlas.js', 'assets/triage.js', 'tools/lib.mjs', 'tools/collect.mjs', 'tools/drift.mjs', 'tools/build-standalone.mjs', 'tools/shared.mjs', 'tools/brief.mjs', 'tools/usage/snapshot.js']) {
+for (const f of ['assets/atlas.js', 'assets/triage.js', 'tools/lib.mjs', 'tools/collect.mjs', 'tools/drift.mjs', 'tools/build-standalone.mjs', 'tools/shared.mjs', 'shared/chatcode.mjs', 'tools/brief.mjs', 'tools/usage/snapshot.js']) {
   try { execFileSync(process.execPath, ['--check', join(ROOT, f)], { stdio: 'pipe' }); }
   catch (e) { fails.push(`${f}: ${e.stderr.toString().split('\n').slice(0, 4).join(' ')}`); }
 }
@@ -157,6 +158,11 @@ check(blockerMark('See the Atlas blocker: rpi-alert/x in the notes') === null, '
   check(m.permissions.allow[0] === 'x' && m.hooks.SessionStart.length === 2 && m.hooks.SessionStart[0].hooks[0].command === 'echo hi'
     && m.hooks.SessionStart[1].hooks.length === 2 && settings(merged, true) === merged, 'shared: settings keep their own hooks and permissions, and the shared hooks go in once');
   check(JSON.parse(settings(merged, false)).hooks.SessionStart[1].hooks.length === 1, 'shared: a repository off the Atlas loads only instructions.md');
+  // The chat-code hooks: every chat is named H-xxxxxx · repo · title.
+  check(['UserPromptSubmit', 'Stop'].every(e => JSON.parse(settings(theirs, false)).hooks[e].length === 1 && settings(merged, true) === merged), 'shared: the chat-code hooks go in once, for a prompt and for a stop');
+  check(chatCode('hello game') === 'H-709c5d' && chatCode('Hand-over H-b2d7f2-2.1\nGoal') === 'H-b2d7f2-2.1' && chatCode('Hand-over H-b2d7f2\nx') === 'H-b2d7f2', 'chatcode: the code is the SHA-1 start of the first message, or the one in a hand-over\'s first line');
+  const tr = [{ type: 'user', isMeta: true, message: { role: 'user', content: 'meta' } }, { type: 'user', message: { role: 'user', content: [{ type: 'text', text: 'first' }] } }, { type: 'assistant', message: { content: [{ type: 'text', text: 'hi H-1' }] } }].map(e => JSON.stringify(e)).join('\n');
+  check(firstUser(tr) === 'first' && lastAssistant(tr) === 'hi H-1' && !named(tr) && named(tr + '\n' + JSON.stringify({ type: 'assistant', message: { content: [{ type: 'tool_use', name: 'mcp__x__set_session_title' }] } })), 'chatcode: reads the first message, the last reply, and whether the chat was named');
 }
 
 // The weekday brief (tools/brief.mjs): dates read from words, a closed issue and agent work left

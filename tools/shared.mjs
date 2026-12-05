@@ -10,14 +10,15 @@
 //     section; failing those, it goes at the end.
 //   - .claude/settings.json gets the start-up hooks (SessionStart) that download
 //     shared/instructions.md, and shared/on-the-atlas.md where the folder has an atlas.json,
-//     into every session. Its other settings are kept.
+//     into every session, and the chat-code hooks (UserPromptSubmit, Stop) that run
+//     shared/chatcode.mjs so every chat is named. Its other settings are kept.
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
 export const RAW = 'https://raw.githubusercontent.com/cdomotor-g/atlas/main/shared/';
 export const PAGE = 'https://github.com/cdomotor-g/atlas/blob/main/shared/';
-export const FILES = { all: 'instructions.md', atlas: 'on-the-atlas.md' };
+export const FILES = { all: 'instructions.md', atlas: 'on-the-atlas.md', chat: 'chatcode.mjs' };
 export const LIMIT = 9500; // a hook's output past 10,000 characters reaches the agent only as a preview
 export const START = '<!-- shared:start';
 export const END = '<!-- shared:end -->';
@@ -46,15 +47,31 @@ export function hook(file) {
   };
 }
 
-/** settings.json text with the shared hooks in, last among the SessionStart groups; other settings kept. */
+/** A hook that downloads shared/chatcode.mjs and runs it (mode: prompt or stop); it never fails the chat. */
+export function chatHook(mode) {
+  return {
+    type: 'command',
+    timeout: 15,
+    command: `d=$(mktemp -d) && curl -fsS --max-time 10 ${RAW}${FILES.chat} -o "$d/c.mjs" && node "$d/c.mjs" ${mode}; rm -rf "$d"; exit 0`,
+  };
+}
+
+/** The event's groups with every shared hook taken out (the repository's own kept), then ours added last. */
+function withShared(groups, hooks) {
+  const kept = (groups || [])
+    .map(g => ({ ...g, hooks: (g.hooks || []).filter(h => !String(h.command || '').includes(RAW)) }))
+    .filter(g => g.hooks.length);
+  kept.push({ hooks });
+  return kept;
+}
+
+/** settings.json text with the shared hooks in, last among each event's groups; other settings kept. */
 export function settings(text, onAtlas) {
   const s = text && text.trim() ? JSON.parse(text) : {};
   s.hooks = s.hooks || {};
-  const groups = (s.hooks.SessionStart || [])
-    .map(g => ({ ...g, hooks: (g.hooks || []).filter(h => !String(h.command || '').includes(RAW)) }))
-    .filter(g => g.hooks.length);
-  groups.push({ hooks: [hook(FILES.all), ...(onAtlas ? [hook(FILES.atlas)] : [])] });
-  s.hooks.SessionStart = groups;
+  s.hooks.SessionStart = withShared(s.hooks.SessionStart, [hook(FILES.all), ...(onAtlas ? [hook(FILES.atlas)] : [])]);
+  s.hooks.UserPromptSubmit = withShared(s.hooks.UserPromptSubmit, [chatHook('prompt')]);
+  s.hooks.Stop = withShared(s.hooks.Stop, [chatHook('stop')]);
   return JSON.stringify(s, null, 2) + '\n';
 }
 

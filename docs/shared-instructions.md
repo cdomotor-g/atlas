@@ -24,7 +24,14 @@ repository's file wins, so what is particular to one repository stays in that re
    are not in front of the agent. That covers the sessions where the hook doesn't run: a cloud
    session with several repositories attached (their own hooks don't apply there), Windows
    without Git Bash, no internet, or an agent that isn't Claude Code.
-3. **Your Claude settings.** Chats outside the repositories (claude.ai, Dispatch) read neither,
+3. **The chat-code hooks.** The rule *Name every chat* is only words, and an agent can skip
+   words. So `.claude/settings.json` also has two hooks that run `shared/chatcode.mjs`
+   (downloaded each time, like the instructions): one when you send a message, which works out
+   the chat's code (the SHA-1 start of its first message, or the code in a hand-over's first
+   line) and tells the agent the exact name to give; one when the agent finishes, which sends it
+   back once, if the chat still has no name. Neither ever blocks you: if anything goes wrong
+   they say nothing. They need `node` and `curl` where the session runs.
+4. **Your Claude settings.** Chats outside the repositories (claude.ai, Dispatch) read neither,
    so a short version of the run summary sits in the owner's Claude settings (below).
 
 Why not a copy in each repository: a copy has to be copied out to every repository after each
