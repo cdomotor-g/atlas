@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06T07:49:58.699Z",
- "hash": "61e5a5564b6e4e82",
+ "generated": "2026-12-06T18:00:45.627Z",
+ "hash": "0a2d5e34f319d11e",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -1056,12 +1056,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-05T20:12:20Z",
+    "pushed": "2026-12-06T16:32:19Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
+    {
+     "sha": "4496151",
+     "date": "2026-12-06T16:32:17Z",
+     "msg": "CI doctor: 3-D view, Digital Twin, Flood water — the map's control bar sat over the twin's compass and water track, and three test steps rea",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/4496151735eaf3bf04aa9a5e0e4f69d6fb00c709"
+    },
     {
      "sha": "5c2daf3",
      "date": "2026-12-05T20:12:17Z",
@@ -1127,12 +1133,6 @@
      "date": "2026-12-02T06:35:09Z",
      "msg": "Licensing: ACMA confirms 30 km is a hard limit — a station beyond it needs its own licence (#286)",
      "url": "https://github.com/cdomotor-g/MegaNet/commit/5b542994850061815a42b4f1a7dec31f667c7286"
-    },
-    {
-     "sha": "39066a0",
-     "date": "2026-12-02T06:10:32Z",
-     "msg": "Bump version stamp to 20261202l",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/39066a0cc837b5a1f8ba2a20f8ec7a0d85f1c7ec"
     }
    ],
    "issues": [
@@ -2311,27 +2311,51 @@
    "release": null,
    "ci": [
     {
+     "name": "Station health",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47678570581",
+     "date": "2026-12-06T17:22:18Z",
+     "event": "schedule"
+    },
+    {
+     "name": "CodeQL",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47673646770",
+     "date": "2026-12-06T16:37:02Z",
+     "event": "push"
+    },
+    {
+     "name": "Web smoke test",
+     "status": "completed",
+     "conclusion": "failure",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47673646757",
+     "date": "2026-12-06T17:54:36Z",
+     "event": "push"
+    },
+    {
      "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47607739720",
-     "date": "2026-12-06T04:20:43Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47656747348",
+     "date": "2026-12-06T13:44:45Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from Google Drive",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47607231353",
-     "date": "2026-12-06T04:14:46Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47656237036",
+     "date": "2026-12-06T13:39:27Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from Dropbox",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47606809865",
-     "date": "2026-12-06T04:09:43Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47654594474",
+     "date": "2026-12-06T13:22:33Z",
      "event": "schedule"
     },
     {
@@ -2340,14 +2364,6 @@
      "conclusion": "success",
      "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47591912062",
      "date": "2026-12-06T01:13:27Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Station health",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47587833233",
-     "date": "2026-12-06T00:28:45Z",
      "event": "schedule"
     },
     {
@@ -2373,27 +2389,11 @@
      "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47574176403",
      "date": "2026-12-05T22:01:02Z",
      "event": "schedule"
-    },
-    {
-     "name": "CodeQL",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47362027720",
-     "date": "2026-12-04T15:15:27Z",
-     "event": "push"
-    },
-    {
-     "name": "Web smoke test",
-     "status": "completed",
-     "conclusion": "failure",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47362028036",
-     "date": "2026-12-04T16:16:30Z",
-     "event": "push"
     }
    ],
-   "version": "20261204b",
+   "version": "20261206a",
    "lastCommit": {
-    "date": "2026-12-05T20:12:17Z"
+    "date": "2026-12-06T16:32:17Z"
    }
   },
   {
@@ -9124,7 +9124,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "29 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
+    "note": "30 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
    }
   },
   {
@@ -9154,7 +9154,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "333 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "334 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
