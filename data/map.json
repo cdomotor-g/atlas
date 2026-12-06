@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06T00:17:12.063Z",
- "hash": "d756da7fdcdc7379",
+ "generated": "2026-12-06T07:49:58.699Z",
+ "hash": "61e5a5564b6e4e82",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -2314,24 +2314,40 @@
      "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47584116777",
-     "date": "2026-12-05T23:45:37Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos from Dropbox",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47582510870",
-     "date": "2026-12-05T23:27:26Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47607739720",
+     "date": "2026-12-06T04:20:43Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from Google Drive",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47582403764",
-     "date": "2026-12-05T23:26:12Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47607231353",
+     "date": "2026-12-06T04:14:46Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos from Dropbox",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47606809865",
+     "date": "2026-12-06T04:09:43Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47591912062",
+     "date": "2026-12-06T01:13:27Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Station health",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47587833233",
+     "date": "2026-12-06T00:28:45Z",
      "event": "schedule"
     },
     {
@@ -2356,22 +2372,6 @@
      "conclusion": "success",
      "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47574176403",
      "date": "2026-12-05T22:01:02Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Station health",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47553547960",
-     "date": "2026-12-05T18:26:49Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47465183503",
-     "date": "2026-12-05T02:03:47Z",
      "event": "schedule"
     },
     {
@@ -3232,20 +3232,20 @@
    },
    "ci": [
     {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/47595348823",
+     "date": "2026-12-06T01:53:20Z",
+     "event": "schedule"
+    },
+    {
      "name": "test",
      "status": "completed",
      "conclusion": "success",
      "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/47564087751",
      "date": "2026-12-05T20:15:13Z",
      "event": "push"
-    },
-    {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/47468757128",
-     "date": "2026-12-05T02:39:08Z",
-     "event": "schedule"
     },
     {
      "name": "pages",
@@ -4354,20 +4354,20 @@
    "release": null,
    "ci": [
     {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/47600196211",
+     "date": "2026-12-06T02:50:11Z",
+     "event": "schedule"
+    },
+    {
      "name": "Build Firmware",
      "status": "completed",
      "conclusion": "success",
      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/47564122522",
      "date": "2026-12-05T20:14:30Z",
      "event": "push"
-    },
-    {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/47471689603",
-     "date": "2026-12-05T03:10:13Z",
-     "event": "schedule"
     }
    ],
    "version": null,
@@ -5159,6 +5159,14 @@
    },
    "ci": [
     {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/47599970149",
+     "date": "2026-12-06T02:47:23Z",
+     "event": "schedule"
+    },
+    {
      "name": "Test the site",
      "status": "completed",
      "conclusion": "success",
@@ -5173,14 +5181,6 @@
      "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/47564114498",
      "date": "2026-12-05T20:14:02Z",
      "event": "dynamic"
-    },
-    {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/47471441430",
-     "date": "2026-12-05T03:07:32Z",
-     "event": "schedule"
     },
     {
      "name": "Refresh firmware",
@@ -5727,6 +5727,14 @@
    "release": null,
    "ci": [
     {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/47598440273",
+     "date": "2026-12-06T02:29:21Z",
+     "event": "schedule"
+    },
+    {
      "name": "test",
      "status": "completed",
      "conclusion": "success",
@@ -5741,14 +5749,6 @@
      "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/47564130283",
      "date": "2026-12-05T20:13:55Z",
      "event": "dynamic"
-    },
-    {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/47470511972",
-     "date": "2026-12-05T02:57:51Z",
-     "event": "schedule"
     },
     {
      "name": "pages",
@@ -6237,20 +6237,20 @@
    "release": null,
    "ci": [
     {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/SoRT/actions/runs/47597469286",
+     "date": "2026-12-06T02:18:00Z",
+     "event": "schedule"
+    },
+    {
      "name": "pages build and deployment",
      "status": "completed",
      "conclusion": "success",
      "url": "https://github.com/cdomotor-g/SoRT/actions/runs/47564054414",
      "date": "2026-12-05T20:13:29Z",
      "event": "dynamic"
-    },
-    {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/SoRT/actions/runs/47470065377",
-     "date": "2026-12-05T02:52:53Z",
-     "event": "schedule"
     }
    ],
    "version": null,
