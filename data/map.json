@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-05T20:07:31.974Z",
- "hash": "d73c5aa711f96d5a",
+ "generated": "2026-12-06T00:17:12.063Z",
+ "hash": "d756da7fdcdc7379",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -1056,12 +1056,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-04T15:11:17Z",
+    "pushed": "2026-12-05T20:12:20Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
+    {
+     "sha": "5c2daf3",
+     "date": "2026-12-05T20:12:17Z",
+     "msg": "Chat-code hooks from the Atlas: every chat gets named H-xxxxxx · repo · title",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/5c2daf3e452f8c5819d7b7648227a67ca6af546a"
+    },
     {
      "sha": "42e523f",
      "date": "2026-12-04T15:11:14Z",
@@ -1127,12 +1133,6 @@
      "date": "2026-12-02T06:10:32Z",
      "msg": "Bump version stamp to 20261202l",
      "url": "https://github.com/cdomotor-g/MegaNet/commit/39066a0cc837b5a1f8ba2a20f8ec7a0d85f1c7ec"
-    },
-    {
-     "sha": "61e37fe",
-     "date": "2026-12-02T06:09:42Z",
-     "msg": "Maintainer API: a key per contractor for its own stations' records",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/61e37fe580b3e130fc3de1343c3e92e245fa5e96"
     }
    ],
    "issues": [
@@ -2311,6 +2311,54 @@
    "release": null,
    "ci": [
     {
+     "name": "Field photos from the upload API",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47584116777",
+     "date": "2026-12-05T23:45:37Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos from Dropbox",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47582510870",
+     "date": "2026-12-05T23:27:26Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos from Google Drive",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47582403764",
+     "date": "2026-12-05T23:26:12Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Fade margin re-sweep",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47578523782",
+     "date": "2026-12-05T22:44:38Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos into R2",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47578330908",
+     "date": "2026-12-05T22:42:02Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Data archive into R2",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47574176403",
+     "date": "2026-12-05T22:01:02Z",
+     "event": "schedule"
+    },
+    {
      "name": "Station health",
      "status": "completed",
      "conclusion": "success",
@@ -2319,59 +2367,11 @@
      "event": "schedule"
     },
     {
-     "name": "Field photos from the upload API",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47550592612",
-     "date": "2026-12-05T17:55:10Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos from Dropbox",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47548971860",
-     "date": "2026-12-05T17:38:07Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos from Google Drive",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47547927954",
-     "date": "2026-12-05T17:27:23Z",
-     "event": "schedule"
-    },
-    {
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
      "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47465183503",
      "date": "2026-12-05T02:03:47Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Fade margin re-sweep",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47446093620",
-     "date": "2026-12-04T23:22:49Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos into R2",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47445106049",
-     "date": "2026-12-04T23:14:51Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Data archive into R2",
-     "status": "completed",
-     "conclusion": "failure",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47435193301",
-     "date": "2026-12-04T22:09:20Z",
      "event": "schedule"
     },
     {
@@ -2393,7 +2393,7 @@
    ],
    "version": "20261204b",
    "lastCommit": {
-    "date": "2026-12-04T15:11:14Z"
+    "date": "2026-12-05T20:12:17Z"
    }
   },
   {
@@ -3086,12 +3086,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-11-22T20:02:59Z",
+    "pushed": "2026-12-05T20:13:02Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/RPi_ALERT"
    },
    "commits": [
+    {
+     "sha": "2972a31",
+     "date": "2026-12-05T20:13:00Z",
+     "msg": "Chat-code hooks from the Atlas: every chat gets named H-xxxxxx · repo · title",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/2972a31855aad36d565cb7b289d27eb7d5eb7bb7"
+    },
     {
      "sha": "717fe06",
      "date": "2026-11-22T20:02:57Z",
@@ -3157,12 +3163,6 @@
      "date": "2026-11-10T23:41:29Z",
      "msg": "0.23.1: a slow database is not an outage — the keeper asks before believing it",
      "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/56489f1f09b776a3495596c0ec24e6cf3d99dcd6"
-    },
-    {
-     "sha": "290bdf4",
-     "date": "2026-11-10T23:29:09Z",
-     "msg": "rpi-alert-priv: the two tests the shell linter read as if-then-else, written as one",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/290bdf48980db74b38a0285701b494ae13d44e9d"
     }
    ],
    "issues": [
@@ -3232,20 +3232,20 @@
    },
    "ci": [
     {
+     "name": "test",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/47564087751",
+     "date": "2026-12-05T20:15:13Z",
+     "event": "push"
+    },
+    {
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
      "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/47468757128",
      "date": "2026-12-05T02:39:08Z",
      "event": "schedule"
-    },
-    {
-     "name": "test",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/45064185962",
-     "date": "2026-11-22T20:05:29Z",
-     "event": "push"
     },
     {
      "name": "pages",
@@ -3266,7 +3266,7 @@
    ],
    "version": "0.24.0",
    "lastCommit": {
-    "date": "2026-11-22T20:02:57Z"
+    "date": "2026-12-05T20:13:00Z"
    }
   },
   {
@@ -4270,12 +4270,18 @@
    "gh": {
     "description": "This is a fork of F4HWN firmware https://github.com/armel/uv-k5-firmware-custom by @muzkr and @armel",
     "archived": false,
-    "pushed": "2026-12-04T05:20:38Z",
+    "pushed": "2026-12-05T20:13:24Z",
     "homepage": null,
     "language": "C",
     "url": "https://github.com/cdomotor-g/quansheng_alert_v3"
    },
    "commits": [
+    {
+     "sha": "404de30",
+     "date": "2026-12-05T20:13:22Z",
+     "msg": "Chat-code hooks from the Atlas: every chat gets named H-xxxxxx · repo · title",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/404de30fa43950b3252a669720fdb31066931959"
+    },
     {
      "sha": "4e5f324",
      "date": "2026-12-04T05:20:36Z",
@@ -4341,12 +4347,6 @@
      "date": "2026-11-20T13:19:16Z",
      "msg": "ALERT screens: opening settings clears a key's note",
      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/acc2b14394d66d7c9fd4f15c93ce9cbbb42cdf2d"
-    },
-    {
-     "sha": "e673028",
-     "date": "2026-11-20T13:17:58Z",
-     "msg": "screens.py: the settings picture with four decimals, as the firmware shows",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/e673028f6fae7e3144ccc143c896a794cf0675e8"
     }
    ],
    "issues": [],
@@ -4354,25 +4354,25 @@
    "release": null,
    "ci": [
     {
+     "name": "Build Firmware",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/47564122522",
+     "date": "2026-12-05T20:14:30Z",
+     "event": "push"
+    },
+    {
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/47471689603",
      "date": "2026-12-05T03:10:13Z",
      "event": "schedule"
-    },
-    {
-     "name": "Build Firmware",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/47273165961",
-     "date": "2026-12-04T05:22:04Z",
-     "event": "push"
     }
    ],
    "version": null,
    "lastCommit": {
-    "date": "2026-12-04T05:20:36Z"
+    "date": "2026-12-05T20:13:22Z"
    }
   },
   {
@@ -4656,12 +4656,18 @@
    "gh": {
     "description": "Firmware repo for quansheng hand-held radio",
     "archived": false,
-    "pushed": "2026-11-29T20:27:34Z",
+    "pushed": "2026-12-05T20:13:27Z",
     "homepage": null,
     "language": "C",
     "url": "https://github.com/cdomotor-g/quansheng_alert"
    },
    "commits": [
+    {
+     "sha": "5a01b16",
+     "date": "2026-12-05T20:13:25Z",
+     "msg": "Chat-code hooks from the Atlas: every chat gets named H-xxxxxx · repo · title",
+     "url": "https://github.com/cdomotor-g/quansheng_alert/commit/5a01b165e32524bb1da652a1da25f3d649ac456a"
+    },
     {
      "sha": "d09a863",
      "date": "2026-11-29T20:27:32Z",
@@ -4727,12 +4733,6 @@
      "date": "2026-09-07T01:07:11Z",
      "msg": "feat: refuse to flash hardware this firmware cannot run on",
      "url": "https://github.com/cdomotor-g/quansheng_alert/commit/86387b7daab7aa1df359ea792a422536c34de834"
-    },
-    {
-     "sha": "1d755f6",
-     "date": "2026-09-07T00:23:28Z",
-     "msg": "fix: see a radio in bootloader mode - stop discarding on an absent checksum",
-     "url": "https://github.com/cdomotor-g/quansheng_alert/commit/1d755f69645ca3ab42fafff574235338c4c6c468"
     }
    ],
    "issues": [],
@@ -4740,25 +4740,25 @@
    "release": null,
    "ci": [
     {
-     "name": "pages build and deployment",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert/actions/runs/46306614899",
-     "date": "2026-11-29T20:27:57Z",
-     "event": "dynamic"
-    },
-    {
      "name": "build",
      "status": "completed",
      "conclusion": "failure",
-     "url": "https://github.com/cdomotor-g/quansheng_alert/actions/runs/46306615602",
-     "date": "2026-11-29T20:28:50Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert/actions/runs/47564126961",
+     "date": "2026-12-05T20:14:56Z",
      "event": "push"
+    },
+    {
+     "name": "pages build and deployment",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/quansheng_alert/actions/runs/47564125867",
+     "date": "2026-12-05T20:13:52Z",
+     "event": "dynamic"
     }
    ],
    "version": null,
    "lastCommit": {
-    "date": "2026-11-29T20:27:32Z"
+    "date": "2026-12-05T20:13:25Z"
    }
   },
   {
@@ -5051,12 +5051,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-04T05:24:06Z",
+    "pushed": "2026-12-05T20:13:19Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL"
    },
    "commits": [
+    {
+     "sha": "bf2c9cb",
+     "date": "2026-12-05T20:13:17Z",
+     "msg": "Chat-code hooks from the Atlas: every chat gets named H-xxxxxx · repo · title",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/commit/bf2c9cbb2d09d16ac977d74abf85436027c65641"
+    },
     {
      "sha": "2d11b0b",
      "date": "2026-12-04T05:24:04Z",
@@ -5122,12 +5128,6 @@
      "date": "2026-11-20T13:18:50Z",
      "msg": "firmware: refresh (quansheng_alert@a52700f, quansheng_alert_v3@e673028)",
      "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/commit/558ad2e7b62361c42077824b5301e6ffb6f455cc"
-    },
-    {
-     "sha": "cf0f623",
-     "date": "2026-11-20T13:18:00Z",
-     "msg": "Guide: the receiver's new screens, keys and settings order",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/commit/cf0f6231d5d1fcb88bb5c1f28ec92fbe49debfa6"
     }
    ],
    "issues": [
@@ -5159,28 +5159,28 @@
    },
    "ci": [
     {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/47471441430",
-     "date": "2026-12-05T03:07:32Z",
-     "event": "schedule"
-    },
-    {
      "name": "Test the site",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/47273585293",
-     "date": "2026-12-04T05:27:54Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/47564116011",
+     "date": "2026-12-05T20:17:14Z",
      "event": "push"
     },
     {
      "name": "pages build and deployment",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/47273583626",
-     "date": "2026-12-04T05:24:49Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/47564114498",
+     "date": "2026-12-05T20:14:02Z",
      "event": "dynamic"
+    },
+    {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/47471441430",
+     "date": "2026-12-05T03:07:32Z",
+     "event": "schedule"
     },
     {
      "name": "Refresh firmware",
@@ -5193,7 +5193,7 @@
    ],
    "version": null,
    "lastCommit": {
-    "date": "2026-12-04T05:24:04Z"
+    "date": "2026-12-05T20:13:17Z"
    }
   },
   {
@@ -5625,12 +5625,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-11-19T04:14:44Z",
+    "pushed": "2026-12-05T20:13:30Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/open-ALERT"
    },
    "commits": [
+    {
+     "sha": "f6ec106",
+     "date": "2026-12-05T20:13:28Z",
+     "msg": "Chat-code hooks from the Atlas: every chat gets named H-xxxxxx · repo · title",
+     "url": "https://github.com/cdomotor-g/open-ALERT/commit/f6ec1067448c820daa7d989da5f5f7b22c7f7c37"
+    },
     {
      "sha": "9bf7b9a",
      "date": "2026-11-19T04:14:42Z",
@@ -5696,12 +5702,6 @@
      "date": "2026-11-11T07:45:48Z",
      "msg": "Hardware review (interim): the Mallow trial re-checked; a firmware layer started",
      "url": "https://github.com/cdomotor-g/open-ALERT/commit/57544b49750dfcf4338d925a83ea1ec2836d8db9"
-    },
-    {
-     "sha": "c467016",
-     "date": "2026-11-08T04:09:21Z",
-     "msg": "Catalogue: RPi ALERT 0.22.1",
-     "url": "https://github.com/cdomotor-g/open-ALERT/commit/c467016117c6e0304cc9e5a24cff138f6fb6a763"
     }
    ],
    "issues": [
@@ -5727,28 +5727,28 @@
    "release": null,
    "ci": [
     {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/47470511972",
-     "date": "2026-12-05T02:57:51Z",
-     "event": "schedule"
-    },
-    {
      "name": "test",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/44456971323",
-     "date": "2026-11-19T04:15:02Z",
+     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/47564131670",
+     "date": "2026-12-05T20:13:52Z",
      "event": "push"
     },
     {
      "name": "pages build and deployment",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/44456970609",
-     "date": "2026-11-19T04:15:14Z",
+     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/47564130283",
+     "date": "2026-12-05T20:13:55Z",
      "event": "dynamic"
+    },
+    {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/47470511972",
+     "date": "2026-12-05T02:57:51Z",
+     "event": "schedule"
     },
     {
      "name": "pages",
@@ -5769,7 +5769,7 @@
    ],
    "version": "0.1.0",
    "lastCommit": {
-    "date": "2026-11-19T04:14:42Z"
+    "date": "2026-12-05T20:13:28Z"
    }
   },
   {
@@ -6153,12 +6153,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-03T09:38:05Z",
+    "pushed": "2026-12-05T20:12:44Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/SoRT"
    },
    "commits": [
+    {
+     "sha": "07a2438",
+     "date": "2026-12-05T20:12:43Z",
+     "msg": "Chat-code hooks from the Atlas: every chat gets named H-xxxxxx · repo · title",
+     "url": "https://github.com/cdomotor-g/SoRT/commit/07a2438e3451c1a3d684ecea159b1ddf9255731e"
+    },
     {
      "sha": "e138ddf",
      "date": "2026-12-03T09:38:03Z",
@@ -6224,12 +6230,6 @@
      "date": "2026-11-24T23:33:18Z",
      "msg": "Welcome back dialog: highlight Start a new session, plain Resume button",
      "url": "https://github.com/cdomotor-g/SoRT/commit/29251fd992162d38f30bf46fb297cabfa4b948e1"
-    },
-    {
-     "sha": "91d91ed",
-     "date": "2026-11-24T23:26:10Z",
-     "msg": "Water level sensors: Amazon bubbler takes BU07 only, HS40 defaults to GCO",
-     "url": "https://github.com/cdomotor-g/SoRT/commit/91d91edc9eb126545fa9c79fc7aaa7961f374864"
     }
    ],
    "issues": [],
@@ -6237,25 +6237,25 @@
    "release": null,
    "ci": [
     {
+     "name": "pages build and deployment",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/SoRT/actions/runs/47564054414",
+     "date": "2026-12-05T20:13:29Z",
+     "event": "dynamic"
+    },
+    {
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
      "url": "https://github.com/cdomotor-g/SoRT/actions/runs/47470065377",
      "date": "2026-12-05T02:52:53Z",
      "event": "schedule"
-    },
-    {
-     "name": "pages build and deployment",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/SoRT/actions/runs/47077966979",
-     "date": "2026-12-03T09:38:49Z",
-     "event": "dynamic"
     }
    ],
    "version": null,
    "lastCommit": {
-    "date": "2026-12-03T09:38:03Z"
+    "date": "2026-12-05T20:12:43Z"
    }
   },
   {
@@ -6369,12 +6369,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-11-05T03:23:42Z",
+    "pushed": "2026-12-05T20:14:20Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/F-TIDE"
    },
    "commits": [
+    {
+     "sha": "37e3783",
+     "date": "2026-12-05T20:14:18Z",
+     "msg": "Chat-code hooks from the Atlas: every chat gets named H-xxxxxx · repo · title",
+     "url": "https://github.com/cdomotor-g/F-TIDE/commit/37e3783aa70c78e41890ae798697c6219246a29a"
+    },
     {
      "sha": "6008ad0",
      "date": "2026-11-05T03:23:40Z",
@@ -6440,12 +6446,6 @@
      "date": "2026-07-03T02:48:47Z",
      "msg": "Merge pull request #16 from cdomotor-g/claude/column-width-screen-edges-yn9cvq",
      "url": "https://github.com/cdomotor-g/F-TIDE/commit/757da770ea6c67e236f1796a625fa94e34444f9c"
-    },
-    {
-     "sha": "2aa2c14",
-     "date": "2026-07-03T02:35:50Z",
-     "msg": "Make left/right panels a fixed 50/50 split and use full window width",
-     "url": "https://github.com/cdomotor-g/F-TIDE/commit/2aa2c14b32636d51c05282e0d167e10c732112e0"
     }
    ],
    "issues": [],
@@ -6456,14 +6456,14 @@
      "name": "pages build and deployment",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/F-TIDE/actions/runs/41961316345",
-     "date": "2026-11-05T03:24:08Z",
+     "url": "https://github.com/cdomotor-g/F-TIDE/actions/runs/47564211261",
+     "date": "2026-12-05T20:14:46Z",
      "event": "dynamic"
     }
    ],
    "version": "57.2",
    "lastCommit": {
-    "date": "2026-11-05T03:23:40Z"
+    "date": "2026-12-05T20:14:18Z"
    }
   },
   {
@@ -6939,12 +6939,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-11-05T03:23:38Z",
+    "pushed": "2026-12-05T20:14:49Z",
     "homepage": null,
     "language": "HTML",
     "url": "https://github.com/cdomotor-g/ALERT_PACKETS"
    },
    "commits": [
+    {
+     "sha": "9432e77",
+     "date": "2026-12-05T20:14:47Z",
+     "msg": "Chat-code hooks from the Atlas: every chat gets named H-xxxxxx · repo · title",
+     "url": "https://github.com/cdomotor-g/ALERT_PACKETS/commit/9432e7783d07bd00971e442751ee671b62af2eee"
+    },
     {
      "sha": "f7567eb",
      "date": "2026-11-05T03:23:36Z",
@@ -7002,14 +7008,14 @@
      "name": "pages build and deployment",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/ALERT_PACKETS/actions/runs/41961309643",
-     "date": "2026-11-05T03:24:21Z",
+     "url": "https://github.com/cdomotor-g/ALERT_PACKETS/actions/runs/47564260633",
+     "date": "2026-12-05T20:15:28Z",
      "event": "dynamic"
     }
    ],
    "version": null,
    "lastCommit": {
-    "date": "2026-11-05T03:23:36Z"
+    "date": "2026-12-05T20:14:47Z"
    }
   },
   {
@@ -7073,12 +7079,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-11-05T03:23:50Z",
+    "pushed": "2026-12-05T20:14:14Z",
     "homepage": null,
     "language": "HTML",
     "url": "https://github.com/cdomotor-g/HTML-serial"
    },
    "commits": [
+    {
+     "sha": "db8943b",
+     "date": "2026-12-05T20:14:12Z",
+     "msg": "Chat-code hooks from the Atlas: every chat gets named H-xxxxxx · repo · title",
+     "url": "https://github.com/cdomotor-g/HTML-serial/commit/db8943bbe5224adc3d5a1a32adbffbbf0658ea8d"
+    },
     {
      "sha": "b0ac56b",
      "date": "2026-11-05T03:23:49Z",
@@ -7122,7 +7134,7 @@
    "ci": [],
    "version": null,
    "lastCommit": {
-    "date": "2026-11-05T03:23:49Z"
+    "date": "2026-12-05T20:14:12Z"
    }
   },
   {
@@ -7215,12 +7227,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-11-05T04:32:05Z",
+    "pushed": "2026-12-05T20:14:08Z",
     "homepage": null,
     "language": "HTML",
     "url": "https://github.com/cdomotor-g/home"
    },
    "commits": [
+    {
+     "sha": "047d271",
+     "date": "2026-12-05T20:14:06Z",
+     "msg": "Chat-code hooks from the Atlas: every chat gets named H-xxxxxx · repo · title",
+     "url": "https://github.com/cdomotor-g/home/commit/047d2715b597b4b01e59f637e981df4c087548d1"
+    },
     {
      "sha": "edfca4c",
      "date": "2026-11-05T04:31:57Z",
@@ -7286,12 +7304,6 @@
      "date": "2026-07-23T00:50:22Z",
      "msg": "Merge pull request #13 from cdomotor-g/claude/water-tanks-daily-usage-chart-8pzdl2",
      "url": "https://github.com/cdomotor-g/home/commit/b3ce6a1747be84b921437d86345226a49b4a3b9e"
-    },
-    {
-     "sha": "dfd993a",
-     "date": "2026-07-23T00:32:02Z",
-     "msg": "Add daily usage bar chart to Water tanks section",
-     "url": "https://github.com/cdomotor-g/home/commit/dfd993a03e1c5c7cdcbb12dcd7dc82d325cb394d"
     }
    ],
    "issues": [],
@@ -7302,22 +7314,22 @@
      "name": "Deploy dashboard to GitHub Pages",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/home/actions/runs/41968397183",
-     "date": "2026-11-05T04:32:57Z",
+     "url": "https://github.com/cdomotor-g/home/actions/runs/47564193383",
+     "date": "2026-12-05T20:14:30Z",
      "event": "push"
     },
     {
      "name": "pages build and deployment",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/home/actions/runs/41968395143",
-     "date": "2026-11-05T04:32:58Z",
+     "url": "https://github.com/cdomotor-g/home/actions/runs/47564191992",
+     "date": "2026-12-05T20:14:34Z",
      "event": "dynamic"
     }
    ],
    "version": null,
    "lastCommit": {
-    "date": "2026-11-05T04:31:57Z"
+    "date": "2026-12-05T20:14:06Z"
    }
   }
  ],
@@ -7416,7 +7428,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "13 newer commits upstream since it was last reviewed (2026-11-08), none to watched files."
+    "note": "14 newer commits upstream since it was last reviewed (2026-11-08), none to watched files."
    }
   },
   {
@@ -7549,7 +7561,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "3 newer commits upstream since it was last reviewed (2026-10-31), none to watched files."
+    "note": "4 newer commits upstream since it was last reviewed (2026-10-31), none to watched files."
    }
   },
   {
@@ -7942,7 +7954,7 @@
      "commit": "28325c4bc9fbe0bdd23e959f6e388952cf46df52",
      "commitDate": "2026-10-25T19:51:36Z"
     },
-    "behind": 9,
+    "behind": 8,
     "commits": [
      {
       "sha": "fd08d16",
@@ -7991,19 +8003,13 @@
       "date": "2026-11-08T21:58:26Z",
       "msg": "Base Stations: escape the check percentages a station reports",
       "url": "https://github.com/cdomotor-g/MegaNet/commit/e18cebe0dad8bfe02764f96935e9192f163ccac9"
-     },
-     {
-      "sha": "5de3cff",
-      "date": "2026-11-08T03:55:03Z",
-      "msg": "Base Stations: a wider window hears weak bursts a little better — say so",
-      "url": "https://github.com/cdomotor-g/MegaNet/commit/5de3cff00576084b655af8383bde6492b878cfeb"
      }
     ],
     "files": [
      "docs/base-stations.md",
      "base-stations.js"
     ],
-    "note": "9 upstream changes to watched files since it was last reviewed (2026-10-25)."
+    "note": "8 upstream changes to watched files since it was last reviewed (2026-10-25)."
    }
   },
   {
@@ -8499,7 +8505,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "4 newer commits upstream since e922375, none to watched files."
+    "note": "5 newer commits upstream since e922375, none to watched files."
    }
   },
   {
@@ -8662,7 +8668,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "4 newer commits upstream since e922375, none to watched files."
+    "note": "5 newer commits upstream since e922375, none to watched files."
    }
   },
   {
@@ -8690,7 +8696,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "4 newer commits upstream since e922375, none to watched files."
+    "note": "5 newer commits upstream since e922375, none to watched files."
    }
   },
   {
@@ -8921,7 +8927,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "3 newer commits upstream since it was last reviewed (2026-10-17), none to watched files."
+    "note": "4 newer commits upstream since it was last reviewed (2026-10-17), none to watched files."
    }
   },
   {
@@ -9009,7 +9015,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "1 newer commit upstream since it was last reviewed (2026-11-19), none to watched files."
+    "note": "2 newer commits upstream since it was last reviewed (2026-11-19), none to watched files."
    }
   },
   {
@@ -9118,7 +9124,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "28 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
+    "note": "29 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
    }
   },
   {
@@ -9148,7 +9154,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "332 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "333 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
