@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06T18:00:45.627Z",
- "hash": "0a2d5e34f319d11e",
+ "generated": "2026-12-07T00:25:08.701Z",
+ "hash": "b242ab4c36861a49",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -1056,12 +1056,60 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-06T16:32:19Z",
+    "pushed": "2026-12-06T20:21:26Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
+    {
+     "sha": "91ba508",
+     "date": "2026-12-06T20:21:22Z",
+     "msg": "Refresh ACMA RRL data (weekly, extract 2026-12-06)",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/91ba5085cef650b6733fcb900888c966115dfa9b"
+    },
+    {
+     "sha": "6f563eb",
+     "date": "2026-12-06T20:01:08Z",
+     "msg": "Bump the version stamp to 20261206b",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/6f563eb6259511ff69a260b71a76cd0d5f52f54f"
+    },
+    {
+     "sha": "d34d319",
+     "date": "2026-12-06T19:58:47Z",
+     "msg": "ERT-A2 decoder: escape the receiver's name in the panels and map tooltip",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/d34d319a042cbfafa14f1456d5f7ebf05b28c9d7"
+    },
+    {
+     "sha": "e2e58e3",
+     "date": "2026-12-06T19:58:47Z",
+     "msg": "Maintainer API: count each tool call in an MCP batch against the key's rate",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/e2e58e37a626160d171b97bc1b7c7f3c55047ce1"
+    },
+    {
+     "sha": "a2bd8a1",
+     "date": "2026-12-06T19:58:47Z",
+     "msg": "Station Health snapshot: mark a renewal as asked before GitHub is asked",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/a2bd8a1b5673468cc247cc70778b26f2e94536d8"
+    },
+    {
+     "sha": "13285c4",
+     "date": "2026-12-06T19:58:47Z",
+     "msg": "Field Camera: no Remove while a photo is uploading",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/13285c41bf1db6e4dc320e0cb14352e66c14668c"
+    },
+    {
+     "sha": "ebe103c",
+     "date": "2026-12-06T19:58:47Z",
+     "msg": "3D view: draw the radio paths again only when a far end's height came in",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/ebe103c692f16d150998e58c8bb7be6e97d71bd7"
+    },
+    {
+     "sha": "8c15425",
+     "date": "2026-12-06T19:58:47Z",
+     "msg": "Form values: escape them as HTML, not as a JS string",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/8c15425407f1da764514d5786192510ce7ba0885"
+    },
     {
      "sha": "4496151",
      "date": "2026-12-06T16:32:17Z",
@@ -1085,54 +1133,6 @@
      "date": "2026-12-04T11:05:53Z",
      "msg": "Serial Monitor: every COM-port session saved as it runs, recovered after a crash, and replayed",
      "url": "https://github.com/cdomotor-g/MegaNet/commit/8c00a8a4e4768982252ff05e0e5f1ab845b42e99"
-    },
-    {
-     "sha": "c739de4",
-     "date": "2026-12-04T05:20:22Z",
-     "msg": "Radio: Enhanced IFLOWS now decodes and sends correctly; pick the send format; hear any format; station clashes settled by distance",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/c739de42681c294bb89529eac73273b40067878a"
-    },
-    {
-     "sha": "10f4906",
-     "date": "2026-12-02T15:12:02Z",
-     "msg": "CI doctor: Shell, Dialogs — an off-scale 480px breakpoint in the repeater card and a native confirm() in the fade report's Forget; 560px, th",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/10f4906448bf5bceeb65e4a94a13ba2fb2d05c19"
-    },
-    {
-     "sha": "d878463",
-     "date": "2026-12-02T06:57:17Z",
-     "msg": "ERT-A2 report: no cut-short cells; same-level groups as subheadings",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/d878463dad3c2fa2e1eb4a26ce55d64808da0ccb"
-    },
-    {
-     "sha": "631d3e4",
-     "date": "2026-12-02T06:57:01Z",
-     "msg": "Repeater card: show the stations a repeater repeats, range by range",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/631d3e4255f7f3db0d8bfc6a7faf6008a38b954e"
-    },
-    {
-     "sha": "2e681cb",
-     "date": "2026-12-02T06:50:22Z",
-     "msg": "ERT-A2 report: Stations at the same level — likely one repeater",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/2e681cbbc1411de3fc150b07cda8b612f430aaf7"
-    },
-    {
-     "sha": "0125554",
-     "date": "2026-12-02T06:43:15Z",
-     "msg": "Bump version stamp to 20261202n",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/01255548cfafbbd31d8b7a6831554512b7629a61"
-    },
-    {
-     "sha": "0860bea",
-     "date": "2026-12-02T06:42:48Z",
-     "msg": "Fade margin test: a PDF report to pass on, and the tests kept",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/0860beaa65f23950f6a26427fee6167e3131fc43"
-    },
-    {
-     "sha": "5b54299",
-     "date": "2026-12-02T06:35:09Z",
-     "msg": "Licensing: ACMA confirms 30 km is a hard limit — a station beyond it needs its own licence (#286)",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/5b542994850061815a42b4f1a7dec31f667c7286"
     }
    ],
    "issues": [
@@ -2314,48 +2314,88 @@
      "name": "Station health",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47678570581",
-     "date": "2026-12-06T17:22:18Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47716681130",
+     "date": "2026-12-06T23:32:48Z",
      "event": "schedule"
     },
     {
-     "name": "CodeQL",
+     "name": "Fade margin re-sweep",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47673646770",
-     "date": "2026-12-06T16:37:02Z",
-     "event": "push"
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47712479482",
+     "date": "2026-12-06T22:50:47Z",
+     "event": "schedule"
     },
     {
-     "name": "Web smoke test",
+     "name": "Field photos into R2",
      "status": "completed",
-     "conclusion": "failure",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47673646757",
-     "date": "2026-12-06T17:54:36Z",
-     "event": "push"
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47712114077",
+     "date": "2026-12-06T22:46:38Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Data archive into R2",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47707408825",
+     "date": "2026-12-06T22:02:42Z",
+     "event": "schedule"
     },
     {
      "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47656747348",
-     "date": "2026-12-06T13:44:45Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47704533107",
+     "date": "2026-12-06T21:32:37Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from Google Drive",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47656237036",
-     "date": "2026-12-06T13:39:27Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47704328674",
+     "date": "2026-12-06T21:30:45Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from Dropbox",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47654594474",
-     "date": "2026-12-06T13:22:33Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47703698254",
+     "date": "2026-12-06T21:24:30Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Refresh ACMA RRL data",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47696807508",
+     "date": "2026-12-06T20:21:29Z",
+     "event": "schedule"
+    },
+    {
+     "name": "CodeQL",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47694983581",
+     "date": "2026-12-06T20:06:56Z",
+     "event": "push"
+    },
+    {
+     "name": "Web smoke test",
+     "status": "completed",
+     "conclusion": "failure",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47694983562",
+     "date": "2026-12-06T21:08:07Z",
+     "event": "push"
+    },
+    {
+     "name": "Snapshot stations.json from the database",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47689268271",
+     "date": "2026-12-06T19:06:04Z",
      "event": "schedule"
     },
     {
@@ -2365,35 +2405,11 @@
      "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47591912062",
      "date": "2026-12-06T01:13:27Z",
      "event": "schedule"
-    },
-    {
-     "name": "Fade margin re-sweep",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47578523782",
-     "date": "2026-12-05T22:44:38Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos into R2",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47578330908",
-     "date": "2026-12-05T22:42:02Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Data archive into R2",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47574176403",
-     "date": "2026-12-05T22:01:02Z",
-     "event": "schedule"
     }
    ],
-   "version": "20261206a",
+   "version": "20261206b",
    "lastCommit": {
-    "date": "2026-12-06T16:32:17Z"
+    "date": "2026-12-06T20:21:22Z"
    }
   },
   {
@@ -4743,9 +4759,9 @@
      "name": "build",
      "status": "completed",
      "conclusion": "failure",
-     "url": "https://github.com/cdomotor-g/quansheng_alert/actions/runs/47564126961",
-     "date": "2026-12-05T20:14:56Z",
-     "event": "push"
+     "url": "https://github.com/cdomotor-g/quansheng_alert/actions/runs/47694993620",
+     "date": "2026-12-06T20:02:51Z",
+     "event": "schedule"
     },
     {
      "name": "pages build and deployment",
@@ -7755,8 +7771,14 @@
      "commit": "ed3ed3bf4d40c6c4dd4038ef069a04de5fee427c",
      "commitDate": "2026-11-08T03:06:56Z"
     },
-    "behind": 16,
+    "behind": 17,
     "commits": [
+     {
+      "sha": "d34d319",
+      "date": "2026-12-06T19:58:47Z",
+      "msg": "ERT-A2 decoder: escape the receiver's name in the panels and map tooltip",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/d34d319a042cbfafa14f1456d5f7ebf05b28c9d7"
+     },
      {
       "sha": "8c00a8a",
       "date": "2026-12-04T11:05:53Z",
@@ -7860,7 +7882,7 @@
      "alert2.js",
      "serial-gps.js"
     ],
-    "note": "16 upstream changes to watched files since ed3ed3b."
+    "note": "17 upstream changes to watched files since ed3ed3b."
    }
   },
   {
@@ -8960,8 +8982,14 @@
      "commit": "7309891c638d1050f0163f19dc8284ef7f54a7ca",
      "commitDate": "2026-10-17T09:50:24Z"
     },
-    "behind": 2,
+    "behind": 3,
     "commits": [
+     {
+      "sha": "8c15425",
+      "date": "2026-12-06T19:58:47Z",
+      "msg": "Form values: escape them as HTML, not as a JS string",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/8c15425407f1da764514d5786192510ce7ba0885"
+     },
      {
       "sha": "c739de4",
       "date": "2026-12-04T05:20:22Z",
@@ -8979,7 +9007,7 @@
      "alert2-plan.js",
      "alert-dsp.js"
     ],
-    "note": "2 upstream changes to watched files since it was last reviewed (2026-10-17)."
+    "note": "3 upstream changes to watched files since it was last reviewed (2026-10-17)."
    }
   },
   {
@@ -9124,7 +9152,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "30 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
+    "note": "38 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
    }
   },
   {
@@ -9154,7 +9182,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "334 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "342 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
