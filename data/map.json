@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-07T07:10:03.973Z",
- "hash": "f3852f8f0908eb37",
+ "generated": "2026-12-07T13:51:30.423Z",
+ "hash": "1ad4c5caa4c59362",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -1056,12 +1056,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-07T07:01:19Z",
+    "pushed": "2026-12-07T07:34:12Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
+    {
+     "sha": "f1dc54b",
+     "date": "2026-12-07T07:34:09Z",
+     "msg": "Echoes: target picker, selected station, 40 km, 3-D rays and sparks",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/f1dc54bafe690bfe1648932e49c320acf292faad"
+    },
     {
      "sha": "3a8f1a0",
      "date": "2026-12-07T07:01:16Z",
@@ -1127,12 +1133,6 @@
      "date": "2026-12-07T02:59:56Z",
      "msg": "Investigation 04: ranked station list and repeater pass-range test",
      "url": "https://github.com/cdomotor-g/MegaNet/commit/be5d649a377958239f614282bfd207c931591d39"
-    },
-    {
-     "sha": "7eb8970",
-     "date": "2026-12-07T02:31:49Z",
-     "msg": "Investigation 04: PLL, not Point Lookout; ARRO export, not Elements",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/7eb8970ac17178ee695027c02eef6d73fd4206dd"
     }
    ],
    "issues": [
@@ -2311,19 +2311,43 @@
    "release": null,
    "ci": [
     {
+     "name": "Field photos from the upload API",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47818487366",
+     "date": "2026-12-07T12:17:19Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos from Google Drive",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47817614300",
+     "date": "2026-12-07T12:12:16Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos from Dropbox",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47817112669",
+     "date": "2026-12-07T12:09:23Z",
+     "event": "schedule"
+    },
+    {
      "name": "CodeQL",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47768458681",
-     "date": "2026-12-07T07:07:22Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47772876574",
+     "date": "2026-12-07T07:40:49Z",
      "event": "push"
     },
     {
      "name": "Web smoke test",
-     "status": "in_progress",
-     "conclusion": null,
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47762702310",
-     "date": "2026-12-07T06:18:25Z",
+     "status": "completed",
+     "conclusion": "failure",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47772876508",
+     "date": "2026-12-07T08:57:24Z",
      "event": "push"
     },
     {
@@ -2332,30 +2356,6 @@
      "conclusion": "success",
      "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47750535476",
      "date": "2026-12-07T04:38:34Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos from the upload API",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47738469637",
-     "date": "2026-12-07T02:52:16Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos from Google Drive",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47738214133",
-     "date": "2026-12-07T02:49:55Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos from Dropbox",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47737558650",
-     "date": "2026-12-07T02:43:58Z",
      "event": "schedule"
     },
     {
@@ -2389,27 +2389,11 @@
      "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47707408825",
      "date": "2026-12-06T22:02:42Z",
      "event": "schedule"
-    },
-    {
-     "name": "Refresh ACMA RRL data",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47696807508",
-     "date": "2026-12-06T20:21:29Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Snapshot stations.json from the database",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47689268271",
-     "date": "2026-12-06T19:06:04Z",
-     "event": "schedule"
     }
    ],
-   "version": "20261207d",
+   "version": "20261207e",
    "lastCommit": {
-    "date": "2026-12-07T07:01:16Z"
+    "date": "2026-12-07T07:34:09Z"
    }
   },
   {
@@ -9222,7 +9206,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "53 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
+    "note": "54 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
    }
   },
   {
@@ -9252,7 +9236,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "357 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "358 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
