@@ -1,0 +1,26 @@
+{
+  "$schema": "https://cdomotor-g.github.io/atlas/schema/atlas.schema.json",
+  "atlas": 1,
+  "id": "claude-meter",
+  "repo": "cdomotor-g/claude-meter",
+  "name": "Claude Meter",
+  "tagline": "A dashboard you can open anywhere that shows Claude usage against how far through each period you are.",
+  "about": "A Chrome extension on the owner's PC reads the Claude usage meters every few minutes using his existing claude.ai sign-in and sends only the numbers to a Cloudflare Worker. The Worker's dashboard shows each meter (5-hour session, weekly, per model) as used % versus time-elapsed %, with an over/under-pace label, a run-out projection and an even-spend budget. It complements the Atlas's daily Usage watch, which reports where the allowance went.",
+  "kind": "Chrome extension + Cloudflare Worker dashboard",
+  "docs": { "readme": "README.md" },
+  "status": {
+    "phase": "building",
+    "updated": "2026-12-07",
+    "summary": "Built and tested with sample data; waiting on first deploy and the extension being installed in Chrome.",
+    "now": [],
+    "next": ["Deploy the Worker with npm run setup", "Load the extension in Chrome and confirm the first real sync"],
+    "blocked": []
+  },
+  "components": [
+    { "id": "extension", "name": "Chrome extension", "what": "Reads usage from claude.ai every few minutes and posts the numbers to the Worker; toolbar badge shows 5-hour % by pace.", "paths": ["extension/"], "status": "building" },
+    { "id": "worker", "name": "Worker", "what": "Stores the latest snapshot and a week of history in Cloudflare KV, behind a write key and a read key.", "paths": ["src/index.js", "wrangler.toml"], "status": "building" },
+    { "id": "dashboard", "name": "Dashboard", "what": "Usage vs time bars, pace label, run-out projection, budget and history chart; works on a phone.", "paths": ["public/"], "status": "building" }
+  ],
+  "provides": [],
+  "consumes": []
+}

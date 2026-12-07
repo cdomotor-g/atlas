@@ -25,6 +25,7 @@
     { "id": "droggies",             "repo": "cdomotor-g/thedroggies",          "group": "story", "weight": 3,    "x": 1220, "y": 570, "tall": [90, 1460],  "size": 1.1, "logo": "assets/logos/droggies.jpg", "private": true, "pages": "https://cdomotor-g.github.io/thedroggies/" },
     { "id": "alert-packets",        "repo": "cdomotor-g/ALERT_PACKETS",        "group": "tools", "weight": 2,    "x": 560,  "y": 90,  "tall": [600, 620],  "size": 0.8, "logo": "assets/logos/alert-packets.svg" },
     { "id": "html-serial",          "repo": "cdomotor-g/HTML-serial",          "group": "tools", "weight": 1,    "x": 370,  "y": 90,  "tall": [780, 490],  "size": 0.75, "logo": "assets/logos/html-serial.svg" },
-    { "id": "home",                 "repo": "cdomotor-g/home",                 "group": "outside", "weight": 3,  "x": 1380, "y": 900, "tall": [840, 1460], "size": 0.8, "logo": "assets/logos/home.svg" }
+    { "id": "home",                 "repo": "cdomotor-g/home",                 "group": "outside", "weight": 3,  "x": 1380, "y": 900, "tall": [840, 1460], "size": 0.8, "logo": "assets/logos/home.svg" },
+    { "id": "claude-meter",         "repo": "cdomotor-g/claude-meter",         "group": "outside", "weight": 2,  "x": 1560, "y": 900, "tall": [600, 1540], "size": 0.75, "logo": "assets/logos/claude-meter.svg", "private": true }
   ]
 }
