@@ -5,7 +5,7 @@
 //   node chatcode.mjs prompt   (UserPromptSubmit) tells the agent the exact name to give the chat,
 //                              until the chat has been named
 //   node chatcode.mjs stop     (Stop) sends the agent back once if it finished without naming the chat
-// The name is `H-xxxxxx · repo · short title`; xxxxxx is the first six characters of the SHA-1 of the
+// The name is `xxxxxx · repo · short title`; xxxxxx is the first six characters of the SHA-1 of the
 // chat's first message, or the code in a hand-over's first line. It never blocks the user: any
 // problem, and it says nothing.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
@@ -15,12 +15,12 @@ import { join, basename } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { pathToFileURL } from 'node:url';
 
-const HANDOVER = /^\s*Hand-over\s+(H-[0-9a-f]{6}(?:-\d+(?:\.\d+)*)?)/i;
+const HANDOVER = /^\s*Hand-over\s+(?:H-)?([0-9a-f]{6}(?:-\d+(?:\.\d+)*)?)/i; // an old H- in front is ignored
 
-/** The chat's code: the one in a hand-over's first line, else H- and 6 characters of the SHA-1 of the text. */
+/** The chat's code: the one in a hand-over's first line, else 6 characters of the SHA-1 of the text. */
 export function code(text) {
   const m = HANDOVER.exec(text);
-  return m ? m[1] : 'H-' + createHash('sha1').update(text).digest('hex').slice(0, 6);
+  return m ? m[1].toLowerCase() : createHash('sha1').update(text).digest('hex').slice(0, 6);
 }
 
 const entries = t => t.split('\n').map(l => { try { return JSON.parse(l); } catch { return null; } }).filter(Boolean);

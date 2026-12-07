@@ -158,9 +158,9 @@ check(blockerMark('See the Atlas blocker: rpi-alert/x in the notes') === null, '
   check(m.permissions.allow[0] === 'x' && m.hooks.SessionStart.length === 2 && m.hooks.SessionStart[0].hooks[0].command === 'echo hi'
     && m.hooks.SessionStart[1].hooks.length === 2 && settings(merged, true) === merged, 'shared: settings keep their own hooks and permissions, and the shared hooks go in once');
   check(JSON.parse(settings(merged, false)).hooks.SessionStart[1].hooks.length === 1, 'shared: a repository off the Atlas loads only instructions.md');
-  // The chat-code hooks: every chat is named H-xxxxxx · repo · title.
+  // The chat-code hooks: every chat is named xxxxxx · repo · title.
   check(['UserPromptSubmit', 'Stop'].every(e => JSON.parse(settings(theirs, false)).hooks[e].length === 1 && settings(merged, true) === merged), 'shared: the chat-code hooks go in once, for a prompt and for a stop');
-  check(chatCode('hello game') === 'H-709c5d' && chatCode('Hand-over H-b2d7f2-2.1\nGoal') === 'H-b2d7f2-2.1' && chatCode('Hand-over H-b2d7f2\nx') === 'H-b2d7f2', 'chatcode: the code is the SHA-1 start of the first message, or the one in a hand-over\'s first line');
+  check(chatCode('hello game') === '709c5d' && chatCode('Hand-over b2d7f2-2.1\nGoal') === 'b2d7f2-2.1' && chatCode('Hand-over H-b2d7f2\nx') === 'b2d7f2', 'chatcode: the code is the SHA-1 start of the first message, or the one in a hand-over\'s first line');
   const tr = [{ type: 'user', isMeta: true, message: { role: 'user', content: 'meta' } }, { type: 'user', message: { role: 'user', content: [{ type: 'text', text: 'first' }] } }, { type: 'assistant', message: { content: [{ type: 'text', text: 'hi H-1' }] } }].map(e => JSON.stringify(e)).join('\n');
   check(firstUser(tr) === 'first' && lastAssistant(tr) === 'hi H-1' && !named(tr) && named(tr + '\n' + JSON.stringify({ type: 'assistant', message: { content: [{ type: 'tool_use', name: 'mcp__x__set_session_title' }] } })), 'chatcode: reads the first message, the last reply, and whether the chat was named');
 }
