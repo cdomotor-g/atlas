@@ -7,5 +7,5 @@
   {"file": "quansheng-v1.jpg", "shows": "Quansheng UV-K5(8) running custom firmware", "author": "kamilsss655 / uv-k5-firmware-custom", "source": "https://github.com/kamilsss655/uv-k5-firmware-custom/blob/main/images/radio_picture.jpg", "license": "Apache-2.0", "modified": "cropped and resized"},
   {"file": "quansheng-all.jpg", "shows": "Two radios of the older Quansheng family running F4HWN firmware", "author": "Armel Fauveau (F4HWN)", "source": "https://github.com/armel/uv-k5-firmware-custom-feat-F4HWN/blob/main/photos/IMG_3291.png", "license": "Apache-2.0", "modified": "cropped and resized"},
   {"file": "droggies.jpg", "from": "cdomotor-g/thedroggies characters/art/seasoned-hydrographer.png", "note": "the Seasoned Hydrographer, cropped"},
-  {"file": "sort.svg, alert-packets.svg, html-serial.svg, flood-net-private.svg, fw-lab.svg, home.svg, atlas.svg, claude-meter.svg", "note": "drawn for the Atlas"}
+  {"file": "sort.svg, alert-packets.svg, html-serial.svg, flood-net-private.svg, fw-lab.svg, home.svg, atlas.svg, claude.svg", "note": "drawn for the Atlas"}
 ]
