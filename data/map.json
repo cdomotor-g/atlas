@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-08T18:48:14.529Z",
- "hash": "5862ded4363cc461",
+ "generated": "2026-12-09T00:54:52.006Z",
+ "hash": "183ac9c220c2cba1",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -2311,6 +2311,30 @@
    "release": null,
    "ci": [
     {
+     "name": "Field photos from the upload API",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48194824385",
+     "date": "2026-12-09T00:18:35Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos from Google Drive",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48194492413",
+     "date": "2026-12-09T00:16:23Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos from Dropbox",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48189819984",
+     "date": "2026-12-08T23:46:15Z",
+     "event": "schedule"
+    },
+    {
      "name": "Station health",
      "status": "completed",
      "conclusion": "success",
@@ -2333,30 +2357,6 @@
      "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48095567525",
      "date": "2026-12-08T16:56:59Z",
      "event": "push"
-    },
-    {
-     "name": "Field photos from the upload API",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48070470888",
-     "date": "2026-12-08T13:28:18Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos from Google Drive",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48069683345",
-     "date": "2026-12-08T13:23:57Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos from Dropbox",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48061775941",
-     "date": "2026-12-08T12:38:56Z",
-     "event": "schedule"
     },
     {
      "name": "Atlas",
@@ -7333,8 +7333,8 @@
    }
   },
   {
-   "id": "claude-meter",
-   "repo": "cdomotor-g/claude-meter",
+   "id": "claude",
+   "repo": "cdomotor-g/claude",
    "group": "outside",
    "weight": 2,
    "x": 1560,
@@ -7344,60 +7344,62 @@
     1540
    ],
    "size": 0.75,
-   "logo": "assets/logos/claude-meter.svg",
-   "private": true,
-   "name": "Claude Meter",
-   "visible": false,
+   "logo": "assets/logos/claude.svg",
+   "name": "Claude",
+   "private": false,
+   "visible": true,
    "branch": "main",
    "manifest": {
     "$schema": "https://cdomotor-g.github.io/atlas/schema/atlas.schema.json",
     "atlas": 1,
-    "id": "claude-meter",
-    "repo": "cdomotor-g/claude-meter",
-    "name": "Claude Meter",
-    "tagline": "A dashboard you can open anywhere that shows Claude usage against how far through each period you are.",
-    "about": "A Chrome extension on the owner's PC reads the Claude usage meters every few minutes using his existing claude.ai sign-in and sends only the numbers to a Cloudflare Worker. The Worker's dashboard shows each meter (5-hour session, weekly, per model) as used % versus time-elapsed %, with an over/under-pace label, a run-out projection and an even-spend budget. It complements the Atlas's daily Usage watch, which reports where the allowance went.",
-    "kind": "Chrome extension + Cloudflare Worker dashboard",
+    "id": "claude",
+    "repo": "cdomotor-g/claude",
+    "name": "Claude",
+    "tagline": "The owner's collection of Claude-related tools and instructions, starting with Claude Meter.",
+    "about": "A home for Claude-related work, one folder per thing. The first is Claude Meter (meter/): a Chrome extension reads the owner's Claude usage meters every few minutes and sends only the numbers to a Cloudflare Worker, whose dashboard shows used % against time-elapsed % for each period, with a pace label and a run-out projection. It complements the Atlas's daily Usage watch, which reports where the allowance went.",
+    "kind": "collection (Chrome extension + Cloudflare Worker dashboard)",
     "docs": {
-     "readme": "README.md"
+     "readme": "README.md",
+     "agents": "meter/CLAUDE.md"
     },
     "status": {
      "phase": "building",
-     "updated": "2026-12-07",
-     "summary": "Built and tested with sample data; waiting on first deploy and the extension being installed in Chrome.",
+     "updated": "2026-12-09",
+     "summary": "Claude Meter moved in from claude-meter and redesigned so setup is clicks only; waiting on the owner to link Cloudflare and load the extension.",
      "now": [],
      "next": [
-      "Deploy the Worker with npm run setup",
-      "Load the extension in Chrome and confirm the first real sync"
+      "Link the repo in Cloudflare (meter/README Part 1)",
+      "Load the extension and open /setup (Parts 2–3)",
+      "Check the first real sync's raw data"
      ],
      "blocked": []
     },
     "components": [
      {
-      "id": "extension",
-      "name": "Chrome extension",
-      "what": "Reads usage from claude.ai every few minutes and posts the numbers to the Worker; toolbar badge shows 5-hour % by pace.",
+      "id": "meter-extension",
+      "name": "Meter: Chrome extension",
+      "what": "Reads usage from claude.ai every few minutes and posts the numbers to the Worker; picks up its key from /setup; toolbar badge shows 5-hour % by pace.",
       "paths": [
-       "extension/"
+       "meter/extension/"
       ],
       "status": "building"
      },
      {
-      "id": "worker",
-      "name": "Worker",
-      "what": "Stores the latest snapshot and a week of history in Cloudflare KV, behind a write key and a read key.",
+      "id": "meter-worker",
+      "name": "Meter: Worker",
+      "what": "Stores the latest snapshot and a week of history in Cloudflare KV; makes its keys once at /setup; deployed by Cloudflare's GitHub link from meter/.",
       "paths": [
-       "src/index.js",
-       "wrangler.toml"
+       "meter/src/index.js",
+       "meter/wrangler.toml"
       ],
       "status": "building"
      },
      {
-      "id": "dashboard",
-      "name": "Dashboard",
+      "id": "meter-dashboard",
+      "name": "Meter: dashboard",
       "what": "Usage vs time bars, pace label, run-out projection, budget and history chart; works on a phone.",
       "paths": [
-       "public/"
+       "meter/public/"
       ],
       "status": "building"
      }
@@ -7405,17 +7407,49 @@
     "provides": [],
     "consumes": []
    },
-   "manifestSource": "fallback",
+   "manifestSource": "repo",
    "problems": [],
    "gh": {
-    "url": "https://github.com/cdomotor-g/claude-meter"
+    "description": null,
+    "archived": false,
+    "pushed": "2026-12-09T00:53:14Z",
+    "homepage": null,
+    "language": "JavaScript",
+    "url": "https://github.com/cdomotor-g/claude"
    },
-   "commits": [],
+   "commits": [
+    {
+     "sha": "7019fbe",
+     "date": "2026-12-09T00:53:12Z",
+     "msg": "Add Claude Meter (meter/): moved from claude-meter, setup now clicks only",
+     "url": "https://github.com/cdomotor-g/claude/commit/7019fbe0778878a857399493edbb46dbffe31b10"
+    }
+   ],
    "issues": [],
-   "issueCount": null,
+   "issueCount": 0,
    "release": null,
-   "ci": [],
-   "version": null
+   "ci": [
+    {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/claude/actions/runs/48200018809",
+     "date": "2026-12-09T00:53:33Z",
+     "event": "push"
+    },
+    {
+     "name": "Meter tests",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/claude/actions/runs/48200018027",
+     "date": "2026-12-09T00:53:30Z",
+     "event": "push"
+    }
+   ],
+   "version": null,
+   "lastCommit": {
+    "date": "2026-12-09T00:53:12Z"
+   }
   }
  ],
  "links": [
