@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-09T00:54:52.006Z",
- "hash": "183ac9c220c2cba1",
+ "generated": "2026-12-09T05:56:45.116Z",
+ "hash": "9f600f3fc4dd0fd3",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -1056,12 +1056,60 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-08T15:36:05Z",
+    "pushed": "2026-12-09T05:52:16Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
+    {
+     "sha": "857ae90",
+     "date": "2026-12-09T05:52:14Z",
+     "msg": "Station card header: make the Copy pills' style actually apply",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/857ae90f97f1a43c358244c08640c32093246a44"
+    },
+    {
+     "sha": "217e24c",
+     "date": "2026-12-09T05:47:57Z",
+     "msg": "Station card header: smaller grey Copy pills",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/217e24c9edfaf5d4c56c76e424065f31f3adab50"
+    },
+    {
+     "sha": "19490c6",
+     "date": "2026-12-09T05:45:48Z",
+     "msg": "Station card header: quieter grey text-only Copy pills",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/19490c64e02142da23ef16245310067a41d3d6e7"
+    },
+    {
+     "sha": "6b964fc",
+     "date": "2026-12-09T05:43:33Z",
+     "msg": "Station card header: position under the name, with Copy pills for name/number and position",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/6b964fc89bbd2b1e408e9813123fdbcb5c61365a"
+    },
+    {
+     "sha": "38b66b7",
+     "date": "2026-12-09T05:17:20Z",
+     "msg": "Bump the version stamp to 20261209b",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/38b66b72713e0d1a079fb705e39c2abf9087b6e8"
+    },
+    {
+     "sha": "0f0c8f0",
+     "date": "2026-12-09T05:17:17Z",
+     "msg": "Repeaters: filter takes many entries, in boxes, with an any/every switch",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/0f0c8f0eb0eb3ba6e9fb8ad4b147d0a1c71dab47"
+    },
+    {
+     "sha": "0223c44",
+     "date": "2026-12-09T03:57:34Z",
+     "msg": "Council cameras: the weekly refresh — 617 cameras from 49 councils",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/0223c4415a819d593f2954614d69661b3561986f"
+    },
+    {
+     "sha": "afc91b0",
+     "date": "2026-12-09T02:23:22Z",
+     "msg": "Add the Rivers & Catchments tab: transit-map rivers, flood travel times, basin sizes",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/afc91b01be7a2ecc25131bb594f60352b305d895"
+    },
     {
      "sha": "95439cb",
      "date": "2026-12-08T15:36:02Z",
@@ -1085,54 +1133,6 @@
      "date": "2026-12-07T07:01:16Z",
      "msg": "Investigation 06: the northern NSW repeaters and the radio register",
      "url": "https://github.com/cdomotor-g/MegaNet/commit/3a8f1a064882c78bdb638e459b65cf12c3acbaba"
-    },
-    {
-     "sha": "c693049",
-     "date": "2026-12-07T06:17:47Z",
-     "msg": "Stations map: Echoes tool — a station's signal meeting the terrain",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/c6930496f980f243f76a6aff0c14e1bab2df866a"
-    },
-    {
-     "sha": "4bd0776",
-     "date": "2026-12-07T05:56:27Z",
-     "msg": "Station card title leads with the station number (58204 - Boat Harbour (Rous River))",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/4bd07769220c3492a5a445e42c7169a3a1902c9e"
-    },
-    {
-     "sha": "5f96a1f",
-     "date": "2026-12-07T04:32:44Z",
-     "msg": "Investigation 05: the Limpinwood repeater from the radio links, with a 3-D model",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/5f96a1f16ae08fbbd5527a7cab6b7313aadd4d52"
-    },
-    {
-     "sha": "6568531",
-     "date": "2026-12-07T04:00:57Z",
-     "msg": "Investigation guide: lessons from investigation 04",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/65685315d6b1d8f9586d3491af9d7fb9d9330246"
-    },
-    {
-     "sha": "f1a14c7",
-     "date": "2026-12-07T03:52:06Z",
-     "msg": "Investigation 04: repeater ranking before the station ranking",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/f1a14c7c64bc924c0a33a1aa77201e40114afb4f"
-    },
-    {
-     "sha": "d64e5e5",
-     "date": "2026-12-07T03:35:47Z",
-     "msg": "Investigation 04: repeaters ranked from the modelled radio links",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/d64e5e5d1b3d61a57ddf0fb9a6ff3a7470ab5afd"
-    },
-    {
-     "sha": "e80020d",
-     "date": "2026-12-07T03:20:36Z",
-     "msg": "Station card: a Data tab with a small plot of each sensor's last week, each opening Field Data",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/e80020d9b6cccd057a939911035bbec287c3259e"
-    },
-    {
-     "sha": "3856105",
-     "date": "2026-12-07T03:20:28Z",
-     "msg": "Investigation 04: three pages, the bits most hit back in",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/38561056052b1c5b2178dda9c0c7b36f72bf42a3"
     }
    ],
    "issues": [
@@ -2311,6 +2311,70 @@
    "release": null,
    "ci": [
     {
+     "name": "CodeQL",
+     "status": "in_progress",
+     "conclusion": null,
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48239308822",
+     "date": "2026-12-09T05:52:25Z",
+     "event": "push"
+    },
+    {
+     "name": "Web smoke test",
+     "status": "in_progress",
+     "conclusion": null,
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48239308835",
+     "date": "2026-12-09T05:52:34Z",
+     "event": "push"
+    },
+    {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48227427919",
+     "date": "2026-12-09T04:18:33Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Refresh council cameras",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48224537020",
+     "date": "2026-12-09T03:57:38Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Station health",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48214265982",
+     "date": "2026-12-09T02:36:54Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Fade margin re-sweep",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48209031505",
+     "date": "2026-12-09T01:57:41Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos into R2",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48208259870",
+     "date": "2026-12-09T01:51:18Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Data archive into R2",
+     "status": "completed",
+     "conclusion": "failure",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48200263743",
+     "date": "2026-12-09T00:56:59Z",
+     "event": "schedule"
+    },
+    {
      "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
@@ -2333,67 +2397,11 @@
      "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48189819984",
      "date": "2026-12-08T23:46:15Z",
      "event": "schedule"
-    },
-    {
-     "name": "Station health",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48112662384",
-     "date": "2026-12-08T17:00:46Z",
-     "event": "schedule"
-    },
-    {
-     "name": "CodeQL",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48095567432",
-     "date": "2026-12-08T15:41:52Z",
-     "event": "push"
-    },
-    {
-     "name": "Web smoke test",
-     "status": "completed",
-     "conclusion": "failure",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48095567525",
-     "date": "2026-12-08T16:56:59Z",
-     "event": "push"
-    },
-    {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48003081186",
-     "date": "2026-12-08T06:33:09Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Fade margin re-sweep",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47992501125",
-     "date": "2026-12-08T05:13:46Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos into R2",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47990755102",
-     "date": "2026-12-08T05:00:04Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Data archive into R2",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/47981078789",
-     "date": "2026-12-08T03:46:10Z",
-     "event": "schedule"
     }
    ],
-   "version": "20261207f",
+   "version": "20261209f",
    "lastCommit": {
-    "date": "2026-12-08T15:36:02Z"
+    "date": "2026-12-09T05:52:14Z"
    }
   },
   {
@@ -3235,8 +3243,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/48005986258",
-     "date": "2026-12-08T06:53:59Z",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/48232848364",
+     "date": "2026-12-09T05:02:03Z",
      "event": "schedule"
     },
     {
@@ -6240,8 +6248,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/SoRT/actions/runs/48007600898",
-     "date": "2026-12-08T07:05:55Z",
+     "url": "https://github.com/cdomotor-g/SoRT/actions/runs/48237728017",
+     "date": "2026-12-09T05:40:27Z",
      "event": "schedule"
     },
     {
@@ -7365,11 +7373,10 @@
     "status": {
      "phase": "building",
      "updated": "2026-12-09",
-     "summary": "Claude Meter moved in from claude-meter and redesigned so setup is clicks only; waiting on the owner to link Cloudflare and load the extension.",
+     "summary": "Claude Meter is live on Cloudflare with the Chrome extension synced; phone home-screen fix pushed.",
      "now": [],
      "next": [
-      "Link the repo in Cloudflare (meter/README Part 1)",
-      "Load the extension and open /setup (Parts 2–3)",
+      "Open the dashboard link on the iPhone and add it to the Home Screen (meter/README Part 4)",
       "Check the first real sync's raw data"
      ],
      "blocked": []
@@ -7412,12 +7419,24 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-09T00:53:14Z",
+    "pushed": "2026-12-09T01:59:34Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/claude"
    },
    "commits": [
+    {
+     "sha": "3f334aa",
+     "date": "2026-12-09T01:59:32Z",
+     "msg": "Atlas + handover: meter is live; phone fix noted",
+     "url": "https://github.com/cdomotor-g/claude/commit/3f334aa976ca5a4d54de09d5ec2ae79a37492406"
+    },
+    {
+     "sha": "7079101",
+     "date": "2026-12-09T01:59:22Z",
+     "msg": "Meter: keep dashboard key in the address (#k=) so iPhone home-screen icons work",
+     "url": "https://github.com/cdomotor-g/claude/commit/7079101711dd914975df0fe9bb51ccfbb1a32d3a"
+    },
     {
      "sha": "7019fbe",
      "date": "2026-12-09T00:53:12Z",
@@ -7430,25 +7449,25 @@
    "release": null,
    "ci": [
     {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/claude/actions/runs/48200018809",
-     "date": "2026-12-09T00:53:33Z",
-     "event": "push"
-    },
-    {
      "name": "Meter tests",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/claude/actions/runs/48200018027",
-     "date": "2026-12-09T00:53:30Z",
+     "url": "https://github.com/cdomotor-g/claude/actions/runs/48209384986",
+     "date": "2026-12-09T01:59:46Z",
+     "event": "push"
+    },
+    {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/claude/actions/runs/48209385458",
+     "date": "2026-12-09T01:59:46Z",
      "event": "push"
     }
    ],
    "version": null,
    "lastCommit": {
-    "date": "2026-12-09T00:53:12Z"
+    "date": "2026-12-09T01:59:32Z"
    }
   }
  ],
@@ -8015,7 +8034,7 @@
      "commit": "87ab6ed00b060b13b3c91019f58a6da6d56c129d",
      "commitDate": "2026-11-01T23:59:08Z"
     },
-    "behind": 5,
+    "behind": 4,
     "commits": [
      {
       "sha": "61e37fe",
@@ -8040,18 +8059,12 @@
       "date": "2026-11-18T21:43:50Z",
       "msg": "State river gauges: live heights on the map pins and nearby station cards (#295)",
       "url": "https://github.com/cdomotor-g/MegaNet/commit/6b87ed5a844a1399d8641442bd994ce82a312cfc"
-     },
-     {
-      "sha": "05bd80f",
-      "date": "2026-11-08T21:58:26Z",
-      "msg": "Worker: database proxy refuses an encoded slash inside a path segment",
-      "url": "https://github.com/cdomotor-g/MegaNet/commit/05bd80ff73ada8e8406b9603f66e9a9dea42a172"
      }
     ],
     "files": [
      "worker/index.js"
     ],
-    "note": "5 upstream changes to watched files since it was last reviewed (2026-11-01)."
+    "note": "4 upstream changes to watched files since it was last reviewed (2026-11-01)."
    }
   },
   {
@@ -8079,7 +8092,7 @@
      "commit": "28325c4bc9fbe0bdd23e959f6e388952cf46df52",
      "commitDate": "2026-10-25T19:51:36Z"
     },
-    "behind": 8,
+    "behind": 7,
     "commits": [
      {
       "sha": "fd08d16",
@@ -8122,19 +8135,13 @@
       "date": "2026-11-10T12:03:39Z",
       "msg": "Base Stations: Steady signals and What comes in through each (0111)",
       "url": "https://github.com/cdomotor-g/MegaNet/commit/ea1deb2d928885cc0dd1c3eb0fe062f6eb211488"
-     },
-     {
-      "sha": "e18cebe",
-      "date": "2026-11-08T21:58:26Z",
-      "msg": "Base Stations: escape the check percentages a station reports",
-      "url": "https://github.com/cdomotor-g/MegaNet/commit/e18cebe0dad8bfe02764f96935e9192f163ccac9"
      }
     ],
     "files": [
      "docs/base-stations.md",
      "base-stations.js"
     ],
-    "note": "8 upstream changes to watched files since it was last reviewed (2026-10-25)."
+    "note": "7 upstream changes to watched files since it was last reviewed (2026-10-25)."
    }
   },
   {
@@ -9240,7 +9247,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "56 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
+    "note": "64 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
    }
   },
   {
@@ -9270,7 +9277,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "360 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "368 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
