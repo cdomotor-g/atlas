@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12T14:56:34.991Z",
- "hash": "1f8f4724e99e91a2",
+ "generated": "2026-12-13T06:01:13.587Z",
+ "hash": "6b0943e04b0448e5",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -1056,12 +1056,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-11T15:11:53Z",
+    "pushed": "2026-12-12T15:11:32Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
+    {
+     "sha": "a8014a7",
+     "date": "2026-12-12T15:11:30Z",
+     "msg": "CI doctor: Serial Monitor saved sessions — the replay card paints its readings table on the next animation frame, and a slow runner read it ",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/a8014a7cab879266bc3b25ef695a78bb645ea4e1"
+    },
     {
      "sha": "e5e7a5a",
      "date": "2026-12-11T15:11:51Z",
@@ -1127,12 +1133,6 @@
      "date": "2026-12-09T05:17:17Z",
      "msg": "Repeaters: filter takes many entries, in boxes, with an any/every switch",
      "url": "https://github.com/cdomotor-g/MegaNet/commit/0f0c8f0eb0eb3ba6e9fb8ad4b147d0a1c71dab47"
-    },
-    {
-     "sha": "0223c44",
-     "date": "2026-12-09T03:57:34Z",
-     "msg": "Council cameras: the weekly refresh — 617 cameras from 49 councils",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/0223c4415a819d593f2954614d69661b3561986f"
     }
    ],
    "issues": [
@@ -2311,12 +2311,60 @@
    "release": null,
    "ci": [
     {
+     "name": "Data archive into R2",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49072953803",
+     "date": "2026-12-13T05:46:28Z",
+     "event": "schedule"
+    },
+    {
      "name": "Field photos from Dropbox",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48973752453",
-     "date": "2026-12-12T12:23:16Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49068192510",
+     "date": "2026-12-13T04:45:31Z",
      "event": "schedule"
+    },
+    {
+     "name": "Station health",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49023817538",
+     "date": "2026-12-12T20:44:01Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos from the upload API",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48995207993",
+     "date": "2026-12-12T16:04:06Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos from Google Drive",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48994917384",
+     "date": "2026-12-12T16:01:16Z",
+     "event": "schedule"
+    },
+    {
+     "name": "CodeQL",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48989886956",
+     "date": "2026-12-12T15:15:42Z",
+     "event": "push"
+    },
+    {
+     "name": "Web smoke test",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48989886955",
+     "date": "2026-12-12T16:23:14Z",
+     "event": "push"
     },
     {
      "name": "Atlas",
@@ -2341,59 +2389,11 @@
      "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48950981759",
      "date": "2026-12-12T08:12:52Z",
      "event": "schedule"
-    },
-    {
-     "name": "Data archive into R2",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48945553691",
-     "date": "2026-12-12T07:12:46Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Station health",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48933697163",
-     "date": "2026-12-12T05:01:14Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos from the upload API",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48912882762",
-     "date": "2026-12-12T01:27:18Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos from Google Drive",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48912503894",
-     "date": "2026-12-12T01:23:53Z",
-     "event": "schedule"
-    },
-    {
-     "name": "CodeQL",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48810770046",
-     "date": "2026-12-11T15:16:55Z",
-     "event": "push"
-    },
-    {
-     "name": "Web smoke test",
-     "status": "completed",
-     "conclusion": "failure",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/48810769925",
-     "date": "2026-12-11T16:18:40Z",
-     "event": "push"
     }
    ],
    "version": "20261211a",
    "lastCommit": {
-    "date": "2026-12-11T15:11:51Z"
+    "date": "2026-12-12T15:11:30Z"
    }
   },
   {
@@ -9239,7 +9239,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "69 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
+    "note": "70 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
    }
   },
   {
@@ -9269,7 +9269,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "373 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "374 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
