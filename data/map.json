@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T06:01:17.138Z",
- "hash": "6168ccf78b2b4c33",
+ "generated": "2026-12-16T17:25:51.721Z",
+ "hash": "e43c5192bc5ae567",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -1056,12 +1056,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-16T02:09:10Z",
+    "pushed": "2026-12-16T08:51:37Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
+    {
+     "sha": "420e9c9",
+     "date": "2026-12-16T08:51:35Z",
+     "msg": "Council cameras: the weekly refresh — 620 cameras from 49 councils",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/420e9c975a9c3e8fd24c0f711d447271104a9553"
+    },
     {
      "sha": "a8b3f07",
      "date": "2026-12-16T02:09:08Z",
@@ -1127,12 +1133,6 @@
      "date": "2026-12-14T19:27:51Z",
      "msg": "Send-and-check test: a fixed value sent again is not confirmed by the run before",
      "url": "https://github.com/cdomotor-g/MegaNet/commit/63deeb7e0fa3e8932773718b801c8e5ff947764e"
-    },
-    {
-     "sha": "bc5a810",
-     "date": "2026-12-14T19:24:21Z",
-     "msg": "Base stations: one live token a receiver, and the public name follows it (migration 0131)",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/bc5a8109c6d885046235c607b787f30dd45d53cc"
     }
    ],
    "issues": [
@@ -2253,94 +2253,78 @@
      "name": "Station health",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49730497982",
-     "date": "2026-12-16T05:57:16Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49855680193",
+     "date": "2026-12-16T17:11:37Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49707641586",
-     "date": "2026-12-16T03:09:58Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49817813171",
+     "date": "2026-12-16T14:18:23Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from Google Drive",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49707076681",
-     "date": "2026-12-16T03:05:59Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49816538980",
+     "date": "2026-12-16T14:12:21Z",
      "event": "schedule"
-    },
-    {
-     "name": "CodeQL",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49698955952",
-     "date": "2026-12-16T02:14:04Z",
-     "event": "push"
-    },
-    {
-     "name": "Web smoke test",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49698955955",
-     "date": "2026-12-16T03:16:44Z",
-     "event": "push"
-    },
-    {
-     "name": "db-migrate",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49698720171",
-     "date": "2026-12-16T02:07:51Z",
-     "event": "workflow_dispatch"
     },
     {
      "name": "Field photos from Dropbox",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49693900440",
-     "date": "2026-12-16T01:34:25Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49801096457",
+     "date": "2026-12-16T12:52:59Z",
      "event": "schedule"
     },
     {
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49567409767",
-     "date": "2026-12-15T14:48:34Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49758754859",
+     "date": "2026-12-16T08:59:16Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Refresh council cameras",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49757198914",
+     "date": "2026-12-16T08:51:41Z",
      "event": "schedule"
     },
     {
      "name": "Fade margin re-sweep",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49544144107",
-     "date": "2026-12-15T12:52:46Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49746349069",
+     "date": "2026-12-16T07:44:16Z",
      "event": "schedule"
     },
     {
      "name": "Field photos into R2",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49541983676",
-     "date": "2026-12-15T12:39:42Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49746049823",
+     "date": "2026-12-16T07:41:52Z",
      "event": "schedule"
     },
     {
      "name": "Data archive into R2",
      "status": "completed",
-     "conclusion": "failure",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49531162431",
-     "date": "2026-12-15T11:39:11Z",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49740776664",
+     "date": "2026-12-16T07:08:46Z",
      "event": "schedule"
     }
    ],
    "version": "20261216a",
    "lastCommit": {
-    "date": "2026-12-16T02:09:08Z"
+    "date": "2026-12-16T08:51:35Z"
    }
   },
   {
@@ -3038,12 +3022,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-16T03:35:49Z",
+    "pushed": "2026-12-16T09:26:38Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/RPi_ALERT"
    },
    "commits": [
+    {
+     "sha": "4794f25",
+     "date": "2026-12-16T09:26:36Z",
+     "msg": "CI: shellcheck only the shell scripts in os/libexec",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/4794f25367a8d841b217668e20aac42d72e36d6d"
+    },
     {
      "sha": "2d82812",
      "date": "2026-12-16T03:23:15Z",
@@ -3109,12 +3099,6 @@
      "date": "2026-11-18T10:03:09Z",
      "msg": "Clock: systemd's tools installed but systemd not running is as no systemd",
      "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/acef76855b3fc409506ef583c48d63b8f2584956"
-    },
-    {
-     "sha": "babf94c",
-     "date": "2026-11-15T20:00:13Z",
-     "msg": "Installer: set config.json's owner and mode on the file itself, not through its path",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/babf94cbd5284f32d5b74da9ca6a1f037b3403ef"
     }
    ],
    "issues": [
@@ -3184,6 +3168,22 @@
    },
    "ci": [
     {
+     "name": "test",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/49763871916",
+     "date": "2026-12-16T09:29:07Z",
+     "event": "push"
+    },
+    {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/49762598335",
+     "date": "2026-12-16T09:20:11Z",
+     "event": "schedule"
+    },
+    {
      "name": "pages",
      "status": "completed",
      "conclusion": "success",
@@ -3192,33 +3192,17 @@
      "event": "workflow_run"
     },
     {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/49709565832",
-     "date": "2026-12-16T03:23:41Z",
-     "event": "push"
-    },
-    {
      "name": "build-image",
      "status": "completed",
      "conclusion": "success",
      "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/49709563564",
      "date": "2026-12-16T03:35:53Z",
      "event": "workflow_dispatch"
-    },
-    {
-     "name": "test",
-     "status": "completed",
-     "conclusion": "failure",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/49709565376",
-     "date": "2026-12-16T03:25:41Z",
-     "event": "push"
     }
    ],
    "version": "0.26.1",
    "lastCommit": {
-    "date": "2026-12-16T03:23:15Z"
+    "date": "2026-12-16T09:26:36Z"
    }
   },
   {
@@ -4309,8 +4293,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/49580776141",
-     "date": "2026-12-15T15:48:53Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/49766007366",
+     "date": "2026-12-16T09:38:37Z",
      "event": "schedule"
     },
     {
@@ -5114,8 +5098,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/49580078003",
-     "date": "2026-12-15T15:45:53Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/49765938848",
+     "date": "2026-12-16T09:38:16Z",
      "event": "schedule"
     },
     {
@@ -5668,7 +5652,7 @@
      "computer": false,
      "title": "Upstream moved: RPi_ALERT released 0.25.0 (this repository names 0.24.0)",
      "url": "https://github.com/cdomotor-g/open-ALERT/issues/4",
-     "updated": "2026-12-15T15:31:40Z",
+     "updated": "2026-12-16T09:33:05Z",
      "created": "2026-12-15T15:31:40Z",
      "comments": 0,
      "labels": [],
@@ -5701,8 +5685,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/49576956244",
-     "date": "2026-12-15T15:31:44Z",
+     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/49764966656",
+     "date": "2026-12-16T09:33:10Z",
      "event": "schedule"
     },
     {
@@ -6211,8 +6195,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/SoRT/actions/runs/49575113418",
-     "date": "2026-12-15T15:23:41Z",
+     "url": "https://github.com/cdomotor-g/SoRT/actions/runs/49764323812",
+     "date": "2026-12-16T09:29:36Z",
      "event": "schedule"
     },
     {
@@ -7415,8 +7399,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/claude/actions/runs/49571445267",
-     "date": "2026-12-15T15:06:46Z",
+     "url": "https://github.com/cdomotor-g/claude/actions/runs/49762654881",
+     "date": "2026-12-16T09:20:21Z",
      "event": "schedule"
     },
     {
@@ -7529,7 +7513,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "18 newer commits upstream since it was last reviewed (2026-11-08), none to watched files."
+    "note": "19 newer commits upstream since it was last reviewed (2026-11-08), none to watched files."
    }
   },
   {
@@ -9233,7 +9217,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "97 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
+    "note": "98 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
    }
   },
   {
@@ -9263,7 +9247,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "401 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "402 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
