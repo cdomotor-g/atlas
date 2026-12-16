@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T12:05:59.605Z",
- "hash": "dea8fe55f9999bb5",
+ "generated": "2026-12-16T06:01:17.138Z",
+ "hash": "6168ccf78b2b4c33",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -1056,12 +1056,42 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-14T19:28:00Z",
+    "pushed": "2026-12-16T02:09:10Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
+    {
+     "sha": "a8b3f07",
+     "date": "2026-12-16T02:09:08Z",
+     "msg": "Bump the version stamp to 20261216a",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/a8b3f078d196bdf016085be56e0ad7ad9cb3a91d"
+    },
+    {
+     "sha": "5530bf9",
+     "date": "2026-12-16T02:09:06Z",
+     "msg": "A terminal on a base station, from its panel",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/5530bf9798215ca2decb9823554b8dd1914a81e7"
+    },
+    {
+     "sha": "93531d9",
+     "date": "2026-12-16T02:07:25Z",
+     "msg": "0132: terminal.open, a request for a terminal on a base station",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/93531d906bc0526989cbe24d269cd82b4018d4a6"
+    },
+    {
+     "sha": "b342222",
+     "date": "2026-12-15T22:07:57Z",
+     "msg": "Fix the failing site test, keep Station Health fresh, retry the archive's list",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/b3422226359b0b61fa4b051477fa4e14e75af0bd"
+    },
+    {
+     "sha": "053c149",
+     "date": "2026-12-15T15:12:06Z",
+     "msg": "CI doctor: db-checks — migration 0130 on purpose stamps public rows with the account id and reads a2_source_hold by column; expect the id an",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/053c1492d4407e8a123a11e40e0f2fe860912724"
+    },
     {
      "sha": "8998cae",
      "date": "2026-12-14T19:27:57Z",
@@ -1103,36 +1133,6 @@
      "date": "2026-12-14T19:24:21Z",
      "msg": "Base stations: one live token a receiver, and the public name follows it (migration 0131)",
      "url": "https://github.com/cdomotor-g/MegaNet/commit/bc5a8109c6d885046235c607b787f30dd45d53cc"
-    },
-    {
-     "sha": "472635d",
-     "date": "2026-12-14T19:21:30Z",
-     "msg": "Who-edited stamps on public rows: use the account id (migration 0130)",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/472635da390f57759bf1e0c7dc92d3760ad3c21b"
-    },
-    {
-     "sha": "c342b74",
-     "date": "2026-12-14T19:15:53Z",
-     "msg": "Bug reports from the app: tag the title and add a from-app label",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/c342b74460d42a6760126fdf2d1e2900f972a2db"
-    },
-    {
-     "sha": "06a31da",
-     "date": "2026-12-14T15:12:06Z",
-     "msg": "CI doctor: Smoke and Shell — the ERT-A2 sensor setup page (89519dc) added a 66th tab and a 760px breakpoint off the scale; expect 66 tabs, u",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/06a31da7f6012d6e54fa3a8a725f8f264416d25e"
-    },
-    {
-     "sha": "e36ff18",
-     "date": "2026-12-14T09:01:47Z",
-     "msg": "Refresh ACMA RRL data (weekly, extract 2026-12-14)",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/e36ff18f27ee40e8e9cf8e6e097b647ceb158916"
-    },
-    {
-     "sha": "40888b5",
-     "date": "2026-12-14T04:09:44Z",
-     "msg": "Bump version stamp to 20261214c",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/40888b53885213fee6c05d2552596e5b9fa4daf1"
     }
    ],
    "issues": [
@@ -2250,121 +2250,97 @@
    "release": null,
    "ci": [
     {
-     "name": "Data archive into R2",
+     "name": "Station health",
      "status": "completed",
-     "conclusion": "failure",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49531162431",
-     "date": "2026-12-15T11:39:11Z",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49730497982",
+     "date": "2026-12-16T05:57:16Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49489301882",
-     "date": "2026-12-15T07:35:17Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49707641586",
+     "date": "2026-12-16T03:09:58Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from Google Drive",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49488737176",
-     "date": "2026-12-15T07:31:37Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos from Dropbox",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49473181495",
-     "date": "2026-12-15T05:42:46Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49707076681",
+     "date": "2026-12-16T03:05:59Z",
      "event": "schedule"
     },
     {
      "name": "CodeQL",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49372885307",
-     "date": "2026-12-14T19:33:40Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49698955952",
+     "date": "2026-12-16T02:14:04Z",
      "event": "push"
     },
     {
      "name": "Web smoke test",
      "status": "completed",
-     "conclusion": "failure",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49372885309",
-     "date": "2026-12-14T20:41:28Z",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49698955955",
+     "date": "2026-12-16T03:16:44Z",
      "event": "push"
     },
     {
      "name": "db-migrate",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49372135892",
-     "date": "2026-12-14T19:24:51Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49698720171",
+     "date": "2026-12-16T02:07:51Z",
      "event": "workflow_dispatch"
     },
     {
-     "name": "Station health",
+     "name": "Field photos from Dropbox",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49318870142",
-     "date": "2026-12-14T15:15:21Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Refresh ACMA RRL data",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49249385407",
-     "date": "2026-12-14T09:01:54Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49693900440",
+     "date": "2026-12-16T01:34:25Z",
      "event": "schedule"
     },
     {
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49247063850",
-     "date": "2026-12-14T08:45:10Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Snapshot stations.json from the database",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49244509856",
-     "date": "2026-12-14T08:29:20Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49567409767",
+     "date": "2026-12-15T14:48:34Z",
      "event": "schedule"
     },
     {
      "name": "Fade margin re-sweep",
      "status": "completed",
-     "conclusion": "failure",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49227969478",
-     "date": "2026-12-14T06:34:21Z",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49544144107",
+     "date": "2026-12-15T12:52:46Z",
      "event": "schedule"
     },
     {
      "name": "Field photos into R2",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49226888232",
-     "date": "2026-12-14T06:25:51Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49541983676",
+     "date": "2026-12-15T12:39:42Z",
      "event": "schedule"
     },
     {
-     "name": "Roadmap sync",
+     "name": "Data archive into R2",
      "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49125934671",
-     "date": "2026-12-13T15:10:12Z",
-     "event": "push"
+     "conclusion": "failure",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49531162431",
+     "date": "2026-12-15T11:39:11Z",
+     "event": "schedule"
     }
    ],
-   "version": "20261215c",
+   "version": "20261216a",
    "lastCommit": {
-    "date": "2026-12-14T19:27:57Z"
+    "date": "2026-12-16T02:09:08Z"
    }
   },
   {
@@ -2591,7 +2567,8 @@
      "bench_test": "docs/bench-test.md",
      "survey": "docs/survey.md",
      "release_signing": "docs/release-signing.md",
-     "research": "docs/research.md"
+     "research": "docs/research.md",
+     "terminal": "docs/terminal.md"
     },
     "version": {
      "file": "agent/package.json",
@@ -2600,9 +2577,11 @@
     },
     "status": {
      "phase": "beta",
-     "updated": "2026-12-15",
+     "updated": "2026-12-16",
      "summary": "Version 0.24 is for a base station on an organisation's own network, where somebody asks what listens, who is let in and what is on record: the dashboard can be kept to one address or off the network, answer to the name the organisation's DNS gives it, sit behind a reverse proxy that gives it HTTPS, and ask for a login before anything is read — four settings, each as before until it is set and each set only on the base station itself — and every login attempt is a line in the log with the caller's address. The agent no longer names the Pi's Wi-Fi device, reads its settings file from /etc/rpi-alert.conf where there is no boot partition, and trusts the clock in a container: it runs on any Debian or Ubuntu computer, where open-ALERT's firmware layer is the supported way to install it. 0.23 gets a base station back online by itself when it loses touch with Flood-Net. 18 Bateson runs one RTL-SDR stick with five channels; the bench test with a V4 stick, a Quansheng radio and an ERT-A2 has not been done.",
      "now": [
+      "v0.26.1: the dashboard loads again — 0.26.0's page stopped while starting and sat on connecting…, with no charts or forms; the agent and Flood-Net were not affected",
+      "v0.26.0: a terminal when SSH is not there — on the Pi's own screen, on the dashboard (home network, after its login) and from Flood-Net's Base Stations tab, the last two off until turned on at the Pi; each asks for a Linux login, every session logged; Repair SSH says why SSH will not start; install a chosen release from the dashboard",
       "v0.25.0: what it heard, on the Overview — station names on the waterfall; a board of every station heard this week with its route, signal and a seven-day chart; quiet stations and nearby repeaters never heard; Flood-Net, version and updates at a glance; read rate and noise floor per receiver",
       "v0.24.1: automatic updates work again — the 0.24.0 updater stopped every install it started by itself; a base station already on 0.24.0 needs one update by hand (sudo rpi-alert-update --ref v0.24.1)",
       "v0.24.0: on a managed network — the dashboard on one address or off the network, under the name DNS gives it, behind a reverse proxy, a login for everything; every login attempt and change of password in the log; Wi-Fi on whichever device the computer has; /etc/rpi-alert.conf; the clock in a container",
@@ -3059,12 +3038,24 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-15T05:47:27Z",
+    "pushed": "2026-12-16T03:35:49Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/RPi_ALERT"
    },
    "commits": [
+    {
+     "sha": "2d82812",
+     "date": "2026-12-16T03:23:15Z",
+     "msg": "0.26.1: the dashboard loads again",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/2d82812f13c0a0574d80d8ddd5de1535cf3b6d53"
+    },
+    {
+     "sha": "0b3c4ec",
+     "date": "2026-12-16T02:03:11Z",
+     "msg": "0.26.0: a terminal on the Pi, its dashboard and Flood-Net",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/0b3c4ecebb123905045228d564b4d4c99927014a"
+    },
     {
      "sha": "6b1f95d",
      "date": "2026-12-15T05:35:03Z",
@@ -3124,18 +3115,6 @@
      "date": "2026-11-15T20:00:13Z",
      "msg": "Installer: set config.json's owner and mode on the file itself, not through its path",
      "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/babf94cbd5284f32d5b74da9ca6a1f037b3403ef"
-    },
-    {
-     "sha": "a53bc9d",
-     "date": "2026-11-15T20:00:13Z",
-     "msg": "Updater: take the latest release only when its tag is a version number",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/a53bc9df2f6573d527e48436dd5ae71ff6dfd6a5"
-    },
-    {
-     "sha": "37fee8b",
-     "date": "2026-11-10T23:46:54Z",
-     "msg": "Test: light against lean timed over the bursts together, not each one",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/37fee8bc3a15a4b6b624bd4ae6ae299610300aae"
     }
    ],
    "issues": [
@@ -3199,47 +3178,47 @@
    ],
    "issueCount": 3,
    "release": {
-    "tag": "v0.25.0",
-    "date": "2026-12-15T05:47:27Z",
-    "url": "https://github.com/cdomotor-g/RPi_ALERT/releases/tag/v0.25.0"
+    "tag": "v0.26.1",
+    "date": "2026-12-16T03:35:49Z",
+    "url": "https://github.com/cdomotor-g/RPi_ALERT/releases/tag/v0.26.1"
    },
    "ci": [
     {
      "name": "pages",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/49473845428",
-     "date": "2026-12-15T05:47:49Z",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/49711342711",
+     "date": "2026-12-16T03:36:23Z",
      "event": "workflow_run"
-    },
-    {
-     "name": "build-image",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/49472178297",
-     "date": "2026-12-15T05:47:30Z",
-     "event": "workflow_dispatch"
     },
     {
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/49472163315",
-     "date": "2026-12-15T05:35:33Z",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/49709565832",
+     "date": "2026-12-16T03:23:41Z",
      "event": "push"
+    },
+    {
+     "name": "build-image",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/49709563564",
+     "date": "2026-12-16T03:35:53Z",
+     "event": "workflow_dispatch"
     },
     {
      "name": "test",
      "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/49472162902",
-     "date": "2026-12-15T05:37:38Z",
+     "conclusion": "failure",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/49709565376",
+     "date": "2026-12-16T03:25:41Z",
      "event": "push"
     }
    ],
-   "version": "0.25.0",
+   "version": "0.26.1",
    "lastCommit": {
-    "date": "2026-12-15T05:35:03Z"
+    "date": "2026-12-16T03:23:15Z"
    }
   },
   {
@@ -4330,8 +4309,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/49257176830",
-     "date": "2026-12-14T09:43:34Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/49580776141",
+     "date": "2026-12-15T15:48:53Z",
      "event": "schedule"
     },
     {
@@ -5132,19 +5111,19 @@
    },
    "ci": [
     {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/49580078003",
+     "date": "2026-12-15T15:45:53Z",
+     "event": "schedule"
+    },
+    {
      "name": "Refresh firmware",
      "status": "completed",
      "conclusion": "success",
      "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/49371580406",
      "date": "2026-12-14T19:22:28Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/49257018939",
-     "date": "2026-12-14T09:42:41Z",
      "event": "schedule"
     },
     {
@@ -5679,6 +5658,25 @@
    ],
    "issues": [
     {
+     "n": 4,
+     "raw": "[Standalone] [Sonnet5/Med] Upstream moved: RPi_ALERT released 0.25.0 (this repository names 0.24.0)",
+     "structure": "standalone",
+     "parent": null,
+     "model": "Sonnet5",
+     "effort": "Med",
+     "human": false,
+     "computer": false,
+     "title": "Upstream moved: RPi_ALERT released 0.25.0 (this repository names 0.24.0)",
+     "url": "https://github.com/cdomotor-g/open-ALERT/issues/4",
+     "updated": "2026-12-15T15:31:40Z",
+     "created": "2026-12-15T15:31:40Z",
+     "comments": 0,
+     "labels": [],
+     "mentions": [
+      "rpi_alert"
+     ]
+    },
+    {
      "n": 2,
      "raw": "[Standalone] [Sonnet5/Low] Give every blocker in atlas.json an id",
      "structure": "standalone",
@@ -5696,15 +5694,15 @@
      "mentions": []
     }
    ],
-   "issueCount": 1,
+   "issueCount": 2,
    "release": null,
    "ci": [
     {
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/49255713904",
-     "date": "2026-12-14T09:35:28Z",
+     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/49576956244",
+     "date": "2026-12-15T15:31:44Z",
      "event": "schedule"
     },
     {
@@ -6213,8 +6211,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/SoRT/actions/runs/49254631604",
-     "date": "2026-12-14T09:29:31Z",
+     "url": "https://github.com/cdomotor-g/SoRT/actions/runs/49575113418",
+     "date": "2026-12-15T15:23:41Z",
      "event": "schedule"
     },
     {
@@ -7417,8 +7415,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/claude/actions/runs/49251122065",
-     "date": "2026-12-14T09:09:16Z",
+     "url": "https://github.com/cdomotor-g/claude/actions/runs/49571445267",
+     "date": "2026-12-15T15:06:46Z",
      "event": "schedule"
     },
     {
@@ -7531,7 +7529,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "16 newer commits upstream since it was last reviewed (2026-11-08), none to watched files."
+    "note": "18 newer commits upstream since it was last reviewed (2026-11-08), none to watched files."
    }
   },
   {
@@ -8005,8 +8003,20 @@
      "commit": "87ab6ed00b060b13b3c91019f58a6da6d56c129d",
      "commitDate": "2026-11-01T23:59:08Z"
     },
-    "behind": 4,
+    "behind": 6,
     "commits": [
+     {
+      "sha": "5530bf9",
+      "date": "2026-12-16T02:09:06Z",
+      "msg": "A terminal on a base station, from its panel",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/5530bf9798215ca2decb9823554b8dd1914a81e7"
+     },
+     {
+      "sha": "b342222",
+      "date": "2026-12-15T22:07:57Z",
+      "msg": "Fix the failing site test, keep Station Health fresh, retry the archive's list",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/b3422226359b0b61fa4b051477fa4e14e75af0bd"
+     },
      {
       "sha": "61e37fe",
       "date": "2026-12-02T06:09:42Z",
@@ -8035,7 +8045,7 @@
     "files": [
      "worker/index.js"
     ],
-    "note": "4 upstream changes to watched files since it was last reviewed (2026-11-01)."
+    "note": "6 upstream changes to watched files since it was last reviewed (2026-11-01)."
    }
   },
   {
@@ -8063,8 +8073,14 @@
      "commit": "28325c4bc9fbe0bdd23e959f6e388952cf46df52",
      "commitDate": "2026-10-25T19:51:36Z"
     },
-    "behind": 6,
+    "behind": 7,
     "commits": [
+     {
+      "sha": "5530bf9",
+      "date": "2026-12-16T02:09:06Z",
+      "msg": "A terminal on a base station, from its panel",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/5530bf9798215ca2decb9823554b8dd1914a81e7"
+     },
      {
       "sha": "fd08d16",
       "date": "2026-11-12T23:39:24Z",
@@ -8106,7 +8122,7 @@
      "docs/base-stations.md",
      "base-stations.js"
     ],
-    "note": "6 upstream changes to watched files since it was last reviewed (2026-10-25)."
+    "note": "7 upstream changes to watched files since it was last reviewed (2026-10-25)."
    }
   },
   {
@@ -8809,13 +8825,13 @@
     "state": "behind",
     "since": {
      "version": "0.24.0",
-     "latest": "0.25.0",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/releases/tag/v0.25.0"
+     "latest": "0.26.1",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/releases/tag/v0.26.1"
     },
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "Says 0.24.0; the latest release is 0.25.0."
+    "note": "Says 0.24.0; the latest release is 0.26.1."
    }
   },
   {
@@ -9100,8 +9116,14 @@
      "commit": "9596371bc92e6cb1ee6f9881cce8c08d28dcd3af",
      "commitDate": "2026-11-18T23:58:50Z"
     },
-    "behind": 1,
+    "behind": 2,
     "commits": [
+     {
+      "sha": "0b3c4ec",
+      "date": "2026-12-16T02:03:11Z",
+      "msg": "0.26.0: a terminal on the Pi, its dashboard and Flood-Net",
+      "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/0b3c4ecebb123905045228d564b4d4c99927014a"
+     },
      {
       "sha": "6b1f95d",
       "date": "2026-12-15T05:35:03Z",
@@ -9110,9 +9132,11 @@
      }
     ],
     "files": [
-     "agent/lib/devices/sdr.js"
+     "agent/lib/devices/sdr.js",
+     "docs/configuration.md",
+     "os/install.sh"
     ],
-    "note": "1 upstream change to watched files since it was last reviewed (2026-11-19)."
+    "note": "2 upstream changes to watched files since it was last reviewed (2026-11-19)."
    }
   },
   {
@@ -9209,7 +9233,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "92 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
+    "note": "97 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
    }
   },
   {
@@ -9239,7 +9263,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "396 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "401 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
@@ -9439,6 +9463,13 @@
    "n": 1,
    "title": "Upstream moved: quansheng_alert_v3 changed screens",
    "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/issues/1"
+  },
+  {
+   "in": "open-alert",
+   "about": "rpi-alert",
+   "n": 4,
+   "title": "Upstream moved: RPi_ALERT released 0.25.0 (this repository names 0.24.0)",
+   "url": "https://github.com/cdomotor-g/open-ALERT/issues/4"
   }
  ],
  "asks": [
