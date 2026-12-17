@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T17:25:51.721Z",
- "hash": "e43c5192bc5ae567",
+ "generated": "2026-12-17T00:21:10.718Z",
+ "hash": "641cf88cabfec24d",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -1056,12 +1056,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-16T08:51:37Z",
+    "pushed": "2026-12-17T00:13:34Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
+    {
+     "sha": "a4c675d",
+     "date": "2026-12-17T00:13:31Z",
+     "msg": "Ctrl+K and the find box ignore leading zeros on station numbers and ALERT addresses",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/a4c675de6500aa3b4bd1a99b7ed2d816d9bf5f80"
+    },
     {
      "sha": "420e9c9",
      "date": "2026-12-16T08:51:35Z",
@@ -1127,12 +1133,6 @@
      "date": "2026-12-14T19:27:51Z",
      "msg": "HFEM decoder: refuse a second sensor that becomes the same channel",
      "url": "https://github.com/cdomotor-g/MegaNet/commit/32f35d3e06c7ee473c7169210a28c775eea4736a"
-    },
-    {
-     "sha": "63deeb7",
-     "date": "2026-12-14T19:27:51Z",
-     "msg": "Send-and-check test: a fixed value sent again is not confirmed by the run before",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/63deeb7e0fa3e8932773718b801c8e5ff947764e"
     }
    ],
    "issues": [
@@ -2250,81 +2250,81 @@
    "release": null,
    "ci": [
     {
+     "name": "Web smoke test",
+     "status": "in_progress",
+     "conclusion": null,
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49939250679",
+     "date": "2026-12-17T00:13:45Z",
+     "event": "push"
+    },
+    {
+     "name": "CodeQL",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49939250687",
+     "date": "2026-12-17T00:19:10Z",
+     "event": "push"
+    },
+    {
      "name": "Station health",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49855680193",
-     "date": "2026-12-16T17:11:37Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos from the upload API",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49817813171",
-     "date": "2026-12-16T14:18:23Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos from Google Drive",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49816538980",
-     "date": "2026-12-16T14:12:21Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos from Dropbox",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49801096457",
-     "date": "2026-12-16T12:52:59Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49758754859",
-     "date": "2026-12-16T08:59:16Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Refresh council cameras",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49757198914",
-     "date": "2026-12-16T08:51:41Z",
-     "event": "schedule"
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49939117760",
+     "date": "2026-12-17T00:14:09Z",
+     "event": "workflow_dispatch"
     },
     {
      "name": "Fade margin re-sweep",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49746349069",
-     "date": "2026-12-16T07:44:16Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49928331946",
+     "date": "2026-12-16T23:09:22Z",
      "event": "schedule"
     },
     {
      "name": "Field photos into R2",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49746049823",
-     "date": "2026-12-16T07:41:52Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49927192866",
+     "date": "2026-12-16T23:02:34Z",
      "event": "schedule"
     },
     {
      "name": "Data archive into R2",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49740776664",
-     "date": "2026-12-16T07:08:46Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49918912302",
+     "date": "2026-12-16T22:18:47Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos from the upload API",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49918425435",
+     "date": "2026-12-16T22:15:03Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos from Google Drive",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49918236796",
+     "date": "2026-12-16T22:14:03Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos from Dropbox",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49909247010",
+     "date": "2026-12-16T21:28:21Z",
      "event": "schedule"
     }
    ],
-   "version": "20261216a",
+   "version": "20261217a",
    "lastCommit": {
-    "date": "2026-12-16T08:51:35Z"
+    "date": "2026-12-17T00:13:31Z"
    }
   },
   {
@@ -8057,7 +8057,7 @@
      "commit": "28325c4bc9fbe0bdd23e959f6e388952cf46df52",
      "commitDate": "2026-10-25T19:51:36Z"
     },
-    "behind": 7,
+    "behind": 6,
     "commits": [
      {
       "sha": "5530bf9",
@@ -8094,19 +8094,13 @@
       "date": "2026-11-10T23:30:03Z",
       "msg": "0113: the administrators are emailed when a base station goes offline, and when it is back",
       "url": "https://github.com/cdomotor-g/MegaNet/commit/024b90b1cef44a1f8fc3da3a6e02b5a424b6b868"
-     },
-     {
-      "sha": "740ac25",
-      "date": "2026-11-10T23:02:41Z",
-      "msg": "Base Stations: what comes in through each, broken down, and a day's numbers on its bar",
-      "url": "https://github.com/cdomotor-g/MegaNet/commit/740ac25660c0ea0d768da3d1d895f746c1453221"
      }
     ],
     "files": [
      "docs/base-stations.md",
      "base-stations.js"
     ],
-    "note": "7 upstream changes to watched files since it was last reviewed (2026-10-25)."
+    "note": "6 upstream changes to watched files since it was last reviewed (2026-10-25)."
    }
   },
   {
@@ -9217,7 +9211,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "98 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
+    "note": "99 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
    }
   },
   {
@@ -9247,7 +9241,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "402 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "403 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
