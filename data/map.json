@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T13:29:36.756Z",
- "hash": "b187fcc446067102",
+ "generated": "2026-12-17T19:49:17.645Z",
+ "hash": "4af5f29b821cd597",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -1056,12 +1056,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-17T03:33:02Z",
+    "pushed": "2026-12-17T15:10:49Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
+    {
+     "sha": "498368f",
+     "date": "2026-12-17T15:10:47Z",
+     "msg": "CI doctor: Dialogs — the siting report's failure path called the browser's alert(); say it with a Toast",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/498368fcb526d6248ba7b39d13ebfe4805ba6e23"
+    },
     {
      "sha": "609d204",
      "date": "2026-12-17T03:33:00Z",
@@ -1127,12 +1133,6 @@
      "date": "2026-12-14T19:27:52Z",
      "msg": "Field Data at daily resolution: include the last day, and read daily dates as local days",
      "url": "https://github.com/cdomotor-g/MegaNet/commit/ca48e32cea14dce51dffc1ed0d27529aa53a451c"
-    },
-    {
-     "sha": "7cdcbe8",
-     "date": "2026-12-14T19:27:51Z",
-     "msg": "ARRO Data: a quality code's index no longer wraps past 255 labels",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/7cdcbe81989ecc2f2dc02e46009845b03666afcf"
     }
    ],
    "issues": [
@@ -2253,54 +2253,62 @@
      "name": "Station health",
      "status": "in_progress",
      "conclusion": null,
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50063849577",
-     "date": "2026-12-17T13:27:51Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50142327455",
+     "date": "2026-12-17T19:47:52Z",
      "event": "workflow_dispatch"
+    },
+    {
+     "name": "Field photos from Dropbox",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50138480114",
+     "date": "2026-12-17T19:28:41Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Data archive into R2",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50135432658",
+     "date": "2026-12-17T19:15:42Z",
+     "event": "schedule"
     },
     {
      "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50014045494",
-     "date": "2026-12-17T08:50:17Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50088396005",
+     "date": "2026-12-17T15:27:09Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from Google Drive",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50013469208",
-     "date": "2026-12-17T08:46:47Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50087900954",
+     "date": "2026-12-17T15:24:53Z",
      "event": "schedule"
-    },
-    {
-     "name": "Field photos from Dropbox",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50005172357",
-     "date": "2026-12-17T07:56:20Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Web smoke test",
-     "status": "completed",
-     "conclusion": "failure",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49968563832",
-     "date": "2026-12-17T04:39:24Z",
-     "event": "push"
     },
     {
      "name": "CodeQL",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49968563868",
-     "date": "2026-12-17T03:37:57Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50084909175",
+     "date": "2026-12-17T15:16:51Z",
+     "event": "push"
+    },
+    {
+     "name": "Web smoke test",
+     "status": "completed",
+     "conclusion": "failure",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50084909224",
+     "date": "2026-12-17T16:36:13Z",
      "event": "push"
     }
    ],
-   "version": "20261217b",
+   "version": "20261217c",
    "lastCommit": {
-    "date": "2026-12-17T03:33:00Z"
+    "date": "2026-12-17T15:10:47Z"
    }
   },
   {
@@ -8039,7 +8047,7 @@
      "commit": "28325c4bc9fbe0bdd23e959f6e388952cf46df52",
      "commitDate": "2026-10-25T19:51:36Z"
     },
-    "behind": 5,
+    "behind": 4,
     "commits": [
      {
       "sha": "5530bf9",
@@ -8064,19 +8072,13 @@
       "date": "2026-11-10T23:51:08Z",
       "msg": "Base Stations: the stations nobody has registered, and whose they might be; joint owners under each",
       "url": "https://github.com/cdomotor-g/MegaNet/commit/4262157db0f31ca873def4b0da8374259d9c6561"
-     },
-     {
-      "sha": "f0cc92c",
-      "date": "2026-11-10T23:37:43Z",
-      "msg": "Base Stations: who is emailed when one goes offline, and each station's own account of losing touch; roadmap revision 254 (#288 opened)",
-      "url": "https://github.com/cdomotor-g/MegaNet/commit/f0cc92c3a5871a6dcdc081785c39edd3ded4c5c8"
      }
     ],
     "files": [
      "docs/base-stations.md",
      "base-stations.js"
     ],
-    "note": "5 upstream changes to watched files since it was last reviewed (2026-10-25)."
+    "note": "4 upstream changes to watched files since it was last reviewed (2026-10-25)."
    }
   },
   {
@@ -9193,7 +9195,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "101 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
+    "note": "102 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
    }
   },
   {
@@ -9223,7 +9225,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "405 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "406 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
