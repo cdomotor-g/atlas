@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T00:21:10.718Z",
- "hash": "641cf88cabfec24d",
+ "generated": "2026-12-17T06:12:01.461Z",
+ "hash": "dc84a8fe7f940642",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -1056,12 +1056,24 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-17T00:13:34Z",
+    "pushed": "2026-12-17T03:33:02Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
+    {
+     "sha": "609d204",
+     "date": "2026-12-17T03:33:00Z",
+     "msg": "Stamp v=20261217b for the siting report",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/609d204e222474fa4b472f792e5ea9bb0bf1c949"
+    },
+    {
+     "sha": "1893560",
+     "date": "2026-12-17T03:32:35Z",
+     "msg": "Siting report: a button on each station card makes a screening-only siting PDF, and the API and MCP serve the same report",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/1893560e48e5202f79193d277c0342ee03cb23e2"
+    },
     {
      "sha": "a4c675d",
      "date": "2026-12-17T00:13:31Z",
@@ -1121,18 +1133,6 @@
      "date": "2026-12-14T19:27:51Z",
      "msg": "ARRO Data: a quality code's index no longer wraps past 255 labels",
      "url": "https://github.com/cdomotor-g/MegaNet/commit/7cdcbe81989ecc2f2dc02e46009845b03666afcf"
-    },
-    {
-     "sha": "5d79704",
-     "date": "2026-12-14T19:27:51Z",
-     "msg": "ERT-A2 decoder: read a long logger table (a few months of rows)",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/5d7970463d186402e779a878ce527adc1b6e8716"
-    },
-    {
-     "sha": "32f35d3",
-     "date": "2026-12-14T19:27:51Z",
-     "msg": "HFEM decoder: refuse a second sensor that becomes the same channel",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/32f35d3e06c7ee473c7169210a28c775eea4736a"
     }
    ],
    "issues": [
@@ -2250,28 +2250,60 @@
    "release": null,
    "ci": [
     {
-     "name": "Web smoke test",
-     "status": "in_progress",
-     "conclusion": null,
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49939250679",
-     "date": "2026-12-17T00:13:45Z",
-     "event": "push"
+     "name": "Station health",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49988583259",
+     "date": "2026-12-17T06:04:56Z",
+     "event": "workflow_dispatch"
     },
     {
      "name": "CodeQL",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49939250687",
-     "date": "2026-12-17T00:19:10Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49968563868",
+     "date": "2026-12-17T03:37:57Z",
      "event": "push"
     },
     {
-     "name": "Station health",
+     "name": "Web smoke test",
+     "status": "completed",
+     "conclusion": "failure",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49968563832",
+     "date": "2026-12-17T04:39:24Z",
+     "event": "push"
+    },
+    {
+     "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49939117760",
-     "date": "2026-12-17T00:14:09Z",
-     "event": "workflow_dispatch"
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49960500305",
+     "date": "2026-12-17T02:35:10Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos from Google Drive",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49959924686",
+     "date": "2026-12-17T02:31:04Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos from Dropbox",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49954392767",
+     "date": "2026-12-17T01:52:28Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49946784323",
+     "date": "2026-12-17T01:01:49Z",
+     "event": "schedule"
     },
     {
      "name": "Fade margin re-sweep",
@@ -2296,35 +2328,11 @@
      "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49918912302",
      "date": "2026-12-16T22:18:47Z",
      "event": "schedule"
-    },
-    {
-     "name": "Field photos from the upload API",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49918425435",
-     "date": "2026-12-16T22:15:03Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos from Google Drive",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49918236796",
-     "date": "2026-12-16T22:14:03Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos from Dropbox",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/49909247010",
-     "date": "2026-12-16T21:28:21Z",
-     "event": "schedule"
     }
    ],
-   "version": "20261217a",
+   "version": "20261217b",
    "lastCommit": {
-    "date": "2026-12-17T00:13:31Z"
+    "date": "2026-12-17T03:33:00Z"
    }
   },
   {
@@ -3168,20 +3176,20 @@
    },
    "ci": [
     {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/49951930464",
+     "date": "2026-12-17T01:36:01Z",
+     "event": "schedule"
+    },
+    {
      "name": "test",
      "status": "completed",
      "conclusion": "success",
      "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/49763871916",
      "date": "2026-12-16T09:29:07Z",
      "event": "push"
-    },
-    {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/49762598335",
-     "date": "2026-12-16T09:20:11Z",
-     "event": "schedule"
     },
     {
      "name": "pages",
@@ -4293,8 +4301,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/49766007366",
-     "date": "2026-12-16T09:38:37Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/49955011843",
+     "date": "2026-12-17T01:56:58Z",
      "event": "schedule"
     },
     {
@@ -5098,8 +5106,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/49765938848",
-     "date": "2026-12-16T09:38:16Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/49954949312",
+     "date": "2026-12-17T01:56:35Z",
      "event": "schedule"
     },
     {
@@ -5685,8 +5693,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/49764966656",
-     "date": "2026-12-16T09:33:10Z",
+     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/49954139241",
+     "date": "2026-12-17T01:51:07Z",
      "event": "schedule"
     },
     {
@@ -6108,12 +6116,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-05T20:12:44Z",
+    "pushed": "2026-12-17T03:47:49Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/SoRT"
    },
    "commits": [
+    {
+     "sha": "3a80377",
+     "date": "2026-12-17T03:47:47Z",
+     "msg": "v2: Stakeholder Engagement team for tasks, with its request-form reminder",
+     "url": "https://github.com/cdomotor-g/SoRT/commit/3a80377e970cd92ce45c630c41c780c9167dc239"
+    },
     {
      "sha": "07a2438",
      "date": "2026-12-05T20:12:43Z",
@@ -6179,12 +6193,6 @@
      "date": "2026-11-25T06:01:07Z",
      "msg": "Several people in one session at once, with a soft lock per question",
      "url": "https://github.com/cdomotor-g/SoRT/commit/051190fa728b3eb8eb3098c213bb4155c1c64d32"
-    },
-    {
-     "sha": "29251fd",
-     "date": "2026-11-24T23:33:18Z",
-     "msg": "Welcome back dialog: highlight Start a new session, plain Resume button",
-     "url": "https://github.com/cdomotor-g/SoRT/commit/29251fd992162d38f30bf46fb297cabfa4b948e1"
     }
    ],
    "issues": [],
@@ -6192,25 +6200,25 @@
    "release": null,
    "ci": [
     {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/SoRT/actions/runs/49764323812",
-     "date": "2026-12-16T09:29:36Z",
-     "event": "schedule"
-    },
-    {
      "name": "pages build and deployment",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/SoRT/actions/runs/47564054414",
-     "date": "2026-12-05T20:13:29Z",
+     "url": "https://github.com/cdomotor-g/SoRT/actions/runs/49970537363",
+     "date": "2026-12-17T03:48:32Z",
      "event": "dynamic"
+    },
+    {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/SoRT/actions/runs/49953479211",
+     "date": "2026-12-17T01:46:22Z",
+     "event": "schedule"
     }
    ],
    "version": null,
    "lastCommit": {
-    "date": "2026-12-05T20:12:43Z"
+    "date": "2026-12-17T03:47:47Z"
    }
   },
   {
@@ -7399,8 +7407,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/claude/actions/runs/49762654881",
-     "date": "2026-12-16T09:20:21Z",
+     "url": "https://github.com/cdomotor-g/claude/actions/runs/49951922036",
+     "date": "2026-12-17T01:35:41Z",
      "event": "schedule"
     },
     {
@@ -7694,8 +7702,14 @@
      "commit": "74bfe23d2f8fe40650a2c702ef7a7727c98f2db2",
      "commitDate": "2026-11-01T18:27:53Z"
     },
-    "behind": 2,
+    "behind": 3,
     "commits": [
+     {
+      "sha": "3a80377",
+      "date": "2026-12-17T03:47:47Z",
+      "msg": "v2: Stakeholder Engagement team for tasks, with its request-form reminder",
+      "url": "https://github.com/cdomotor-g/SoRT/commit/3a80377e970cd92ce45c630c41c780c9167dc239"
+     },
      {
       "sha": "ca811ba",
       "date": "2026-11-05T06:47:47Z",
@@ -7712,7 +7726,7 @@
     "files": [
      "v2/js/tasks.js"
     ],
-    "note": "2 upstream changes to watched files since it was last reviewed (2026-11-01)."
+    "note": "3 upstream changes to watched files since it was last reviewed (2026-11-01)."
    }
   },
   {
@@ -8057,7 +8071,7 @@
      "commit": "28325c4bc9fbe0bdd23e959f6e388952cf46df52",
      "commitDate": "2026-10-25T19:51:36Z"
     },
-    "behind": 6,
+    "behind": 5,
     "commits": [
      {
       "sha": "5530bf9",
@@ -8088,19 +8102,13 @@
       "date": "2026-11-10T23:37:43Z",
       "msg": "Base Stations: who is emailed when one goes offline, and each station's own account of losing touch; roadmap revision 254 (#288 opened)",
       "url": "https://github.com/cdomotor-g/MegaNet/commit/f0cc92c3a5871a6dcdc081785c39edd3ded4c5c8"
-     },
-     {
-      "sha": "024b90b",
-      "date": "2026-11-10T23:30:03Z",
-      "msg": "0113: the administrators are emailed when a base station goes offline, and when it is back",
-      "url": "https://github.com/cdomotor-g/MegaNet/commit/024b90b1cef44a1f8fc3da3a6e02b5a424b6b868"
      }
     ],
     "files": [
      "docs/base-stations.md",
      "base-stations.js"
     ],
-    "note": "6 upstream changes to watched files since it was last reviewed (2026-10-25)."
+    "note": "5 upstream changes to watched files since it was last reviewed (2026-10-25)."
    }
   },
   {
@@ -9144,8 +9152,14 @@
      "commit": "87ab6ed00b060b13b3c91019f58a6da6d56c129d",
      "commitDate": "2026-11-01T23:59:08Z"
     },
-    "behind": 5,
+    "behind": 6,
     "commits": [
+     {
+      "sha": "1893560",
+      "date": "2026-12-17T03:32:35Z",
+      "msg": "Siting report: a button on each station card makes a screening-only siting PDF, and the API and MCP serve the same report",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/1893560e48e5202f79193d277c0342ee03cb23e2"
+     },
      {
       "sha": "61e37fe",
       "date": "2026-12-02T06:09:42Z",
@@ -9182,7 +9196,7 @@
      "worker/api.js",
      "worker/radio-path.js"
     ],
-    "note": "5 upstream changes to watched files since it was last reviewed (2026-11-01)."
+    "note": "6 upstream changes to watched files since it was last reviewed (2026-11-01)."
    }
   },
   {
@@ -9211,7 +9225,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "99 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
+    "note": "101 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
    }
   },
   {
@@ -9241,7 +9255,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "403 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "405 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
