@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T09:51:52.307Z",
- "hash": "e5a3d19b634d0942",
+ "generated": "2026-12-18T17:46:51.134Z",
+ "hash": "de730d9d336ba5dd",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -1056,12 +1056,24 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-18T05:40:27Z",
+    "pushed": "2026-12-18T15:12:36Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
+    {
+     "sha": "900f64b",
+     "date": "2026-12-18T15:12:34Z",
+     "msg": "Bump version stamp to 20261218h",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/900f64b8afb5990011656001ba883ed2b9471535"
+    },
+    {
+     "sha": "48a3d3f",
+     "date": "2026-12-18T15:12:19Z",
+     "msg": "CI doctor: Smoke, Nav, Agent docs — the Lightning layer (Xweather, 20 asks a minute) and the Path Test tab were added without their entries;",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/48a3d3f3f4c2fb7aef4e110a36f9d5a9997e3675"
+    },
     {
      "sha": "0e92b80",
      "date": "2026-12-18T05:40:25Z",
@@ -1121,18 +1133,6 @@
      "date": "2026-12-17T15:10:47Z",
      "msg": "CI doctor: Dialogs — the siting report's failure path called the browser's alert(); say it with a Toast",
      "url": "https://github.com/cdomotor-g/MegaNet/commit/498368fcb526d6248ba7b39d13ebfe4805ba6e23"
-    },
-    {
-     "sha": "609d204",
-     "date": "2026-12-17T03:33:00Z",
-     "msg": "Stamp v=20261217b for the siting report",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/609d204e222474fa4b472f792e5ea9bb0bf1c949"
-    },
-    {
-     "sha": "1893560",
-     "date": "2026-12-17T03:32:35Z",
-     "msg": "Siting report: a button on each station card makes a screening-only siting PDF, and the API and MCP serve the same report",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/1893560e48e5202f79193d277c0342ee03cb23e2"
     }
    ],
    "issues": [
@@ -2271,32 +2271,48 @@
      "name": "Station health",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50266394798",
-     "date": "2026-12-18T09:29:05Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50348638937",
+     "date": "2026-12-18T17:23:43Z",
      "event": "workflow_dispatch"
-    },
-    {
-     "name": "Field photos from the upload API",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50261075574",
-     "date": "2026-12-18T08:54:54Z",
-     "event": "schedule"
     },
     {
      "name": "Field photos from Google Drive",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50260795948",
-     "date": "2026-12-18T08:53:03Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50329333940",
+     "date": "2026-12-18T15:41:40Z",
      "event": "schedule"
+    },
+    {
+     "name": "Field photos from the upload API",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50327732342",
+     "date": "2026-12-18T15:33:19Z",
+     "event": "schedule"
+    },
+    {
+     "name": "CodeQL",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50323819834",
+     "date": "2026-12-18T15:17:06Z",
+     "event": "push"
+    },
+    {
+     "name": "Web smoke test",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50323819781",
+     "date": "2026-12-18T16:19:38Z",
+     "event": "push"
     },
     {
      "name": "Field photos from Dropbox",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50250350274",
-     "date": "2026-12-18T07:42:52Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50315069209",
+     "date": "2026-12-18T14:25:37Z",
      "event": "schedule"
     },
     {
@@ -2306,35 +2322,11 @@
      "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50238778767",
      "date": "2026-12-18T06:17:57Z",
      "event": "workflow_dispatch"
-    },
-    {
-     "name": "Web smoke test",
-     "status": "completed",
-     "conclusion": "failure",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50234022709",
-     "date": "2026-12-18T06:43:22Z",
-     "event": "push"
-    },
-    {
-     "name": "CodeQL",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50234022773",
-     "date": "2026-12-18T05:44:19Z",
-     "event": "push"
-    },
-    {
-     "name": "db-migrate",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50232305647",
-     "date": "2026-12-18T05:27:12Z",
-     "event": "workflow_dispatch"
     }
    ],
-   "version": "20261218g",
+   "version": "20261218h",
    "lastCommit": {
-    "date": "2026-12-18T05:40:25Z"
+    "date": "2026-12-18T15:12:34Z"
    }
   },
   {
@@ -9203,7 +9195,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "111 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
+    "note": "113 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
    }
   },
   {
@@ -9233,7 +9225,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "415 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "417 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
@@ -9342,7 +9334,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "361 newer commits upstream since it was last reviewed (2026-11-06), none to watched files."
+    "note": "363 newer commits upstream since it was last reviewed (2026-11-06), none to watched files."
    }
   },
   {
