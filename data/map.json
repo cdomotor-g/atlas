@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T05:29:19.235Z",
- "hash": "d79fdbcb7d4342d6",
+ "generated": "2026-12-19T12:32:39.210Z",
+ "hash": "773804edb8a12f77",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -2271,64 +2271,32 @@
      "name": "Station health",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50448030340",
-     "date": "2026-12-19T05:18:40Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50487326488",
+     "date": "2026-12-19T12:28:44Z",
      "event": "workflow_dispatch"
     },
     {
      "name": "Field photos from Google Drive",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50433312472",
-     "date": "2026-12-19T02:43:31Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50466477639",
+     "date": "2026-12-19T08:40:40Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50432786945",
-     "date": "2026-12-19T02:38:27Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50465859878",
+     "date": "2026-12-19T08:33:57Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from Dropbox",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50426923333",
-     "date": "2026-12-19T01:42:10Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50406872386",
-     "date": "2026-12-18T23:03:36Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Fade margin re-sweep",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50383645481",
-     "date": "2026-12-18T20:39:05Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos into R2",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50382262686",
-     "date": "2026-12-18T20:30:42Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Data archive into R2",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50368573451",
-     "date": "2026-12-18T19:13:03Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50457176267",
+     "date": "2026-12-19T06:58:28Z",
      "event": "schedule"
     }
    ],
