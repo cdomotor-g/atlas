@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20T12:38:53.660Z",
- "hash": "147cd385aa167bc2",
+ "generated": "2026-12-20T19:25:57.192Z",
+ "hash": "f50ab4a132d5221b",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -2269,34 +2269,42 @@
    "ci": [
     {
      "name": "Station health",
-     "status": "queued",
-     "conclusion": null,
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50626121299",
-     "date": "2026-12-20T12:37:45Z",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50668008818",
+     "date": "2026-12-20T19:13:46Z",
      "event": "workflow_dispatch"
     },
     {
-     "name": "Field photos from Google Drive",
+     "name": "Data archive into R2",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50617804056",
-     "date": "2026-12-20T11:13:54Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos from the upload API",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50616263148",
-     "date": "2026-12-20T10:58:20Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50664924414",
+     "date": "2026-12-20T18:45:59Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from Dropbox",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50597125429",
-     "date": "2026-12-20T07:35:06Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50660641919",
+     "date": "2026-12-20T18:04:48Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos from Google Drive",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50648689436",
+     "date": "2026-12-20T16:12:58Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Field photos from the upload API",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50647883257",
+     "date": "2026-12-20T16:05:23Z",
      "event": "schedule"
     }
    ],
