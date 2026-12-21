@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21T00:31:39.542Z",
- "hash": "c47182c2694d9263",
+ "generated": "2026-12-21T10:55:06.070Z",
+ "hash": "7c40a21638c81eb9",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -953,6 +953,33 @@
       "on_change": "Bring quansheng.js (and serial-radio.js / sdr-pi.js where a rule is shared) into line with the changed sections; run cd test && npm run quansheng && npm run sdrpi; bump the version stamp."
      },
      {
+      "id": "quansheng-installer-code",
+      "from": "quansheng-all",
+      "provider": "setup-site",
+      "into": "decoders",
+      "what": "The setup site's installer code (docs/js/k5protocol.js and k5radio.js), copied byte for byte into vendor/quansheng/, which the Serial Monitor's firmware updater (quansheng-flash.js) uses to back up and flash a UV-K5 V3 / UV-K1 the same way the setup site does.",
+      "how": "vendored",
+      "watch": [
+       "docs/js/k5protocol.js",
+       "docs/js/k5radio.js"
+      ],
+      "since": {
+       "file": "vendor/quansheng/SOURCE",
+       "pattern": "commit:\\s+([0-9a-f]{40})"
+      },
+      "on_change": "Run tools/vendor/sync-quansheng.sh: it copies both files, moves the commit in vendor/quansheng/SOURCE and runs npm run qsflash; bump the version stamp."
+     },
+     {
+      "id": "quansheng-firmware-builds",
+      "from": "quansheng-all",
+      "provider": "firmware-builds",
+      "into": "decoders",
+      "what": "docs/firmware/manifest.json and the V3 ALERT build it lists, read at run time: the Serial Monitor's Firmware chip compares a radio's commit with it (quansheng-firmware.js), and the updater downloads that build and checks its sha256 before installing it.",
+      "how": "live",
+      "url": "https://cdomotor-g.github.io/quansheng_alert_ALL/docs/firmware/manifest.json",
+      "on_change": "Nothing while the manifest keeps its shape (builds[].id v3-alert, file, sha256, built, source.commit); if that changes, bring QsFirmware.latest() in quansheng-firmware.js into line and run npm run quansheng && npm run qsflash."
+     },
+     {
       "id": "inspection-archive",
       "from": "flood-net-private",
       "provider": "inspection-archive",
@@ -1056,12 +1083,66 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-20T23:36:46Z",
+    "pushed": "2026-12-21T07:25:16Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
+    {
+     "sha": "a5a28c5",
+     "date": "2026-12-21T07:25:14Z",
+     "msg": "ARRO chart: remove the old vertical range bar; axis strips carry the whole-record range",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/a5a28c5abc2f150aef6a5c96db775089b4800792"
+    },
+    {
+     "sha": "e1305da",
+     "date": "2026-12-21T07:13:09Z",
+     "msg": "ARRO chart: an eye button on each trace card to hide or show it",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/e1305daab8783ee259a36ddd2c76d7a2a7f00d16"
+    },
+    {
+     "sha": "a84f441",
+     "date": "2026-12-21T07:11:10Z",
+     "msg": "ARRO chart: open as Line plus Points",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/a84f44199c1323f6158cf8d1cf45a4b6ae951b9c"
+    },
+    {
+     "sha": "41b14c2",
+     "date": "2026-12-21T07:09:08Z",
+     "msg": "ARRO chart: each new trace starts on its own left axis",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/41b14c2f57f1357455a70e88aa3dbc1c9256b2c1"
+    },
+    {
+     "sha": "0e5d8f2",
+     "date": "2026-12-21T07:07:32Z",
+     "msg": "ARRO chart: axis slider strips open by default",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/0e5d8f2ca267544f0ad4b3638b921267f09a16f3"
+    },
+    {
+     "sha": "7636712",
+     "date": "2026-12-21T05:10:53Z",
+     "msg": "ARRO chart: stacked vertical axes with min/max/datum sliders and per-trace shift",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/76367127fc95abd0f8989180f6f0a3cca9937e14"
+    },
+    {
+     "sha": "113e4d8",
+     "date": "2026-12-21T05:08:23Z",
+     "msg": "Serial Monitor: update a Quansheng V3 / UV-K1's firmware from Flood-Net",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/113e4d8291f45ef401e8a5b9f7a67d8ec22ddf15"
+    },
+    {
+     "sha": "d2b7007",
+     "date": "2026-12-21T04:55:50Z",
+     "msg": "Serial Monitor: say whether a Quansheng radio's firmware is the newest build, and link the setup site's installer",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/d2b70073d96cfc5c4e0e8556012bd3b76eda0125"
+    },
+    {
+     "sha": "09f694e",
+     "date": "2026-12-21T03:58:17Z",
+     "msg": "Field data: colour filtered marks by series when two or more are loaded",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/09f694eccacca6a68ac1ce028bfca1168e1d41c9"
+    },
     {
      "sha": "1ea0542",
      "date": "2026-12-20T23:36:42Z",
@@ -1079,60 +1160,6 @@
      "date": "2026-12-20T19:55:43Z",
      "msg": "Map generator: pick index contours from the datum, not from zero",
      "url": "https://github.com/cdomotor-g/MegaNet/commit/07f4eb40e5f2391aa14e928ef337f28012cdb1bc"
-    },
-    {
-     "sha": "67cf34e",
-     "date": "2026-12-20T19:55:43Z",
-     "msg": "Siting report: keep only http(s) links to a study's documents",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/67cf34e6f8e356034237cd4ea92d7d82f3d0e37d"
-    },
-    {
-     "sha": "a43a45b",
-     "date": "2026-12-20T19:55:43Z",
-     "msg": "CSV downloads: keep a name that starts like a formula as text in the relocation, repeater-comparison and polar exports",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/a43a45b296193634aec35331b3f579c47f91bf89"
-    },
-    {
-     "sha": "900f64b",
-     "date": "2026-12-18T15:12:34Z",
-     "msg": "Bump version stamp to 20261218h",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/900f64b8afb5990011656001ba883ed2b9471535"
-    },
-    {
-     "sha": "48a3d3f",
-     "date": "2026-12-18T15:12:19Z",
-     "msg": "CI doctor: Smoke, Nav, Agent docs — the Lightning layer (Xweather, 20 asks a minute) and the Path Test tab were added without their entries;",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/48a3d3f3f4c2fb7aef4e110a36f9d5a9997e3675"
-    },
-    {
-     "sha": "0e92b80",
-     "date": "2026-12-18T05:40:25Z",
-     "msg": "Twin photo line-up: a compact panel clear of the station chip",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/0e92b80c0d88aac8c2d4c0c5d77979884b6ff6d8"
-    },
-    {
-     "sha": "f967eb5",
-     "date": "2026-12-18T05:32:27Z",
-     "msg": "Twin camera views: own colour each, smaller labels; photo line-up survives the rebuild",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/f967eb5a953d89b202b8068a2f99eb044cd12bdb"
-    },
-    {
-     "sha": "5d51feb",
-     "date": "2026-12-18T05:26:29Z",
-     "msg": "Digital twin: site features, camera views and a photo lined up",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/5d51feb182f41249619c699b2201c9084eac581d"
-    },
-    {
-     "sha": "1b681fb",
-     "date": "2026-12-18T03:11:05Z",
-     "msg": "Path Test: the Path test planner gets a tab of its own",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/1b681fb5d85489a4713739764ed2d3b79de73510"
-    },
-    {
-     "sha": "374379a",
-     "date": "2026-12-18T01:32:21Z",
-     "msg": "Lightning: guard the free Xweather allowance",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/374379aba3f89315fd8f59f93e00507a85162bb8"
     }
    ],
    "issues": [
@@ -2269,104 +2296,64 @@
    "ci": [
     {
      "name": "Station health",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50698763234",
-     "date": "2026-12-21T00:09:44Z",
+     "status": "in_progress",
+     "conclusion": null,
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50784545518",
+     "date": "2026-12-21T10:52:56Z",
      "event": "workflow_dispatch"
     },
     {
      "name": "Field photos from Google Drive",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50695985586",
-     "date": "2026-12-20T23:40:13Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Refresh ACMA RRL data",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50695391027",
-     "date": "2026-12-20T23:36:50Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50773187783",
+     "date": "2026-12-21T09:46:12Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50694675311",
-     "date": "2026-12-20T23:27:31Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50690578190",
-     "date": "2026-12-20T22:47:38Z",
-     "event": "schedule"
-    },
-    {
-     "name": "CodeQL",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50688684213",
-     "date": "2026-12-20T22:34:41Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Snapshot stations.json from the database",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50686364725",
-     "date": "2026-12-20T22:07:44Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos from Dropbox",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50682480223",
-     "date": "2026-12-20T21:30:21Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Fade margin re-sweep",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50674163704",
-     "date": "2026-12-20T20:12:16Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos into R2",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50673252089",
-     "date": "2026-12-20T20:03:17Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50771968868",
+     "date": "2026-12-21T09:39:05Z",
      "event": "schedule"
     },
     {
      "name": "Web smoke test",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50672512181",
-     "date": "2026-12-20T21:21:35Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50751055476",
+     "date": "2026-12-21T08:33:05Z",
      "event": "push"
     },
     {
-     "name": "Data archive into R2",
+     "name": "CodeQL",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50664924414",
-     "date": "2026-12-20T18:45:59Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50751055682",
+     "date": "2026-12-21T07:29:25Z",
+     "event": "push"
+    },
+    {
+     "name": "Field photos from Dropbox",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50742327800",
+     "date": "2026-12-21T06:22:14Z",
      "event": "schedule"
+    },
+    {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50732938337",
+     "date": "2026-12-21T05:09:02Z",
+     "event": "push"
     }
    ],
-   "version": "20261221a",
+   "version": "20261221j",
    "lastCommit": {
-    "date": "2026-12-20T23:36:42Z"
+    "date": "2026-12-21T07:25:14Z"
    }
   },
   {
@@ -4248,12 +4235,18 @@
    "gh": {
     "description": "This is a fork of F4HWN firmware https://github.com/armel/uv-k5-firmware-custom by @muzkr and @armel",
     "archived": false,
-    "pushed": "2026-12-05T20:13:24Z",
+    "pushed": "2026-12-21T04:56:15Z",
     "homepage": null,
     "language": "C",
     "url": "https://github.com/cdomotor-g/quansheng_alert_v3"
    },
    "commits": [
+    {
+     "sha": "8f54f17",
+     "date": "2026-12-21T04:56:13Z",
+     "msg": "README: one way to flash — the setup site's installer; UV Studio only for your own builds",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/8f54f1769537b7eee4db757c113eec90d916189a"
+    },
     {
      "sha": "404de30",
      "date": "2026-12-05T20:13:22Z",
@@ -4319,12 +4312,6 @@
      "date": "2026-11-20T20:18:19Z",
      "msg": "ALERT settings: type the frequency with the number keys",
      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/2656619c6d3ab4cac4c981d64dd9bc36bac6a63b"
-    },
-    {
-     "sha": "acc2b14",
-     "date": "2026-11-20T13:19:16Z",
-     "msg": "ALERT screens: opening settings clears a key's note",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/acc2b14394d66d7c9fd4f15c93ce9cbbb42cdf2d"
     }
    ],
    "issues": [],
@@ -4332,25 +4319,25 @@
    "release": null,
    "ci": [
     {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/50557823590",
-     "date": "2026-12-20T00:11:09Z",
-     "event": "schedule"
-    },
-    {
      "name": "Build Firmware",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/47564122522",
-     "date": "2026-12-05T20:14:30Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/50731530871",
+     "date": "2026-12-21T04:56:48Z",
      "event": "push"
+    },
+    {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/50703109811",
+     "date": "2026-12-21T00:47:15Z",
+     "event": "schedule"
     }
    ],
    "version": null,
    "lastCommit": {
-    "date": "2026-12-05T20:13:22Z"
+    "date": "2026-12-21T04:56:13Z"
    }
   },
   {
@@ -5029,12 +5016,24 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-07T03:27:38Z",
+    "pushed": "2026-12-21T10:40:19Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL"
    },
    "commits": [
+    {
+     "sha": "1dc78b1",
+     "date": "2026-12-21T10:40:18Z",
+     "msg": "firmware: refresh (quansheng_alert@5a01b16, quansheng_alert_v3@8f54f17)",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/commit/1dc78b1bdd55debc111727a814f20b5472a11b07"
+    },
+    {
+     "sha": "ad94680",
+     "date": "2026-12-21T04:57:17Z",
+     "msg": "Guide and installer: say how to update, and whether the radio already has the newest build",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/commit/ad94680e6f6934fe228584ad0cfe7b6ba9fc9fc0"
+    },
     {
      "sha": "80ba633",
      "date": "2026-12-07T03:27:37Z",
@@ -5094,18 +5093,6 @@
      "date": "2026-11-20T20:19:28Z",
      "msg": "firmware: refresh (quansheng_alert@a52700f, quansheng_alert_v3@2656619)",
      "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/commit/68c77b9b3d25b815bf734c9b07459502659b42c8"
-    },
-    {
-     "sha": "f76872b",
-     "date": "2026-11-20T20:18:49Z",
-     "msg": "Guide: type the frequency with the number keys",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/commit/f76872bf7d7ca9dc3ba4d536b2c9516377b6f21b"
-    },
-    {
-     "sha": "b327ac1",
-     "date": "2026-11-20T13:19:54Z",
-     "msg": "firmware: refresh (quansheng_alert@a52700f, quansheng_alert_v3@acc2b14)",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/commit/b327ac1a9dc94ff2de3a2e4f388332d7d1cb04d0"
     }
    ],
    "issues": [
@@ -5137,41 +5124,41 @@
    },
    "ci": [
     {
-     "name": "Atlas",
+     "name": "pages build and deployment",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/50557087202",
-     "date": "2026-12-20T00:03:24Z",
-     "event": "schedule"
+     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/50782493772",
+     "date": "2026-12-21T10:41:10Z",
+     "event": "dynamic"
     },
     {
      "name": "Refresh firmware",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/49371580406",
-     "date": "2026-12-14T19:22:28Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/50782329019",
+     "date": "2026-12-21T10:40:24Z",
      "event": "schedule"
-    },
-    {
-     "name": "pages build and deployment",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/47742532083",
-     "date": "2026-12-07T03:28:18Z",
-     "event": "dynamic"
     },
     {
      "name": "Test the site",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/47564116011",
-     "date": "2026-12-05T20:17:14Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/50731646135",
+     "date": "2026-12-21T05:00:47Z",
      "event": "push"
+    },
+    {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/50702884640",
+     "date": "2026-12-21T00:45:17Z",
+     "event": "schedule"
     }
    ],
    "version": null,
    "lastCommit": {
-    "date": "2026-12-07T03:27:37Z"
+    "date": "2026-12-21T10:40:18Z"
    }
   },
   {
@@ -5727,8 +5714,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/50556449314",
-     "date": "2026-12-19T23:56:46Z",
+     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/50701562173",
+     "date": "2026-12-21T00:33:33Z",
      "event": "schedule"
     },
     {
@@ -7621,6 +7608,56 @@
    }
   },
   {
+   "id": "flood-net:quansheng-installer-code",
+   "from": "quansheng-all",
+   "provider": "setup-site",
+   "into": "decoders",
+   "what": "The setup site's installer code (docs/js/k5protocol.js and k5radio.js), copied byte for byte into vendor/quansheng/, which the Serial Monitor's firmware updater (quansheng-flash.js) uses to back up and flash a UV-K5 V3 / UV-K1 the same way the setup site does.",
+   "how": "vendored",
+   "watch": [
+    "docs/js/k5protocol.js",
+    "docs/js/k5radio.js"
+   ],
+   "since": {
+    "file": "vendor/quansheng/SOURCE",
+    "pattern": "commit:\\s+([0-9a-f]{40})"
+   },
+   "on_change": "Run tools/vendor/sync-quansheng.sh: it copies both files, moves the commit in vendor/quansheng/SOURCE and runs npm run qsflash; bump the version stamp.",
+   "entry": "quansheng-installer-code",
+   "to": "flood-net",
+   "drift": {
+    "state": "current",
+    "since": {
+     "commit": "ad94680e6f6934fe228584ad0cfe7b6ba9fc9fc0",
+     "commitDate": "2026-12-21T04:57:17Z"
+    },
+    "behind": 0,
+    "commits": [],
+    "files": [],
+    "note": "1 newer commit upstream since ad94680, none to watched files."
+   }
+  },
+  {
+   "id": "flood-net:quansheng-firmware-builds",
+   "from": "quansheng-all",
+   "provider": "firmware-builds",
+   "into": "decoders",
+   "what": "docs/firmware/manifest.json and the V3 ALERT build it lists, read at run time: the Serial Monitor's Firmware chip compares a radio's commit with it (quansheng-firmware.js), and the updater downloads that build and checks its sha256 before installing it.",
+   "how": "live",
+   "url": "https://cdomotor-g.github.io/quansheng_alert_ALL/docs/firmware/manifest.json",
+   "on_change": "Nothing while the manifest keeps its shape (builds[].id v3-alert, file, sha256, built, source.commit); if that changes, bring QsFirmware.latest() in quansheng-firmware.js into line and run npm run quansheng && npm run qsflash.",
+   "entry": "quansheng-firmware-builds",
+   "to": "flood-net",
+   "drift": {
+    "state": "untracked",
+    "since": null,
+    "behind": 0,
+    "commits": [],
+    "files": [],
+    "note": "Read live: always the current version, so watch for breaking changes."
+   }
+  },
+  {
    "id": "flood-net:inspection-archive",
    "from": "flood-net-private",
    "provider": "inspection-archive",
@@ -8309,25 +8346,16 @@
    "entry": "station-table",
    "to": "quansheng-v3",
    "drift": {
-    "state": "behind",
+    "state": "current",
     "since": {
      "date": "2026-09-30",
      "commit": "66608567fb48e86c9b399ca51a391ae0cd41ffdd",
      "commitDate": "2026-09-30T04:58:36Z"
     },
-    "behind": 1,
-    "commits": [
-     {
-      "sha": "b08b2a0",
-      "date": "2026-11-12T04:49:20Z",
-      "msg": "One 18 Bateson: fold the workshop test rig into the site",
-      "url": "https://github.com/cdomotor-g/MegaNet/commit/b08b2a0d9065e32422f05712b61313e7b02a1469"
-     }
-    ],
-    "files": [
-     "stations.json"
-    ],
-    "note": "1 upstream change to watched files since it was last reviewed (2026-09-30)."
+    "behind": 0,
+    "commits": [],
+    "files": [],
+    "note": "984 newer commits upstream since it was last reviewed (2026-09-30), none to watched files."
    }
   },
   {
@@ -8437,24 +8465,15 @@
    "entry": "station-table",
    "to": "quansheng-v1",
    "drift": {
-    "state": "behind",
+    "state": "current",
     "since": {
      "commit": "6ef4965",
      "commitDate": "2026-10-19T23:36:05Z"
     },
-    "behind": 1,
-    "commits": [
-     {
-      "sha": "b08b2a0",
-      "date": "2026-11-12T04:49:20Z",
-      "msg": "One 18 Bateson: fold the workshop test rig into the site",
-      "url": "https://github.com/cdomotor-g/MegaNet/commit/b08b2a0d9065e32422f05712b61313e7b02a1469"
-     }
-    ],
-    "files": [
-     "stations.json"
-    ],
-    "note": "1 upstream change to watched files since 6ef4965."
+    "behind": 0,
+    "commits": [],
+    "files": [],
+    "note": "809 newer commits upstream since 6ef4965, none to watched files."
    }
   },
   {
@@ -8570,8 +8589,8 @@
    "drift": {
     "state": "current",
     "since": {
-     "commit": "404de30",
-     "commitDate": "2026-12-05T20:13:22Z"
+     "commit": "8f54f17",
+     "commitDate": "2026-12-21T04:56:13Z"
     },
     "behind": 0,
     "commits": [],
@@ -8861,8 +8880,14 @@
      "commit": "fdd3a6add695cf75fcafb145f697967cc75ecec0",
      "commitDate": "2026-10-13T05:13:30Z"
     },
-    "behind": 7,
+    "behind": 8,
     "commits": [
+     {
+      "sha": "8f54f17",
+      "date": "2026-12-21T04:56:13Z",
+      "msg": "README: one way to flash — the setup site's installer; UV Studio only for your own builds",
+      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/commit/8f54f1769537b7eee4db757c113eec90d916189a"
+     },
      {
       "sha": "4e5f324",
       "date": "2026-12-04T05:20:36Z",
@@ -8910,7 +8935,7 @@
      "README.md",
      "docs/ALERT_SERIAL.md"
     ],
-    "note": "7 upstream changes to watched files since it was last reviewed (2026-10-17)."
+    "note": "8 upstream changes to watched files since it was last reviewed (2026-10-17)."
    }
   },
   {
@@ -9229,7 +9254,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "118 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
+    "note": "127 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
    }
   },
   {
@@ -9259,7 +9284,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "422 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "431 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
@@ -9368,7 +9393,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "368 newer commits upstream since it was last reviewed (2026-11-06), none to watched files."
+    "note": "377 newer commits upstream since it was last reviewed (2026-11-06), none to watched files."
    }
   },
   {
