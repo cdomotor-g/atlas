@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21T10:55:06.070Z",
- "hash": "7c40a21638c81eb9",
+ "generated": "2026-12-21T21:11:26.220Z",
+ "hash": "432be4355e1e4975",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -2296,59 +2296,35 @@
    "ci": [
     {
      "name": "Station health",
-     "status": "in_progress",
-     "conclusion": null,
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50784545518",
-     "date": "2026-12-21T10:52:56Z",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50897446881",
+     "date": "2026-12-21T20:58:54Z",
      "event": "workflow_dispatch"
     },
     {
      "name": "Field photos from Google Drive",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50773187783",
-     "date": "2026-12-21T09:46:12Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50881151265",
+     "date": "2026-12-21T19:31:10Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50771968868",
-     "date": "2026-12-21T09:39:05Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50880395008",
+     "date": "2026-12-21T19:26:48Z",
      "event": "schedule"
-    },
-    {
-     "name": "Web smoke test",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50751055476",
-     "date": "2026-12-21T08:33:05Z",
-     "event": "push"
-    },
-    {
-     "name": "CodeQL",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50751055682",
-     "date": "2026-12-21T07:29:25Z",
-     "event": "push"
     },
     {
      "name": "Field photos from Dropbox",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50742327800",
-     "date": "2026-12-21T06:22:14Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50839436378",
+     "date": "2026-12-21T15:54:35Z",
      "event": "schedule"
-    },
-    {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50732938337",
-     "date": "2026-12-21T05:09:02Z",
-     "event": "push"
     }
    ],
    "version": "20261221j",
