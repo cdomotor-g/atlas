@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T10:31:05.302Z",
- "hash": "5353250ed7ff0595",
+ "generated": "2026-12-22T19:29:07.047Z",
+ "hash": "7ee80c51d9543906",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -1083,12 +1083,36 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-22T06:32:39Z",
+    "pushed": "2026-12-22T15:25:51Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
+    {
+     "sha": "79bd2d9",
+     "date": "2026-12-22T15:25:42Z",
+     "msg": "CI doctor: Base Stations, Tabs, Shell, Tooltips, steps — beta panel read the whole reply as the station list; fix it, the FloodOps style rul",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/79bd2d9470f4d46af12d812007558b504e18061b"
+    },
+    {
+     "sha": "7c1f3fb",
+     "date": "2026-12-22T10:57:08Z",
+     "msg": "backup: restore into a database that sorts text like Supabase (ICU en-US)",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/7c1f3fb00ead4c1e91a4608d4eaf7d0e607ab687"
+    },
+    {
+     "sha": "bc9943e",
+     "date": "2026-12-22T10:48:54Z",
+     "msg": "backup-r2: job env cannot read runner.temp; use fixed /tmp folders",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/bc9943e54f7771d120551edbd67ec2af5bf0c9ea"
+    },
+    {
+     "sha": "a6f0c4d",
+     "date": "2026-12-22T10:38:25Z",
+     "msg": "Weekly database backup into R2 (Oceania), with a restore test",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/a6f0c4d97b1c7362409f098f0f99e7d167a78cb7"
+    },
     {
      "sha": "2461fba",
      "date": "2026-12-22T06:32:37Z",
@@ -1136,30 +1160,6 @@
      "date": "2026-12-22T03:06:15Z",
      "msg": "Map: FloodOps reads a level count as a 50 mm step by default",
      "url": "https://github.com/cdomotor-g/MegaNet/commit/6707bd006cf6ba8c099f6e84dba04e763813ed85"
-    },
-    {
-     "sha": "2bf9326",
-     "date": "2026-12-22T02:49:03Z",
-     "msg": "Investigations 01-07: swap the words to the new wording rules",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/2bf93265f0b7cbd156df9ea11aac0c396ba3c773"
-    },
-    {
-     "sha": "b897942",
-     "date": "2026-12-22T01:43:42Z",
-     "msg": "Base Stations: a beta station's own checks, beside Promote",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/b89794208be7bdfb74ee1576e8bb499677de8799"
-    },
-    {
-     "sha": "806cbb6",
-     "date": "2026-12-22T00:55:17Z",
-     "msg": "Base Stations: show RPi ALERT beta releases and how they run on beta stations",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/806cbb6ba798d55150a88a8a806ef725bd4d97ed"
-    },
-    {
-     "sha": "e129a40",
-     "date": "2026-12-22T00:30:00Z",
-     "msg": "Investigation wording rules: worded like the Northern NSW summary",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/e129a40e71b552702c62eb5fc379c8154e91c8ea"
     }
    ],
    "issues": [
@@ -2298,62 +2298,70 @@
      "name": "Station health",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51031073932",
-     "date": "2026-12-22T10:13:39Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51144767474",
+     "date": "2026-12-22T19:08:32Z",
      "event": "workflow_dispatch"
+    },
+    {
+     "name": "Field photos from Dropbox",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51127418068",
+     "date": "2026-12-22T17:47:47Z",
+     "event": "schedule"
     },
     {
      "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51006306100",
-     "date": "2026-12-22T08:03:17Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51100705414",
+     "date": "2026-12-22T15:49:10Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from Google Drive",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51005780591",
-     "date": "2026-12-22T08:00:25Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51099969581",
+     "date": "2026-12-22T15:45:59Z",
      "event": "schedule"
     },
     {
      "name": "CodeQL",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50991249791",
-     "date": "2026-12-22T06:37:33Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51095434327",
+     "date": "2026-12-22T15:32:25Z",
      "event": "push"
     },
     {
      "name": "Web smoke test",
      "status": "completed",
      "conclusion": "failure",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50991249684",
-     "date": "2026-12-22T07:53:33Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51095434346",
+     "date": "2026-12-22T16:33:36Z",
      "event": "push"
     },
     {
-     "name": "Field photos from Dropbox",
+     "name": "Database backup into R2",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50964780148",
-     "date": "2026-12-22T03:37:57Z",
-     "event": "schedule"
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51039824135",
+     "date": "2026-12-22T10:58:32Z",
+     "event": "workflow_dispatch"
     },
     {
-     "name": "Atlas",
+     "name": ".github/workflows/backup-r2.yml",
      "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/50961740295",
-     "date": "2026-12-22T03:18:06Z",
+     "conclusion": "failure",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51036193538",
+     "date": "2026-12-22T10:38:29Z",
      "event": "push"
     }
    ],
-   "version": "20261222g",
+   "version": "20261223a",
    "lastCommit": {
-    "date": "2026-12-22T06:32:37Z"
+    "date": "2026-12-22T15:25:42Z"
    }
   },
   {
@@ -8052,8 +8060,14 @@
      "commit": "87ab6ed00b060b13b3c91019f58a6da6d56c129d",
      "commitDate": "2026-11-01T23:59:08Z"
     },
-    "behind": 7,
+    "behind": 8,
     "commits": [
+     {
+      "sha": "a6f0c4d",
+      "date": "2026-12-22T10:38:25Z",
+      "msg": "Weekly database backup into R2 (Oceania), with a restore test",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/a6f0c4d97b1c7362409f098f0f99e7d167a78cb7"
+     },
      {
       "sha": "72bcb6d",
       "date": "2026-12-18T01:02:55Z",
@@ -8100,7 +8114,7 @@
     "files": [
      "worker/index.js"
     ],
-    "note": "7 upstream changes to watched files since it was last reviewed (2026-11-01)."
+    "note": "8 upstream changes to watched files since it was last reviewed (2026-11-01)."
    }
   },
   {
@@ -8131,6 +8145,12 @@
     "behind": 4,
     "commits": [
      {
+      "sha": "79bd2d9",
+      "date": "2026-12-22T15:25:42Z",
+      "msg": "CI doctor: Base Stations, Tabs, Shell, Tooltips, steps — beta panel read the whole reply as the station list; fix it, the FloodOps style rul",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/79bd2d9470f4d46af12d812007558b504e18061b"
+     },
+     {
       "sha": "b897942",
       "date": "2026-12-22T01:43:42Z",
       "msg": "Base Stations: a beta station's own checks, beside Promote",
@@ -8147,12 +8167,6 @@
       "date": "2026-12-16T02:09:06Z",
       "msg": "A terminal on a base station, from its panel",
       "url": "https://github.com/cdomotor-g/MegaNet/commit/5530bf9798215ca2decb9823554b8dd1914a81e7"
-     },
-     {
-      "sha": "fd08d16",
-      "date": "2026-11-12T23:39:24Z",
-      "msg": "Base stations: sort \"Whose it is\" and its opened rows by any heading",
-      "url": "https://github.com/cdomotor-g/MegaNet/commit/fd08d16412b323611629df322d59f49344a6df76"
      }
     ],
     "files": [
@@ -8341,8 +8355,8 @@
     "state": "current",
     "since": {
      "date": "2026-12-22",
-     "commit": "2461fba4e5eef8c272e94a970c6ea3d01fa35511",
-     "commitDate": "2026-12-22T06:32:37Z"
+     "commit": "79bd2d9470f4d46af12d812007558b504e18061b",
+     "commitDate": "2026-12-22T15:25:42Z"
     },
     "behind": 0,
     "commits": [],
@@ -8465,7 +8479,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "826 newer commits upstream since 6ef4965, none to watched files."
+    "note": "830 newer commits upstream since 6ef4965, none to watched files."
    }
   },
   {
@@ -9201,7 +9215,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "144 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
+    "note": "148 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
    }
   },
   {
@@ -9231,7 +9245,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "448 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "452 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
@@ -9340,7 +9354,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "394 newer commits upstream since it was last reviewed (2026-11-06), none to watched files."
+    "note": "398 newer commits upstream since it was last reviewed (2026-11-06), none to watched files."
    }
   },
   {
