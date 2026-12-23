@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T01:29:32.226Z",
- "hash": "992682794d67b2bd",
+ "generated": "2026-12-23T10:28:11.430Z",
+ "hash": "659e1db49187b823",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -1083,12 +1083,36 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-22T23:35:27Z",
+    "pushed": "2026-12-23T03:48:27Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
+    {
+     "sha": "5330194",
+     "date": "2026-12-23T03:48:24Z",
+     "msg": "Investigation 10: Hartigans Hill's pass ranges as set now (supplement to 07)",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/53301948ca63acfc919af2276f88872d7d5381b8"
+    },
+    {
+     "sha": "4b32b55",
+     "date": "2026-12-23T03:28:34Z",
+     "msg": "Hartigans Hill: seven pass ranges in the station copy; schema 134",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/4b32b551272f18731a3894f428ab40aa317e72aa"
+    },
+    {
+     "sha": "01f96bb",
+     "date": "2026-12-23T03:26:20Z",
+     "msg": "db: Hartigans Hill pass ranges as now set in the repeater (0134)",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/01f96bbddd5d1e805f8b65076123ce978db0c85a"
+    },
+    {
+     "sha": "0424cda",
+     "date": "2026-12-23T02:36:41Z",
+     "msg": "Flood-Net map: clicking a FloodOps mark opens its station card",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/0424cda39fcb79aa4f8c6e0b477224fc213bae20"
+    },
     {
      "sha": "e012381",
      "date": "2026-12-22T23:35:25Z",
@@ -1136,30 +1160,6 @@
      "date": "2026-12-22T05:57:14Z",
      "msg": "Investigation 09: draw rivers and river basins under the station map",
      "url": "https://github.com/cdomotor-g/MegaNet/commit/a25aa63ea791bd9b6dc98841a963c5e5022067fc"
-    },
-    {
-     "sha": "eafacec",
-     "date": "2026-12-22T04:17:40Z",
-     "msg": "Investigation 09: one smallest test, full-width map, pass ranges as a table",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/eafacec040b28860c9b47ef9e7d488a5f0871594"
-    },
-    {
-     "sha": "807d6df",
-     "date": "2026-12-22T03:26:53Z",
-     "msg": "Investigation 09: Toowoomba repeater, which stations it damages and how badly",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/807d6dfad36cdeb55e61ba5155b8e9145a6397d0"
-    },
-    {
-     "sha": "3e7f4ab",
-     "date": "2026-12-22T03:17:29Z",
-     "msg": "Updater: V3 radios switch into flash mode themselves; BUILD row",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/3e7f4abfd097b844c46106bad88036d28a690c98"
-    },
-    {
-     "sha": "13d94f7",
-     "date": "2026-12-22T03:12:37Z",
-     "msg": "Map: FloodOps unwraps level counts that pass 2047",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/13d94f7e6ea9ed0a44d34b3181a8fc80cede6ef3"
     }
    ],
    "issues": [
@@ -2298,94 +2298,62 @@
      "name": "Station health",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51216928244",
-     "date": "2026-12-23T01:18:53Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51305560408",
+     "date": "2026-12-23T10:08:51Z",
      "event": "workflow_dispatch"
+    },
+    {
+     "name": "Field photos from Dropbox",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51297278440",
+     "date": "2026-12-23T09:24:32Z",
+     "event": "schedule"
     },
     {
      "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51216839132",
-     "date": "2026-12-23T01:17:35Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51275633158",
+     "date": "2026-12-23T07:25:23Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from Google Drive",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51216398763",
-     "date": "2026-12-23T01:14:54Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51274936165",
+     "date": "2026-12-23T07:20:58Z",
      "event": "schedule"
-    },
-    {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51202878507",
-     "date": "2026-12-22T23:57:34Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Refresh council cameras",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51198754674",
-     "date": "2026-12-22T23:35:30Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos from Dropbox",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51188605322",
-     "date": "2026-12-22T22:39:18Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Fade margin re-sweep",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51175835494",
-     "date": "2026-12-22T21:36:22Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos into R2",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51174139500",
-     "date": "2026-12-22T21:27:29Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Data archive into R2",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51162144923",
-     "date": "2026-12-22T20:31:03Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Web smoke test",
-     "status": "completed",
-     "conclusion": "failure",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51095434346",
-     "date": "2026-12-22T16:33:36Z",
-     "event": "push"
     },
     {
      "name": "CodeQL",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51095434327",
-     "date": "2026-12-22T15:32:25Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51241046789",
+     "date": "2026-12-23T03:52:49Z",
      "event": "push"
+    },
+    {
+     "name": "Web smoke test",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51237946715",
+     "date": "2026-12-23T04:43:18Z",
+     "event": "push"
+    },
+    {
+     "name": "db-migrate",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51237702010",
+     "date": "2026-12-23T03:27:35Z",
+     "event": "workflow_dispatch"
     }
    ],
-   "version": "20261223a",
+   "version": "20261223c",
    "lastCommit": {
-    "date": "2026-12-22T23:35:25Z"
+    "date": "2026-12-23T03:48:24Z"
    }
   },
   {
@@ -4355,19 +4323,19 @@
    "release": null,
    "ci": [
     {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/51221993305",
+     "date": "2026-12-23T01:49:21Z",
+     "event": "schedule"
+    },
+    {
      "name": "Build Firmware",
      "status": "completed",
      "conclusion": "success",
      "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/50960452825",
      "date": "2026-12-22T03:25:41Z",
-     "event": "push"
-    },
-    {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/50960453265",
-     "date": "2026-12-22T03:09:37Z",
      "event": "push"
     }
    ],
@@ -5140,6 +5108,14 @@
    },
    "ci": [
     {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/51221575707",
+     "date": "2026-12-23T01:46:43Z",
+     "event": "schedule"
+    },
+    {
      "name": "pages build and deployment",
      "status": "completed",
      "conclusion": "success",
@@ -5154,14 +5130,6 @@
      "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/50963040146",
      "date": "2026-12-22T03:40:52Z",
      "event": "workflow_dispatch"
-    },
-    {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/50961214601",
-     "date": "2026-12-22T03:14:35Z",
-     "event": "push"
     },
     {
      "name": "Test the site",
@@ -5730,8 +5698,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/50956986229",
-     "date": "2026-12-22T02:46:40Z",
+     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/51218963360",
+     "date": "2026-12-23T01:30:42Z",
      "event": "schedule"
     },
     {
@@ -5756,14 +5724,6 @@
      "conclusion": "success",
      "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/44456971345",
      "date": "2026-11-19T04:15:20Z",
-     "event": "push"
-    },
-    {
-     "name": "firmware",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/44456971349",
-     "date": "2026-11-19T04:47:42Z",
      "event": "push"
     }
    ],
@@ -8376,16 +8336,25 @@
    "entry": "station-table",
    "to": "quansheng-v3",
    "drift": {
-    "state": "current",
+    "state": "behind",
     "since": {
      "date": "2026-12-22",
      "commit": "e01238112ef9e5ea85fb1ca3ba7d54e8e227eaea",
      "commitDate": "2026-12-22T23:35:25Z"
     },
-    "behind": 0,
-    "commits": [],
-    "files": [],
-    "note": "Up to date with upstream."
+    "behind": 1,
+    "commits": [
+     {
+      "sha": "4b32b55",
+      "date": "2026-12-23T03:28:34Z",
+      "msg": "Hartigans Hill: seven pass ranges in the station copy; schema 134",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/4b32b551272f18731a3894f428ab40aa317e72aa"
+     }
+    ],
+    "files": [
+     "stations.json"
+    ],
+    "note": "1 upstream change to watched files since it was last reviewed (2026-12-22)."
    }
   },
   {
@@ -8495,15 +8464,24 @@
    "entry": "station-table",
    "to": "quansheng-v1",
    "drift": {
-    "state": "current",
+    "state": "behind",
     "since": {
      "commit": "6ef4965",
      "commitDate": "2026-10-19T23:36:05Z"
     },
-    "behind": 0,
-    "commits": [],
-    "files": [],
-    "note": "831 newer commits upstream since 6ef4965, none to watched files."
+    "behind": 1,
+    "commits": [
+     {
+      "sha": "4b32b55",
+      "date": "2026-12-23T03:28:34Z",
+      "msg": "Hartigans Hill: seven pass ranges in the station copy; schema 134",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/4b32b551272f18731a3894f428ab40aa317e72aa"
+     }
+    ],
+    "files": [
+     "stations.json"
+    ],
+    "note": "1 upstream change to watched files since 6ef4965."
    }
   },
   {
@@ -9057,7 +9035,7 @@
      "commit": "7309891c638d1050f0163f19dc8284ef7f54a7ca",
      "commitDate": "2026-10-17T09:50:24Z"
     },
-    "behind": 3,
+    "behind": 2,
     "commits": [
      {
       "sha": "8c15425",
@@ -9070,19 +9048,13 @@
       "date": "2026-12-04T05:20:22Z",
       "msg": "Radio: Enhanced IFLOWS now decodes and sends correctly; pick the send format; hear any format; station clashes settled by distance",
       "url": "https://github.com/cdomotor-g/MegaNet/commit/c739de42681c294bb89529eac73273b40067878a"
-     },
-     {
-      "sha": "d80155a",
-      "date": "2026-11-15T19:55:06Z",
-      "msg": "ALERT2 plan: hold a loaded scenario's figures to the card's ranges",
-      "url": "https://github.com/cdomotor-g/MegaNet/commit/d80155a503fce32a1bf41e946b9d36139e45f856"
      }
     ],
     "files": [
      "alert2-plan.js",
      "alert-dsp.js"
     ],
-    "note": "3 upstream changes to watched files since it was last reviewed (2026-10-17)."
+    "note": "2 upstream changes to watched files since it was last reviewed (2026-10-17)."
    }
   },
   {
@@ -9239,7 +9211,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "149 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
+    "note": "153 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
    }
   },
   {
@@ -9269,7 +9241,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "453 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "457 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
@@ -9378,7 +9350,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "399 newer commits upstream since it was last reviewed (2026-11-06), none to watched files."
+    "note": "403 newer commits upstream since it was last reviewed (2026-11-06), none to watched files."
    }
   },
   {
