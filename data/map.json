@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T01:35:57.144Z",
- "hash": "63b3edfed606e99e",
+ "generated": "2026-12-24T10:42:20.006Z",
+ "hash": "c047f3f1f57bc5f9",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -2298,24 +2298,32 @@
      "name": "Station health",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51483346578",
-     "date": "2026-12-24T01:33:52Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51564780579",
+     "date": "2026-12-24T10:23:48Z",
      "event": "workflow_dispatch"
+    },
+    {
+     "name": "Field photos from Dropbox",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51543678909",
+     "date": "2026-12-24T08:16:18Z",
+     "event": "schedule"
     },
     {
      "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51476191402",
-     "date": "2026-12-24T00:47:20Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51530289747",
+     "date": "2026-12-24T06:51:07Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from Google Drive",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51475607622",
-     "date": "2026-12-24T00:43:22Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51529836114",
+     "date": "2026-12-24T06:48:08Z",
      "event": "schedule"
     },
     {
@@ -2333,54 +2341,6 @@
      "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51448908668",
      "date": "2026-12-23T22:06:53Z",
      "event": "workflow_dispatch"
-    },
-    {
-     "name": "Field photos from Dropbox",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51445234952",
-     "date": "2026-12-23T21:44:23Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Web smoke test",
-     "status": "completed",
-     "conclusion": "failure",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51441823521",
-     "date": "2026-12-23T22:34:11Z",
-     "event": "push"
-    },
-    {
-     "name": "CodeQL",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51441823614",
-     "date": "2026-12-23T21:32:05Z",
-     "event": "push"
-    },
-    {
-     "name": "db-migrate",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51441580985",
-     "date": "2026-12-23T21:25:06Z",
-     "event": "workflow_dispatch"
-    },
-    {
-     "name": "Fade margin re-sweep",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51441516153",
-     "date": "2026-12-23T21:25:07Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos into R2",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51440380386",
-     "date": "2026-12-23T21:18:44Z",
-     "event": "schedule"
     }
    ],
    "version": "20261223d",
@@ -2622,9 +2582,11 @@
     },
     "status": {
      "phase": "beta",
-     "updated": "2026-12-23",
+     "updated": "2026-12-24",
      "summary": "Version 0.24 is for a base station on an organisation's own network, where somebody asks what listens, who is let in and what is on record: the dashboard can be kept to one address or off the network, answer to the name the organisation's DNS gives it, sit behind a reverse proxy that gives it HTTPS, and ask for a login before anything is read — four settings, each as before until it is set and each set only on the base station itself — and every login attempt is a line in the log with the caller's address. The agent no longer names the Pi's Wi-Fi device, reads its settings file from /etc/rpi-alert.conf where there is no boot partition, and trusts the clock in a container: it runs on any Debian or Ubuntu computer, where open-ALERT's firmware layer is the supported way to install it. 0.23 gets a base station back online by itself when it loses touch with Flood-Net. 18 Bateson runs one RTL-SDR stick with five channels; the bench test with a V4 stick, a Quansheng radio and an ERT-A2 has not been done.",
      "now": [
+      "v0.32.1: the close-up's channel names stand in front of the lines dropping from the row above, and a long repeater name wraps onto two lines, so no line cuts through a name",
+      "v0.32.0: the dashboard's close-up waterfall is drawn from the Pi's own fine looks, 50 a second at about 0.5 kHz each, held at their strongest between updates, with its own colour scale: a short burst shows its own shape instead of a flat bar",
       "v0.31.0: the dashboard's close-up puts each burst's dot on the frequency its carrier was measured at, so a transmitter off frequency shows off its channel's line; the bursts list has a value column; the channel names above the close-up stack in as many rows as they need",
       "v0.30.2: each burst's strength on the dashboard is coloured as meant: green from 15 dB, amber from 6 to 15, red under 6",
       "v0.30.1: the dashboard's Packets in counts every reading again (0.28 to 0.30 counted a burst once), counts bursts that decoded nothing as the radio reports them, and shows the bursts heard on air beside it",
@@ -3090,12 +3052,24 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-23T23:50:59Z",
+    "pushed": "2026-12-24T04:36:52Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/RPi_ALERT"
    },
    "commits": [
+    {
+     "sha": "4c199f9",
+     "date": "2026-12-24T04:12:26Z",
+     "msg": "Dashboard: channel names clear of the frequency lines (0.32.1)",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/4c199f937134db89ce2584e57a48bcad44b97c89"
+    },
+    {
+     "sha": "9503504",
+     "date": "2026-12-24T03:35:58Z",
+     "msg": "Dashboard: close-up waterfall drawn from fine peak looks (0.32.0)",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/95035040c2ffd66346274f6b793badc9c97620cf"
+    },
     {
      "sha": "e5170c1",
      "date": "2026-12-23T23:38:58Z",
@@ -3155,18 +3129,6 @@
      "date": "2026-12-22T01:41:40Z",
      "msg": "0.29.0: a beta station checks itself, for Promote",
      "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/26713d6815435c85e5604e0bb626cc7a032b10c6"
-    },
-    {
-     "sha": "d164a85",
-     "date": "2026-12-22T01:05:12Z",
-     "msg": "0.28.0: the dashboard's new layout, as the first beta",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/d164a85c2e8d1a5f28afe1c93fb36ff87b801b56"
-    },
-    {
-     "sha": "27fc438",
-     "date": "2026-12-22T00:55:42Z",
-     "msg": "Dashboard layout B: status strip, one health chart, radio close-up",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/27fc438f787cd50dc98e9ca0b68a8cfe74b6e046"
     }
    ],
    "issues": [
@@ -3236,41 +3198,41 @@
    },
    "ci": [
     {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/51476091526",
-     "date": "2026-12-24T00:46:34Z",
-     "event": "schedule"
-    },
-    {
      "name": "pages",
      "status": "completed",
-     "conclusion": "failure",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/51467626380",
-     "date": "2026-12-23T23:53:06Z",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/51510648868",
+     "date": "2026-12-24T04:37:55Z",
      "event": "workflow_run"
     },
     {
-     "name": "build-image",
+     "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/51465406650",
-     "date": "2026-12-23T23:52:49Z",
-     "event": "workflow_dispatch"
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/51507024532",
+     "date": "2026-12-24T04:12:52Z",
+     "event": "push"
     },
     {
      "name": "test",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/51465400693",
-     "date": "2026-12-23T23:41:22Z",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/51507024217",
+     "date": "2026-12-24T04:15:09Z",
      "event": "push"
+    },
+    {
+     "name": "build-image",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/51507024338",
+     "date": "2026-12-24T04:37:33Z",
+     "event": "workflow_dispatch"
     }
    ],
-   "version": "0.31.0",
+   "version": "0.32.1",
    "lastCommit": {
-    "date": "2026-12-23T23:38:58Z"
+    "date": "2026-12-24T04:12:26Z"
    }
   },
   {
@@ -4359,8 +4321,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/51221993305",
-     "date": "2026-12-23T01:49:21Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/51487319067",
+     "date": "2026-12-24T01:59:44Z",
      "event": "schedule"
     },
     {
@@ -5144,8 +5106,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/51221575707",
-     "date": "2026-12-23T01:46:43Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/51486965945",
+     "date": "2026-12-24T01:57:21Z",
      "event": "schedule"
     },
     {
@@ -5731,8 +5693,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/51218963360",
-     "date": "2026-12-23T01:30:42Z",
+     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/51484011748",
+     "date": "2026-12-24T01:37:35Z",
      "event": "schedule"
     },
     {
@@ -5750,14 +5712,6 @@
      "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/47564130283",
      "date": "2026-12-05T20:13:55Z",
      "event": "dynamic"
-    },
-    {
-     "name": "pages",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/44456971345",
-     "date": "2026-11-19T04:15:20Z",
-     "event": "push"
     }
    ],
    "version": "0.1.0",
@@ -7551,7 +7505,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "34 newer commits upstream since it was last reviewed (2026-11-08), none to watched files."
+    "note": "36 newer commits upstream since it was last reviewed (2026-11-08), none to watched files."
    }
   },
   {
@@ -9120,8 +9074,14 @@
      "commit": "9596371bc92e6cb1ee6f9881cce8c08d28dcd3af",
      "commitDate": "2026-11-18T23:58:50Z"
     },
-    "behind": 5,
+    "behind": 6,
     "commits": [
+     {
+      "sha": "9503504",
+      "date": "2026-12-24T03:35:58Z",
+      "msg": "Dashboard: close-up waterfall drawn from fine peak looks (0.32.0)",
+      "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/95035040c2ffd66346274f6b793badc9c97620cf"
+     },
      {
       "sha": "a7fda14",
       "date": "2026-12-23T23:38:58Z",
@@ -9154,12 +9114,13 @@
      }
     ],
     "files": [
+     "agent/lib/devices/sdr-worker.js",
      "agent/lib/devices/sdr.js",
      "docs/configuration.md",
      "docs/install.md",
      "os/install.sh"
     ],
-    "note": "5 upstream changes to watched files since it was last reviewed (2026-11-19)."
+    "note": "6 upstream changes to watched files since it was last reviewed (2026-11-19)."
    }
   },
   {
