@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T10:42:20.006Z",
- "hash": "c047f3f1f57bc5f9",
+ "generated": "2026-12-24T18:57:57.489Z",
+ "hash": "d158933df1bd6d20",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -1083,12 +1083,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-23T21:25:54Z",
+    "pushed": "2026-12-24T15:17:40Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
+    {
+     "sha": "e89e677",
+     "date": "2026-12-24T15:17:37Z",
+     "msg": "CI doctor: db-checks — 0135 needed the station register, and council_sensor had no stamp trigger; skip its station steps on an empty databas",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/e89e677e7d9ab5a12b65cb673e84272b8736cd7c"
+    },
     {
      "sha": "b4b1f5a",
      "date": "2026-12-23T21:25:52Z",
@@ -1154,15 +1160,26 @@
      "date": "2026-12-22T10:57:08Z",
      "msg": "backup: restore into a database that sorts text like Supabase (ICU en-US)",
      "url": "https://github.com/cdomotor-g/MegaNet/commit/7c1f3fb00ead4c1e91a4608d4eaf7d0e607ab687"
-    },
-    {
-     "sha": "bc9943e",
-     "date": "2026-12-22T10:48:54Z",
-     "msg": "backup-r2: job env cannot read runner.temp; use fixed /tmp folders",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/bc9943e54f7771d120551edbd67ec2af5bf0c9ea"
     }
    ],
    "issues": [
+    {
+     "n": 306,
+     "raw": "[Standalone] [Sonnet5/Low] Apply migration 0136 to the live database (Council sensor row stamp)",
+     "structure": "standalone",
+     "parent": null,
+     "model": "Sonnet5",
+     "effort": "Low",
+     "human": false,
+     "computer": false,
+     "title": "Apply migration 0136 to the live database (Council sensor row stamp)",
+     "url": "https://github.com/cdomotor-g/MegaNet/issues/306",
+     "updated": "2026-12-24T15:17:27Z",
+     "created": "2026-12-24T15:17:27Z",
+     "comments": 0,
+     "labels": [],
+     "mentions": []
+    },
     {
      "n": 305,
      "raw": "[Standalone] [Human] Lightning on the map: set up a feed (Xweather), then merge the test layer",
@@ -2280,7 +2297,7 @@
      "computer": false,
      "title": "Roadmap — resource allocation & sequencing for all issues",
      "url": "https://github.com/cdomotor-g/MegaNet/issues/113",
-     "updated": "2026-12-18T00:18:12Z",
+     "updated": "2026-12-24T15:18:03Z",
      "created": "2026-08-13T00:13:50Z",
      "comments": 1,
      "labels": [],
@@ -2288,64 +2305,64 @@
       "meganet",
       "rpi_alert"
      ],
-     "excerpt": "[!IMPORTANT] This body is a generated excerpt. The roadmap itself is roadmap/roadmap-113.md — edit that, not this box. The full roadmap is ~1188k characters and a GitHub issue body caps at 65,536, so what follows is the allocation and sequencing view. Everything omitted is named at the bottom and is one click away. This is a living tracking issue, not a…"
+     "excerpt": "[!IMPORTANT] This body is a generated excerpt. The roadmap itself is roadmap/roadmap-113.md — edit that, not this box. The full roadmap is ~1189k characters and a GitHub issue body caps at 65,536, so what follows is the allocation and sequencing view. Everything omitted is named at the bottom and is one click away. This is a living tracking issue, not a…"
     }
    ],
-   "issueCount": 61,
+   "issueCount": 62,
    "release": null,
    "ci": [
     {
      "name": "Station health",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51564780579",
-     "date": "2026-12-24T10:23:48Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51644589186",
+     "date": "2026-12-24T18:33:36Z",
      "event": "workflow_dispatch"
     },
     {
      "name": "Field photos from Dropbox",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51543678909",
-     "date": "2026-12-24T08:16:18Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51618187071",
+     "date": "2026-12-24T15:48:19Z",
      "event": "schedule"
+    },
+    {
+     "name": "Roadmap sync",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51613061530",
+     "date": "2026-12-24T15:18:07Z",
+     "event": "push"
+    },
+    {
+     "name": "Web smoke test",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51613061458",
+     "date": "2026-12-24T16:24:39Z",
+     "event": "push"
     },
     {
      "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51530289747",
-     "date": "2026-12-24T06:51:07Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51604726608",
+     "date": "2026-12-24T14:28:23Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from Google Drive",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51529836114",
-     "date": "2026-12-24T06:48:08Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51604568971",
+     "date": "2026-12-24T14:27:24Z",
      "event": "schedule"
-    },
-    {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51467242394",
-     "date": "2026-12-23T23:51:02Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Data archive into R2",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51448908668",
-     "date": "2026-12-23T22:06:53Z",
-     "event": "workflow_dispatch"
     }
    ],
    "version": "20261223d",
    "lastCommit": {
-    "date": "2026-12-23T21:25:52Z"
+    "date": "2026-12-24T15:17:37Z"
    }
   },
   {
@@ -9211,7 +9228,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "157 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
+    "note": "158 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
    }
   },
   {
@@ -9241,7 +9258,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "461 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "462 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
@@ -9350,7 +9367,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "407 newer commits upstream since it was last reviewed (2026-11-06), none to watched files."
+    "note": "408 newer commits upstream since it was last reviewed (2026-11-06), none to watched files."
    }
   },
   {
