@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T01:28:07.626Z",
- "hash": "48112ecd5e3cfe2c",
+ "generated": "2026-12-25T10:49:26.931Z",
+ "hash": "144083208a41ff72",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -2315,32 +2315,32 @@
      "name": "Station health",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51701156170",
-     "date": "2026-12-25T01:23:53Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51771098053",
+     "date": "2026-12-25T10:33:46Z",
      "event": "workflow_dispatch"
     },
     {
      "name": "Field photos from Dropbox",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51698741939",
-     "date": "2026-12-25T01:04:30Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51748770669",
+     "date": "2026-12-25T07:38:01Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51693581110",
-     "date": "2026-12-25T00:24:39Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51741324937",
+     "date": "2026-12-25T06:41:15Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from Google Drive",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51693054520",
-     "date": "2026-12-25T00:20:36Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51739995102",
+     "date": "2026-12-25T06:30:55Z",
      "event": "schedule"
     },
     {
@@ -2350,46 +2350,6 @@
      "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51688550155",
      "date": "2026-12-24T23:45:48Z",
      "event": "schedule"
-    },
-    {
-     "name": "Fade margin re-sweep",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51669119660",
-     "date": "2026-12-24T21:22:11Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos into R2",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51668575689",
-     "date": "2026-12-24T21:17:45Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Data archive into R2",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51659047059",
-     "date": "2026-12-24T20:12:53Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Roadmap sync",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51613061530",
-     "date": "2026-12-24T15:18:07Z",
-     "event": "push"
-    },
-    {
-     "name": "Web smoke test",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/51613061458",
-     "date": "2026-12-24T16:24:39Z",
-     "event": "push"
     }
    ],
    "version": "20261223d",
@@ -2634,6 +2594,8 @@
      "updated": "2026-12-25",
      "summary": "Version 0.24 is for a base station on an organisation's own network, where somebody asks what listens, who is let in and what is on record: the dashboard can be kept to one address or off the network, answer to the name the organisation's DNS gives it, sit behind a reverse proxy that gives it HTTPS, and ask for a login before anything is read — four settings, each as before until it is set and each set only on the base station itself — and every login attempt is a line in the log with the caller's address. The agent no longer names the Pi's Wi-Fi device, reads its settings file from /etc/rpi-alert.conf where there is no boot partition, and trusts the clock in a container: it runs on any Debian or Ubuntu computer, where open-ALERT's firmware layer is the supported way to install it. 0.23 gets a base station back online by itself when it loses touch with Flood-Net. 18 Bateson runs one RTL-SDR stick with five channels; the bench test with a V4 stick, a Quansheng radio and an ERT-A2 has not been done.",
      "now": [
+      "v0.35.1: the dashboard's Bursts list is wider, so a station's name shows about 20 letters beside its logo on a wide screen or the Pi's own screen (it was cut to about 6); the Radio card takes a little more of a wide screen's width so the close-up waterfall keeps its room; on a phone the channel drops its leading 151 so the name keeps most of the row",
+      "v0.35.0: the owner's logo stands before each station's name on the dashboard (the bursts list, the readings, the station board, the survey): the Pi keeps its own copy of Flood-Net's 98 owner logos and works out each station's owner from Flood-Net's SLS file, fetched beside the register, so it works with no internet; a station with no known owner keeps an empty space so the names stay lined up",
       "v0.34.0: on the local network the dashboard needs no password to look at, every tab included, and stops asking for one every minute; changing a setting still asks; an open dashboard reloads itself when a new release is installed, waiting until a form being filled in is finished",
       "v0.33.0: the dashboard's Radio card has a key at its top right, drawn with the close-up's own marks, in place of the paragraph under it; on a wide screen the Radio card and This Pi are one height, and the close-up waterfall grows into the room, showing more minutes rather than fatter rows",
       "v0.32.1: the close-up's channel names stand in front of the lines dropping from the row above, and a long repeater name wraps onto two lines, so no line cuts through a name",
@@ -3038,7 +3000,7 @@
       "from": "flood-net",
       "provider": "station-list",
       "into": "flood-net-link",
-      "what": "Flood-Net's public station register, fetched daily and kept on disk: names what each address is, and offers a stick's channels from the frequencies stations near the Pi use. The set-up page reads it too.",
+      "what": "Flood-Net's public station register, fetched daily and kept on disk: names what each address is, and offers a stick's channels from the frequencies stations near the Pi use. The set-up page reads it too. Since 0.35 the SLS file beside it (data/sls-locations.json) is fetched too, for each station's owner, and Flood-Net's owner logos (owner-logos.js, assets/owners/) are copied into agent/vendor/meganet by sync-meganet.sh, pinned on SOURCE's logos: line.",
       "how": "live",
       "url": "https://floodwarning.net/stations.json",
       "on_change": "If the document's shape changes, update agent/lib/stations.js and site/app.js, then cd agent && node --test test/stations.test.js."
@@ -3103,12 +3065,24 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-25T01:24:12Z",
+    "pushed": "2026-12-25T07:10:37Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/RPi_ALERT"
    },
    "commits": [
+    {
+     "sha": "bb66a2e",
+     "date": "2026-12-25T06:58:37Z",
+     "msg": "0.35.1: a wider Bursts list, so station names show beside their logos",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/bb66a2e7ee24358b632b6ef7a0f87533dbddadd9"
+    },
+    {
+     "sha": "a1a39a3",
+     "date": "2026-12-25T04:08:36Z",
+     "msg": "0.35.0: owner logos before station names on the dashboard",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/a1a39a3bd0d5df00918908bc576df8a17d56acb4"
+    },
     {
      "sha": "5a466c9",
      "date": "2026-12-25T01:24:09Z",
@@ -3168,18 +3142,6 @@
      "date": "2026-12-22T05:57:47Z",
      "msg": "Dashboard: Packets in counts every message again, and the bursts on air beside it",
      "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/0e6f694a461c1b54aadd1fc4680908df19c7ae1d"
-    },
-    {
-     "sha": "66023e6",
-     "date": "2026-12-22T03:11:30Z",
-     "msg": "0.30.0: repeater names and the wide dashboard, as a beta",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/66023e6d2220cddcda5fa093f2ad0a0ba004c502"
-    },
-    {
-     "sha": "557c6b4",
-     "date": "2026-12-22T03:00:12Z",
-     "msg": "Dashboard: wide screens side by side, coloured burst strengths, close-up trace",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/557c6b476ccf8d8888204434e7205eb2002103ad"
     }
    ],
    "issues": [
@@ -3249,41 +3211,41 @@
    },
    "ci": [
     {
+     "name": "pages",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/51745279932",
+     "date": "2026-12-25T07:11:41Z",
+     "event": "workflow_run"
+    },
+    {
      "name": "build-image",
-     "status": "in_progress",
-     "conclusion": null,
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/51701361199",
-     "date": "2026-12-25T01:24:29Z",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/51743602909",
+     "date": "2026-12-25T07:11:18Z",
      "event": "workflow_dispatch"
     },
     {
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/51701353116",
-     "date": "2026-12-25T01:24:38Z",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/51743598876",
+     "date": "2026-12-25T06:59:07Z",
      "event": "push"
     },
     {
      "name": "test",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/51701352650",
-     "date": "2026-12-25T01:26:47Z",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/51743598554",
+     "date": "2026-12-25T07:01:13Z",
      "event": "push"
-    },
-    {
-     "name": "pages",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/51680535904",
-     "date": "2026-12-24T22:44:46Z",
-     "event": "workflow_run"
     }
    ],
-   "version": "0.34.0",
+   "version": "0.35.1",
    "lastCommit": {
-    "date": "2026-12-25T01:24:09Z"
+    "date": "2026-12-25T06:58:37Z"
    }
   },
   {
@@ -4372,8 +4334,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/51487319067",
-     "date": "2026-12-24T01:59:44Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_v3/actions/runs/51705389535",
+     "date": "2026-12-25T01:56:27Z",
      "event": "schedule"
     },
     {
@@ -5157,8 +5119,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/51486965945",
-     "date": "2026-12-24T01:57:21Z",
+     "url": "https://github.com/cdomotor-g/quansheng_alert_ALL/actions/runs/51704971202",
+     "date": "2026-12-25T01:53:13Z",
      "event": "schedule"
     },
     {
@@ -5744,8 +5706,8 @@
      "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/51484011748",
-     "date": "2026-12-24T01:37:35Z",
+     "url": "https://github.com/cdomotor-g/open-ALERT/actions/runs/51702005405",
+     "date": "2026-12-25T01:29:51Z",
      "event": "schedule"
     },
     {
@@ -7556,7 +7518,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "38 newer commits upstream since it was last reviewed (2026-11-08), none to watched files."
+    "note": "40 newer commits upstream since it was last reviewed (2026-11-08), none to watched files."
    }
   },
   {
@@ -8203,7 +8165,7 @@
    "from": "flood-net",
    "provider": "station-list",
    "into": "flood-net-link",
-   "what": "Flood-Net's public station register, fetched daily and kept on disk: names what each address is, and offers a stick's channels from the frequencies stations near the Pi use. The set-up page reads it too.",
+   "what": "Flood-Net's public station register, fetched daily and kept on disk: names what each address is, and offers a stick's channels from the frequencies stations near the Pi use. The set-up page reads it too. Since 0.35 the SLS file beside it (data/sls-locations.json) is fetched too, for each station's owner, and Flood-Net's owner logos (owner-logos.js, assets/owners/) are copied into agent/vendor/meganet by sync-meganet.sh, pinned on SOURCE's logos: line.",
    "how": "live",
    "url": "https://floodwarning.net/stations.json",
    "on_change": "If the document's shape changes, update agent/lib/stations.js and site/app.js, then cd agent && node --test test/stations.test.js.",
@@ -9125,8 +9087,14 @@
      "commit": "9596371bc92e6cb1ee6f9881cce8c08d28dcd3af",
      "commitDate": "2026-11-18T23:58:50Z"
     },
-    "behind": 7,
+    "behind": 8,
     "commits": [
+     {
+      "sha": "a1a39a3",
+      "date": "2026-12-25T04:08:36Z",
+      "msg": "0.35.0: owner logos before station names on the dashboard",
+      "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/a1a39a3bd0d5df00918908bc576df8a17d56acb4"
+     },
      {
       "sha": "5a466c9",
       "date": "2026-12-25T01:24:09Z",
@@ -9177,7 +9145,7 @@
      "docs/install.md",
      "os/install.sh"
     ],
-    "note": "7 upstream changes to watched files since it was last reviewed (2026-11-19)."
+    "note": "8 upstream changes to watched files since it was last reviewed (2026-11-19)."
    }
   },
   {
