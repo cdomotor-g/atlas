@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T13:39:22.867Z",
- "hash": "340c64ea2a3af4af",
+ "generated": "2026-12-27T19:53:43.559Z",
+ "hash": "b9f5f1bf6c1e7aeb",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -1083,12 +1083,30 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-25T17:14:23Z",
+    "pushed": "2026-12-27T16:44:10Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
+    {
+     "sha": "59c6b71",
+     "date": "2026-12-27T16:44:08Z",
+     "msg": "Standby: load the archive's newer days too, and wait for it to be up",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/59c6b71fb1e1d3a71f08bdde7d1f530aaa706648"
+    },
+    {
+     "sha": "ecd32e6",
+     "date": "2026-12-27T16:39:36Z",
+     "msg": "A standby for when the database's host is down: written, rehearsed, off",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/ecd32e69f61416497bf2c2f759e4704a9e83bcc2"
+    },
+    {
+     "sha": "ae09a4c",
+     "date": "2026-12-27T16:29:53Z",
+     "msg": "Field photos: a second copy every week, read back and checked",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/ae09a4c328cd33ceb4369ea1c82fd7b2cebae3b5"
+    },
     {
      "sha": "e55451d",
      "date": "2026-12-25T17:14:19Z",
@@ -1142,24 +1160,6 @@
      "date": "2026-12-25T16:54:53Z",
      "msg": "Base Stations: say plainly what a team SSH key can do on stations that take the list",
      "url": "https://github.com/cdomotor-g/MegaNet/commit/04830d000845513d38cec0d906690396545b3025"
-    },
-    {
-     "sha": "e89e677",
-     "date": "2026-12-24T15:17:37Z",
-     "msg": "CI doctor: db-checks — 0135 needed the station register, and council_sensor had no stamp trigger; skip its station steps on an empty databas",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/e89e677e7d9ab5a12b65cb673e84272b8736cd7c"
-    },
-    {
-     "sha": "b4b1f5a",
-     "date": "2026-12-23T21:25:52Z",
-     "msg": "App expects schema_version 135 (Brisbane City Council sensors)",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/b4b1f5a910b528ba1c47dc38acbf253feb9e4122"
-    },
-    {
-     "sha": "5b218e8",
-     "date": "2026-12-23T21:23:40Z",
-     "msg": "0135: Brisbane City Council's sensor list beside the stations",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/5b218e8ef70edb32e14a240db7e5d33869e42906"
     }
    ],
    "issues": [
@@ -2315,38 +2315,78 @@
      "name": "Station health",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52116161711",
-     "date": "2026-12-27T13:33:53Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52160916209",
+     "date": "2026-12-27T19:38:43Z",
      "event": "workflow_dispatch"
+    },
+    {
+     "name": "Field photos from Dropbox",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52158762223",
+     "date": "2026-12-27T19:20:02Z",
+     "event": "schedule"
+    },
+    {
+     "name": "Data archive into R2",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52156520055",
+     "date": "2026-12-27T19:03:22Z",
+     "event": "schedule"
     },
     {
      "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52105592949",
-     "date": "2026-12-27T12:03:17Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52148893380",
+     "date": "2026-12-27T17:59:48Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from Google Drive",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52105173501",
-     "date": "2026-12-27T11:59:49Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52148644897",
+     "date": "2026-12-27T17:57:39Z",
      "event": "schedule"
     },
     {
-     "name": "Field photos from Dropbox",
+     "name": "Web smoke test",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52076250473",
-     "date": "2026-12-27T07:39:22Z",
-     "event": "schedule"
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52139655637",
+     "date": "2026-12-27T17:54:06Z",
+     "event": "push"
+    },
+    {
+     "name": "Standby rehearsal",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52139655619",
+     "date": "2026-12-27T16:47:11Z",
+     "event": "push"
+    },
+    {
+     "name": "CodeQL",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52139655600",
+     "date": "2026-12-27T16:50:22Z",
+     "event": "push"
+    },
+    {
+     "name": "Field photos second copy",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52137887728",
+     "date": "2026-12-27T17:10:50Z",
+     "event": "workflow_dispatch"
     }
    ],
    "version": "20261226a",
    "lastCommit": {
-    "date": "2026-12-25T17:14:19Z"
+    "date": "2026-12-27T16:44:08Z"
    }
   },
   {
@@ -7329,7 +7369,7 @@
     },
     "status": {
      "phase": "building",
-     "updated": "2026-12-09",
+     "updated": "2026-12-28",
      "summary": "Claude Meter is live on Cloudflare with the Chrome extension synced; phone home-screen fix pushed.",
      "now": [],
      "next": [
@@ -7366,6 +7406,17 @@
        "meter/public/"
       ],
       "status": "building"
+     },
+     {
+      "id": "weekly-copies",
+      "name": "Weekly copies",
+      "what": "Copies every code repository into a private Cloudflare folder once a week through a door in the meter Worker, then rebuilds each from the copy and compares it. Built and tested; the weekly runs wait for the folder.",
+      "paths": [
+       "backup/",
+       "meter/src/backup.js",
+       ".github/workflows/project-copy.yml"
+      ],
+      "status": "building"
      }
     ],
     "provides": [],
@@ -7376,12 +7427,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-09T01:59:34Z",
+    "pushed": "2026-12-27T16:34:15Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/claude"
    },
    "commits": [
+    {
+     "sha": "f63cdc8",
+     "date": "2026-12-27T16:34:13Z",
+     "msg": "Weekly copies: a door for the owner's own workflows, and the code copy that rebuilds what it kept",
+     "url": "https://github.com/cdomotor-g/claude/commit/f63cdc81a57c068eb108b9ddfa0765b234acc9d5"
+    },
     {
      "sha": "3f334aa",
      "date": "2026-12-09T01:59:32Z",
@@ -7406,25 +7463,25 @@
    "release": null,
    "ci": [
     {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/claude/actions/runs/52028355077",
-     "date": "2026-12-26T23:59:32Z",
-     "event": "schedule"
-    },
-    {
      "name": "Meter tests",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/claude/actions/runs/48209384986",
-     "date": "2026-12-09T01:59:46Z",
+     "url": "https://github.com/cdomotor-g/claude/actions/runs/52138434656",
+     "date": "2026-12-27T16:34:31Z",
+     "event": "push"
+    },
+    {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/claude/actions/runs/52138434714",
+     "date": "2026-12-27T16:34:42Z",
      "event": "push"
     }
    ],
    "version": null,
    "lastCommit": {
-    "date": "2026-12-09T01:59:32Z"
+    "date": "2026-12-27T16:34:13Z"
    }
   }
  ],
@@ -8049,8 +8106,14 @@
      "commit": "87ab6ed00b060b13b3c91019f58a6da6d56c129d",
      "commitDate": "2026-11-01T23:59:08Z"
     },
-    "behind": 7,
+    "behind": 8,
     "commits": [
+     {
+      "sha": "ecd32e6",
+      "date": "2026-12-27T16:39:36Z",
+      "msg": "A standby for when the database's host is down: written, rehearsed, off",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/ecd32e69f61416497bf2c2f759e4704a9e83bcc2"
+     },
      {
       "sha": "a6f0c4d",
       "date": "2026-12-22T10:38:25Z",
@@ -8097,7 +8160,7 @@
     "files": [
      "worker/index.js"
     ],
-    "note": "7 upstream changes to watched files since it was last reviewed (2026-11-01)."
+    "note": "8 upstream changes to watched files since it was last reviewed (2026-11-01)."
    }
   },
   {
@@ -9276,7 +9339,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "167 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
+    "note": "170 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
    }
   },
   {
@@ -9306,7 +9369,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "471 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "474 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
@@ -9367,25 +9430,16 @@
    "entry": "floodnet-site-exposure",
    "to": "sort",
    "drift": {
-    "state": "behind",
+    "state": "current",
     "since": {
      "date": "2026-11-05",
      "commit": "d98a1c47a8359bf253303bdcfe9f2a70853f8963",
      "commitDate": "2026-11-05T15:19:59Z"
     },
-    "behind": 1,
-    "commits": [
-     {
-      "sha": "3e20a91",
-      "date": "2026-11-20T00:52:12Z",
-      "msg": "Before you dig: a new Property view and map tool for site works",
-      "url": "https://github.com/cdomotor-g/MegaNet/commit/3e20a91c06aa55facc88cb23037cff807ac5049b"
-     }
-    ],
-    "files": [
-     "site-exposure.js"
-    ],
-    "note": "1 upstream change to watched files since it was last reviewed (2026-11-05)."
+    "behind": 0,
+    "commits": [],
+    "files": [],
+    "note": "431 newer commits upstream since it was last reviewed (2026-11-05), none to watched files."
    }
   },
   {
@@ -9415,7 +9469,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "417 newer commits upstream since it was last reviewed (2026-11-06), none to watched files."
+    "note": "420 newer commits upstream since it was last reviewed (2026-11-06), none to watched files."
    }
   },
   {
