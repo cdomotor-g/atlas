@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T11:54:52.102Z",
- "hash": "4d06773032843a74",
+ "generated": "2026-12-28T22:44:41.281Z",
+ "hash": "8f4a4009e3a4e632",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -1083,12 +1083,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-27T23:56:51Z",
+    "pushed": "2026-12-28T22:05:13Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
+    {
+     "sha": "03ef40c",
+     "date": "2026-12-28T22:05:10Z",
+     "msg": "Docs: where the MQTT broker can go, and the steps for each",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/03ef40ce3ba3f6b255417449c30d6daf6c871f7d"
+    },
     {
      "sha": "f692969",
      "date": "2026-12-27T23:56:48Z",
@@ -1154,12 +1160,6 @@
      "date": "2026-12-27T20:11:12Z",
      "msg": "Field photos: read HEIC and EXIF tables within a budget",
      "url": "https://github.com/cdomotor-g/MegaNet/commit/531a180e56721b7e2b1c4b78ab7562739502b5e6"
-    },
-    {
-     "sha": "59c6b71",
-     "date": "2026-12-27T16:44:08Z",
-     "msg": "Standby: load the archive's newer days too, and wait for it to be up",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/59c6b71fb1e1d3a71f08bdde7d1f530aaa706648"
     }
    ],
    "issues": [
@@ -2315,54 +2315,46 @@
      "name": "Station health",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52287728277",
-     "date": "2026-12-28T11:43:49Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52400706363",
+     "date": "2026-12-28T22:38:46Z",
      "event": "workflow_dispatch"
+    },
+    {
+     "name": "Web smoke test",
+     "status": "in_progress",
+     "conclusion": null,
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52395406535",
+     "date": "2026-12-28T22:05:38Z",
+     "event": "push"
     },
     {
      "name": "Field photos from Dropbox",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52277783294",
-     "date": "2026-12-28T10:40:13Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52386055235",
+     "date": "2026-12-28T21:09:13Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52268469613",
-     "date": "2026-12-28T09:42:18Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52378453709",
+     "date": "2026-12-28T20:24:22Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from Google Drive",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52268012304",
-     "date": "2026-12-28T09:39:20Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Refresh ACMA RRL data",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52191060566",
-     "date": "2026-12-27T23:56:54Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52186527229",
-     "date": "2026-12-27T23:14:30Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52378187072",
+     "date": "2026-12-28T20:22:50Z",
      "event": "schedule"
     }
    ],
    "version": "20261228a",
    "lastCommit": {
-    "date": "2026-12-27T23:56:48Z"
+    "date": "2026-12-28T22:05:10Z"
    }
   },
   {
@@ -9323,7 +9315,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "181 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
+    "note": "182 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
    }
   },
   {
@@ -9353,7 +9345,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "485 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "486 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
@@ -9423,7 +9415,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "442 newer commits upstream since it was last reviewed (2026-11-05), none to watched files."
+    "note": "443 newer commits upstream since it was last reviewed (2026-11-05), none to watched files."
    }
   },
   {
@@ -9453,7 +9445,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "431 newer commits upstream since it was last reviewed (2026-11-06), none to watched files."
+    "note": "432 newer commits upstream since it was last reviewed (2026-11-06), none to watched files."
    }
   },
   {
