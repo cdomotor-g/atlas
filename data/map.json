@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T07:25:38.650Z",
- "hash": "b200e3d3d51f9b1a",
+ "generated": "2026-12-29T17:25:38.156Z",
+ "hash": "663a97f69d77d2aa",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -562,6 +562,10 @@
        "health.js",
        "health-*.js",
        "base-stations.js",
+       "base-station-setup.js",
+       "base-station-usb.js",
+       "vendor/rpi-alert/",
+       "vendor/xz-decompress/",
        "backbone.js",
        "investigations.js",
        "methodology.js",
@@ -925,6 +929,32 @@
       "on_change": "Match WINDOWS in base-stations.js (and sdr-pi.js where the rule is shared) to the new RATES and USABLE; run cd test && npm run basestations && npm run sdrpi; bump the version stamp."
      },
      {
+      "id": "rpi-alert-card",
+      "from": "rpi-alert",
+      "provider": "setup-site",
+      "into": "network-health",
+      "what": "What goes on a base station's SD card (site/card.js), copied byte for byte into vendor/rpi-alert/, which the Base Stations tab's Add a base station guide (base-station-setup.js) uses to write rpi-alert.conf the same way the set-up page does.",
+      "how": "vendored",
+      "watch": [
+       "site/card.js"
+      ],
+      "since": {
+       "file": "vendor/rpi-alert/SOURCE",
+       "pattern": "commit:\\s+([0-9a-f]{40})"
+      },
+      "on_change": "Run tools/vendor/sync-rpi-alert.sh: it copies the file, moves the commit in vendor/rpi-alert/SOURCE and runs npm run bssetup; bump the version stamp."
+     },
+     {
+      "id": "rpi-alert-image-list",
+      "from": "rpi-alert",
+      "provider": "setup-site",
+      "into": "network-health",
+      "what": "os_list.json, the list Raspberry Pi Imager opens on from the Add a base station guide; the guide also reads it for the version and the direct download.",
+      "how": "live",
+      "url": "https://cdomotor-g.github.io/RPi_ALERT/os_list.json",
+      "on_change": "Nothing while it stays an Imager repository (imager.devices, os_list[].name, url, devices) and the image names keep -arm64. and -armhf.; if the names change, bring stepFlash() in base-station-setup.js into line and run npm run bssetup."
+     },
+     {
       "id": "rpi-alert-security-review",
       "from": "rpi-alert",
       "into": "automation",
@@ -1083,12 +1113,36 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-28T22:05:13Z",
+    "pushed": "2026-12-29T15:11:40Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
+    {
+     "sha": "1d775f4",
+     "date": "2026-12-29T15:11:37Z",
+     "msg": "CI doctor: Shell — eea99ba added an unallowlisted `outline: none`; drop it",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/1d775f4af059ad1fe64ffeee696edb80f3d7772a"
+    },
+    {
+     "sha": "bb1429a",
+     "date": "2026-12-29T12:34:58Z",
+     "msg": "Base Stations: the guide's password boxes match the rest, and the USB experiment names where its Windows driver comes from",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/bb1429aad9fc517037f9848e237c97d459b970f8"
+    },
+    {
+     "sha": "8cdba26",
+     "date": "2026-12-29T12:33:34Z",
+     "msg": "Base Stations: an experiment that flashes a Pi 5 over its USB-C cable",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/8cdba265c14e8fbb7819a1c9cc93393986a6e0d3"
+    },
+    {
+     "sha": "eea99ba",
+     "date": "2026-12-29T12:22:31Z",
+     "msg": "Base Stations: Add a base station, from a blank SD card to online",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/eea99ba47dfef7347e2f7db63d88e85b583dee72"
+    },
     {
      "sha": "03ef40c",
      "date": "2026-12-28T22:05:10Z",
@@ -1136,30 +1190,6 @@
      "date": "2026-12-27T20:11:13Z",
      "msg": "Views: don't save until the account's views have loaded",
      "url": "https://github.com/cdomotor-g/MegaNet/commit/242f2ca575548be4b3f1e97a9d180feb9513dee7"
-    },
-    {
-     "sha": "9eb0ece",
-     "date": "2026-12-27T20:11:13Z",
-     "msg": "Map links: ignore base map names the map does not have",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/9eb0ece60938cd70d524ac69ef41e2c1cc4d53bf"
-    },
-    {
-     "sha": "9c3b8b2",
-     "date": "2026-12-27T20:11:13Z",
-     "msg": "ALERT ID and pass range marks: escape what a loaded file holds",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/9c3b8b25588df85850079e5973d3961d389650c7"
-    },
-    {
-     "sha": "a2867dc",
-     "date": "2026-12-27T20:11:13Z",
-     "msg": "CSV downloads: use the shared cell writer in the network history, network review and site finder exports",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/a2867dc6b829b33b9d2fc7cf719fd8fb908ea032"
-    },
-    {
-     "sha": "531a180",
-     "date": "2026-12-27T20:11:12Z",
-     "msg": "Field photos: read HEIC and EXIF tables within a budget",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/531a180e56721b7e2b1c4b78ab7562739502b5e6"
     }
    ],
    "issues": [
@@ -2315,78 +2345,62 @@
      "name": "Station health",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52471517440",
-     "date": "2026-12-29T07:18:50Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52573972093",
+     "date": "2026-12-29T17:23:43Z",
      "event": "workflow_dispatch"
+    },
+    {
+     "name": "Web smoke test",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52549412629",
+     "date": "2026-12-29T16:14:23Z",
+     "event": "push"
+    },
+    {
+     "name": "CodeQL",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52549412164",
+     "date": "2026-12-29T15:16:57Z",
+     "event": "push"
+    },
+    {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52521533529",
+     "date": "2026-12-29T12:34:21Z",
+     "event": "push"
     },
     {
      "name": "Field photos from Dropbox",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52442772953",
-     "date": "2026-12-29T03:40:36Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52512717637",
+     "date": "2026-12-29T11:40:01Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from Google Drive",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52438880670",
-     "date": "2026-12-29T03:10:52Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52508892231",
+     "date": "2026-12-29T11:16:16Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52438327985",
-     "date": "2026-12-29T03:06:38Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52504273593",
+     "date": "2026-12-29T10:48:13Z",
      "event": "schedule"
-    },
-    {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52434261851",
-     "date": "2026-12-29T02:36:11Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Fade margin re-sweep",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52418814392",
-     "date": "2026-12-29T00:41:27Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos into R2",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52418320135",
-     "date": "2026-12-29T00:37:21Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Data archive into R2",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52412369002",
-     "date": "2026-12-28T23:57:39Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Web smoke test",
-     "status": "completed",
-     "conclusion": "failure",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52395406535",
-     "date": "2026-12-28T23:19:26Z",
-     "event": "push"
     }
    ],
-   "version": "20261228a",
+   "version": "20261230a",
    "lastCommit": {
-    "date": "2026-12-28T22:05:10Z"
+    "date": "2026-12-29T15:11:37Z"
    }
   },
   {
@@ -2973,7 +2987,7 @@
      {
       "id": "setup-site",
       "name": "Set-up site and Imager repository",
-      "what": "The page that sets up a new base station and writes its rpi-alert.conf, and os_list.json for rpi-imager --repo, built from the latest release.",
+      "what": "The page that sets up a new base station and writes its rpi-alert.conf (site/card.js, which Flood-Net's Add a base station guide copies), and os_list.json for Raspberry Pi Imager, built from the latest release with the Pi models in site/imager-devices.json.",
       "component": "setup-site",
       "paths": [
        "site/",
@@ -3111,12 +3125,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-28T05:00:10Z",
+    "pushed": "2026-12-29T12:16:56Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/RPi_ALERT"
    },
    "commits": [
+    {
+     "sha": "db3c3e3",
+     "date": "2026-12-29T12:16:54Z",
+     "msg": "Set-up page: the card's file in site/card.js, for Flood-Net's guide to share; Pi models in os_list.json",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/db3c3e37747357c4b67f15b4fa955134632cbc29"
+    },
     {
      "sha": "704319c",
      "date": "2026-12-28T03:59:44Z",
@@ -3182,12 +3202,6 @@
      "date": "2026-12-26T23:21:38Z",
      "msg": "Heard, by kind: the +1 on the tallest bars stands beside the number (0.40.1)",
      "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/d4e551d2166ff9a6058b0680f5cd1e38912d10e2"
-    },
-    {
-     "sha": "1c07fdb",
-     "date": "2026-12-26T22:55:26Z",
-     "msg": "Dashboard: one grid of 14 numbers on top, a stations-by-hour chart, a taller close-up (0.40.0)",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/1c07fdbd28cf5153076ac4beba08a45cbe81e7fb"
     }
    ],
    "issues": [
@@ -3257,20 +3271,28 @@
    },
    "ci": [
     {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/52439042001",
-     "date": "2026-12-29T03:12:27Z",
-     "event": "schedule"
-    },
-    {
      "name": "pages",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/52228295659",
-     "date": "2026-12-28T05:01:15Z",
-     "event": "workflow_run"
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/52518712221",
+     "date": "2026-12-29T12:17:15Z",
+     "event": "push"
+    },
+    {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/52518712804",
+     "date": "2026-12-29T12:17:24Z",
+     "event": "push"
+    },
+    {
+     "name": "test",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/52518712178",
+     "date": "2026-12-29T12:19:24Z",
+     "event": "push"
     },
     {
      "name": "build-image",
@@ -3279,19 +3301,11 @@
      "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/52227000935",
      "date": "2026-12-28T05:00:55Z",
      "event": "workflow_dispatch"
-    },
-    {
-     "name": "test",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/52220837689",
-     "date": "2026-12-28T04:02:09Z",
-     "event": "push"
     }
    ],
    "version": "0.46.0",
    "lastCommit": {
-    "date": "2026-12-28T03:59:44Z"
+    "date": "2026-12-29T12:16:54Z"
    }
   },
   {
@@ -7581,7 +7595,56 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "57 newer commits upstream since it was last reviewed (2026-11-08), none to watched files."
+    "note": "58 newer commits upstream since it was last reviewed (2026-11-08), none to watched files."
+   }
+  },
+  {
+   "id": "flood-net:rpi-alert-card",
+   "from": "rpi-alert",
+   "provider": "setup-site",
+   "into": "network-health",
+   "what": "What goes on a base station's SD card (site/card.js), copied byte for byte into vendor/rpi-alert/, which the Base Stations tab's Add a base station guide (base-station-setup.js) uses to write rpi-alert.conf the same way the set-up page does.",
+   "how": "vendored",
+   "watch": [
+    "site/card.js"
+   ],
+   "since": {
+    "file": "vendor/rpi-alert/SOURCE",
+    "pattern": "commit:\\s+([0-9a-f]{40})"
+   },
+   "on_change": "Run tools/vendor/sync-rpi-alert.sh: it copies the file, moves the commit in vendor/rpi-alert/SOURCE and runs npm run bssetup; bump the version stamp.",
+   "entry": "rpi-alert-card",
+   "to": "flood-net",
+   "drift": {
+    "state": "current",
+    "since": {
+     "commit": "db3c3e37747357c4b67f15b4fa955134632cbc29",
+     "commitDate": "2026-12-29T12:16:54Z"
+    },
+    "behind": 0,
+    "commits": [],
+    "files": [],
+    "note": "Up to date with upstream."
+   }
+  },
+  {
+   "id": "flood-net:rpi-alert-image-list",
+   "from": "rpi-alert",
+   "provider": "setup-site",
+   "into": "network-health",
+   "what": "os_list.json, the list Raspberry Pi Imager opens on from the Add a base station guide; the guide also reads it for the version and the direct download.",
+   "how": "live",
+   "url": "https://cdomotor-g.github.io/RPi_ALERT/os_list.json",
+   "on_change": "Nothing while it stays an Imager repository (imager.devices, os_list[].name, url, devices) and the image names keep -arm64. and -armhf.; if the names change, bring stepFlash() in base-station-setup.js into line and run npm run bssetup.",
+   "entry": "rpi-alert-image-list",
+   "to": "flood-net",
+   "drift": {
+    "state": "untracked",
+    "since": null,
+    "behind": 0,
+    "commits": [],
+    "files": [],
+    "note": "Read live: always the current version, so watch for breaking changes."
    }
   },
   {
@@ -8183,8 +8246,20 @@
      "commit": "28325c4bc9fbe0bdd23e959f6e388952cf46df52",
      "commitDate": "2026-10-25T19:51:36Z"
     },
-    "behind": 6,
+    "behind": 8,
     "commits": [
+     {
+      "sha": "8cdba26",
+      "date": "2026-12-29T12:33:34Z",
+      "msg": "Base Stations: an experiment that flashes a Pi 5 over its USB-C cable",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/8cdba265c14e8fbb7819a1c9cc93393986a6e0d3"
+     },
+     {
+      "sha": "eea99ba",
+      "date": "2026-12-29T12:22:31Z",
+      "msg": "Base Stations: Add a base station, from a blank SD card to online",
+      "url": "https://github.com/cdomotor-g/MegaNet/commit/eea99ba47dfef7347e2f7db63d88e85b583dee72"
+     },
      {
       "sha": "91801ac",
       "date": "2026-12-27T20:11:13Z",
@@ -8226,7 +8301,7 @@
      "docs/base-stations.md",
      "base-stations.js"
     ],
-    "note": "6 upstream changes to watched files since it was last reviewed (2026-10-25)."
+    "note": "8 upstream changes to watched files since it was last reviewed (2026-10-25)."
    }
   },
   {
@@ -9163,8 +9238,14 @@
      "commit": "9596371bc92e6cb1ee6f9881cce8c08d28dcd3af",
      "commitDate": "2026-11-18T23:58:50Z"
     },
-    "behind": 15,
+    "behind": 16,
     "commits": [
+     {
+      "sha": "db3c3e3",
+      "date": "2026-12-29T12:16:54Z",
+      "msg": "Set-up page: the card's file in site/card.js, for Flood-Net's guide to share; Pi models in os_list.json",
+      "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/db3c3e37747357c4b67f15b4fa955134632cbc29"
+     },
      {
       "sha": "512efb5",
       "date": "2026-12-27T05:43:39Z",
@@ -9263,7 +9344,7 @@
      "docs/install.md",
      "os/install.sh"
     ],
-    "note": "15 upstream changes to watched files since it was last reviewed (2026-11-19)."
+    "note": "16 upstream changes to watched files since it was last reviewed (2026-11-19)."
    }
   },
   {
@@ -9347,7 +9428,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "182 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
+    "note": "186 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
    }
   },
   {
@@ -9377,7 +9458,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "486 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "490 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
@@ -9447,7 +9528,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "443 newer commits upstream since it was last reviewed (2026-11-05), none to watched files."
+    "note": "447 newer commits upstream since it was last reviewed (2026-11-05), none to watched files."
    }
   },
   {
@@ -9477,7 +9558,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "432 newer commits upstream since it was last reviewed (2026-11-06), none to watched files."
+    "note": "436 newer commits upstream since it was last reviewed (2026-11-06), none to watched files."
    }
   },
   {
