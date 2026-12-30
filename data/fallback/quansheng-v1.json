@@ -31,7 +31,7 @@
         ],
         "options": [
           {
-            "what": "Fit the 100 nF capacitor (BK4819 pin 8, EARO → DP32G030 pin 9, PA8), flash from quansheng_alert_ALL's installer, and run the README's five-step First field test near 18 Bateson, whose Pi decodes ALERT Binary on 151.500 all day, so the radio's DEC count can be checked against the same readings in Flood-Net's Message Log. Report the raw view (BURST, GATED, PEAK, NF, ADC, DEC, INV) on quansheng_alert_ALL, decoded or not: the archive takes no issues.",
+            "what": "Fit the 100 nF capacitor (BK4819 pin 8, EARO → DP32G030 pin 9, PA8), flash from quansheng_alert_ALL's installer, and run the README's five-step First field test near Test Bench, whose Pi decodes ALERT Binary on 151.500 all day, so the radio's DEC count can be checked against the same readings in Flood-Net's Message Log. Report the raw view (BURST, GATED, PEAK, NF, ADC, DEC, INV) on quansheng_alert_ALL, decoded or not: the archive takes no issues.",
             "by": "human",
             "effort": "an afternoon",
             "pros": "a busy channel and a reference receiver side by side",
