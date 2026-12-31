@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T06:52:06.747Z",
- "hash": "de064f7b7c2c630f",
+ "generated": "2026-12-31T17:22:28.861Z",
+ "hash": "f9294718f59bee26",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -2345,81 +2345,33 @@
      "name": "Station health",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52917811051",
-     "date": "2026-12-31T06:43:36Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/53004704040",
+     "date": "2026-12-31T17:04:05Z",
      "event": "workflow_dispatch"
-    },
-    {
-     "name": "Field photos from the upload API",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52913104674",
-     "date": "2026-12-31T06:05:19Z",
-     "event": "schedule"
     },
     {
      "name": "Field photos from Dropbox",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52882356859",
-     "date": "2026-12-31T01:56:01Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/53003533053",
+     "date": "2026-12-31T16:54:46Z",
      "event": "schedule"
     },
     {
      "name": "Field photos from Google Drive",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52880970993",
-     "date": "2026-12-31T01:45:06Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/53002667000",
+     "date": "2026-12-31T16:48:51Z",
      "event": "schedule"
     },
     {
-     "name": "Atlas",
+     "name": "Field photos from the upload API",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52872105291",
-     "date": "2026-12-31T00:39:20Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52980842529",
+     "date": "2026-12-31T14:21:57Z",
      "event": "schedule"
-    },
-    {
-     "name": "Fade margin re-sweep",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52850957091",
-     "date": "2026-12-30T22:15:31Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos into R2",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52849226312",
-     "date": "2026-12-30T22:04:20Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Data archive into R2",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52837515686",
-     "date": "2026-12-30T20:53:39Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Web smoke test",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52836790346",
-     "date": "2026-12-30T22:14:10Z",
-     "event": "push"
-    },
-    {
-     "name": "CodeQL",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/52836790374",
-     "date": "2026-12-30T20:53:08Z",
-     "event": "push"
     }
    ],
    "version": "20261231b",
@@ -2664,6 +2616,7 @@
      "updated": "2026-12-30",
      "summary": "Version 0.24 is for a base station on an organisation's own network, where somebody asks what listens, who is let in and what is on record: the dashboard can be kept to one address or off the network, answer to the name the organisation's DNS gives it, sit behind a reverse proxy that gives it HTTPS, and ask for a login before anything is read — four settings, each as before until it is set and each set only on the base station itself — and every login attempt is a line in the log with the caller's address. The agent no longer names the Pi's Wi-Fi device, reads its settings file from /etc/rpi-alert.conf where there is no boot partition, and trusts the clock in a container: it runs on any Debian or Ubuntu computer, where open-ALERT's firmware layer is the supported way to install it. 0.23 gets a base station back online by itself when it loses touch with Flood-Net. Test Bench runs one RTL-SDR stick with five channels; the bench test with a V4 stick, a Quansheng radio and an ERT-A2 has not been done.",
      "now": [
+      "v0.51.0: This Pi's Readings chart has two lines over its bars, on an axis of their own at the right: the rain reports and the water level reports in the 20 minutes up to each minute, by what the station list says an address measures (a reading of any other or unknown kind is in the bars and not in the lines); and the bursts that did not decode are in two parts, red as before and hot pink for static, those that came in on three or more channels within half a second, as a lightning crash does and a transmitter does not. The two parts add up to what was red before, and every other part of the bars stays. The Pi counts all three a minute at a time from this version on: before that the lines have a gap and the bars no pink, and a Pi that hears fewer than three channels says it cannot tell static",
       "v0.50.0: the ALERT and ALERT2 cards flash in the colour of the burst that lit them (the colour of its line and dot), as its dot arrives, and the +1 comes in that colour too; before, they flashed blue and purple. A repeat lights its card with no +1. A reading that a radio hands over with no burst of its own lights them in white.",
       "v0.49.0: each burst's track splits just under Heard on a wide screen: it still runs up to Heard, and a branch in the same colour turns off to the ALERT or the ALERT2 card, whichever the burst was, once it has decoded (none for a burst that did not, and one to each for a burst that held both); with no tracks, as on a phone, those two cards have a dot at their foot for each of the newest bursts, in its colour",
       "v0.48.0: Stored in Flood-Net and Flood-Net are one card (the count, whether it is sending, the last post, and what was already there or set aside; the name the Pi posts as is in its tip), still the last stage of a burst's journey; and in the place that leaves is Station list: how the last try at the list of stations and ALERT2 IDs went and when, when it was last checked with no change, and after a failure the next try and which list is still in use",
@@ -3154,12 +3107,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-31T00:59:20Z",
+    "pushed": "2026-12-31T11:48:26Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/RPi_ALERT"
    },
    "commits": [
+    {
+     "sha": "6262171",
+     "date": "2026-12-31T11:31:47Z",
+     "msg": "0.51.0: rain and level report lines, and static apart from other failures",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/6262171ff104a316d2847db2d92cce79e4970202"
+    },
     {
      "sha": "c0cf362",
      "date": "2026-12-31T00:38:55Z",
@@ -3225,12 +3184,6 @@
      "date": "2026-12-27T20:11:26Z",
      "msg": "Promote: stop when the latest release cannot be read",
      "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/580b368e1ef2b6fc7d9db36675e2d2ad037481d9"
-    },
-    {
-     "sha": "6caf090",
-     "date": "2026-12-27T20:11:26Z",
-     "msg": "Dashboard page check: count it only from a browser that may look",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/6caf09077d4504f75910d9bfd4101153713e4ef2"
     }
    ],
    "issues": [
@@ -3300,41 +3253,41 @@
    },
    "ci": [
     {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/52877492585",
-     "date": "2026-12-31T01:18:51Z",
-     "event": "schedule"
-    },
-    {
      "name": "pages",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/52875024279",
-     "date": "2026-12-31T01:00:32Z",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/52959657444",
+     "date": "2026-12-31T11:52:41Z",
      "event": "workflow_run"
     },
     {
      "name": "build-image",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/52873487548",
-     "date": "2026-12-31T01:00:09Z",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/52957485707",
+     "date": "2026-12-31T11:52:19Z",
      "event": "workflow_dispatch"
+    },
+    {
+     "name": "Atlas",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/52956891173",
+     "date": "2026-12-31T11:32:22Z",
+     "event": "push"
     },
     {
      "name": "test",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/52872137724",
-     "date": "2026-12-31T00:41:44Z",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/52956890929",
+     "date": "2026-12-31T11:34:21Z",
      "event": "push"
     }
    ],
-   "version": "0.50.0",
+   "version": "0.51.0",
    "lastCommit": {
-    "date": "2026-12-31T00:38:55Z"
+    "date": "2026-12-31T11:31:47Z"
    }
   },
   {
@@ -7670,7 +7623,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "7 newer commits upstream since db3c3e3, none to watched files."
+    "note": "8 newer commits upstream since db3c3e3, none to watched files."
    }
   },
   {
