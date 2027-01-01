@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T07:16:42.180Z",
- "hash": "1e14cfc91dfc560a",
+ "generated": "2027-01-01T17:37:19.125Z",
+ "hash": "22ba3439496baf1a",
  "owner": "cdomotor-g",
  "groups": [
   {
@@ -1113,83 +1113,83 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2027-01-01T03:27:39Z",
+    "pushed": "2027-01-01T17:10:29Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/MegaNet"
    },
    "commits": [
     {
-     "sha": "6c16bfd",
-     "date": "2027-01-01T03:27:37Z",
-     "msg": "Charts read a Pumped Volume as a count, not as rain; schema version 138",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/6c16bfd97920183de8de4e87a1dd9fc4fcaa0b8f"
+     "sha": "634e111",
+     "date": "2027-01-01T17:10:27Z",
+     "msg": "Schema version 145; version stamp 20270102b",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/634e11182424a13638a5ab19620c5f3bd6f90c80"
     },
     {
-     "sha": "bb36cc5",
-     "date": "2027-01-01T03:24:53Z",
-     "msg": "Seventeen unlisted pump and pit loggers, named for how they behave (0138)",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/bb36cc560ed19e80c5cf233d2d3f0f6d7ef58b38"
+     "sha": "56fda92",
+     "date": "2027-01-01T17:10:19Z",
+     "msg": "Revert \"Saving a station that shares an ALERT2 address: slots asked for only when the address is added (0146)\"",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/56fda9255d7abf37d0156fd0c0056bff9c6fc701"
     },
     {
-     "sha": "43be6a7",
-     "date": "2026-12-30T20:46:40Z",
-     "msg": "USB flashing panel: show which Pi is chosen",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/43be6a75e52953060173490bc51e4b5de4508cfc"
+     "sha": "b69984b",
+     "date": "2027-01-01T17:10:18Z",
+     "msg": "Revert \"Shared ALERT2 address: a deleted station brought back still needs its slots (0146)\"",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/b69984b4f14aeadf9e95b79e321e762fdfc79bb3"
     },
     {
-     "sha": "65c733f",
-     "date": "2026-12-30T20:42:43Z",
-     "msg": "Flash a running Pi 4 B over USB: a one-time restart, nothing changed for good (experiment)",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/65c733ffac1b339c8653f958924c2deeffceafb6"
+     "sha": "9c3a491",
+     "date": "2027-01-01T17:06:54Z",
+     "msg": "Account merge check follows the roster change (0143)",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/9c3a4912a58f457fbd52e64794e06ae1a3c6db2d"
     },
     {
-     "sha": "705858d",
-     "date": "2026-12-30T15:11:07Z",
-     "msg": "CI doctor: Elvis at a point — f879c6f took the workshop station's surveyed height, so the check moved to a gauge whose card says \"modelled\" ",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/705858da7923f387bb32b7afb98d66ef20bba12a"
+     "sha": "18f8db5",
+     "date": "2027-01-01T17:06:54Z",
+     "msg": "Shared ALERT2 address: a deleted station brought back still needs its slots (0146)",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/18f8db5fdb0f83808ebfabb7936dbf824ae7f02e"
     },
     {
-     "sha": "350b1ac",
-     "date": "2026-12-30T01:05:01Z",
-     "msg": "The app expects database 137",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/350b1ac3d95b481e00cafaffa4073a63ec57dc9a"
+     "sha": "d429371",
+     "date": "2027-01-01T17:06:53Z",
+     "msg": "Survey reports: drop the past-time limit, keep the rest (0141)",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/d42937158f6ad85fc49fb8e321a1612858e9c373"
     },
     {
-     "sha": "f879c6f",
-     "date": "2026-12-30T00:59:03Z",
-     "msg": "The workshop base station is \"Test Bench\", on a rough pin (0137)",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/f879c6f25ae667cb06ec43a8f0a10f845174c4e0"
+     "sha": "fb46741",
+     "date": "2027-01-01T17:00:38Z",
+     "msg": "Schema version 146; version stamp 20270102a",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/fb46741900fc741a08efda68c19f4b300e475529"
     },
     {
-     "sha": "e3d84a0",
-     "date": "2026-12-29T23:57:48Z",
-     "msg": "Council cameras: the weekly refresh — 621 cameras from 49 councils",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/e3d84a0c03e92b85e61872e3ab928b1d9c1248a7"
+     "sha": "d9e9d41",
+     "date": "2027-01-01T16:59:37Z",
+     "msg": "Saving a station that shares an ALERT2 address: slots asked for only when the address is added (0146)",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/d9e9d41304e844c4678bfd99fe2fee7be84a122a"
     },
     {
-     "sha": "1d775f4",
-     "date": "2026-12-29T15:11:37Z",
-     "msg": "CI doctor: Shell — eea99ba added an unallowlisted `outline: none`; drop it",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/1d775f4af059ad1fe64ffeee696edb80f3d7772a"
+     "sha": "2703cd6",
+     "date": "2027-01-01T16:59:37Z",
+     "msg": "Maintainer keys read records without editor names (0145)",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/2703cd6f9058a29749e93382bb134dfcc1258341"
     },
     {
-     "sha": "bb1429a",
-     "date": "2026-12-29T12:34:58Z",
-     "msg": "Base Stations: the guide's password boxes match the rest, and the USB experiment names where its Windows driver comes from",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/bb1429aad9fc517037f9848e237c97d459b970f8"
+     "sha": "069c5e2",
+     "date": "2027-01-01T16:59:36Z",
+     "msg": "Maintainer key daily allowance counted under a lock (0144)",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/069c5e2e46f16ff867ec4d56bca4d0e9bcdcde6b"
     },
     {
-     "sha": "8cdba26",
-     "date": "2026-12-29T12:33:34Z",
-     "msg": "Base Stations: an experiment that flashes a Pi 5 over its USB-C cable",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/8cdba265c14e8fbb7819a1c9cc93393986a6e0d3"
+     "sha": "0b89b2d",
+     "date": "2027-01-01T16:59:36Z",
+     "msg": "Team and plan pages: one answer for no or unapproved account; owners see the address they typed (0143)",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/0b89b2dba028a72e85d803f746ad14797376905b"
     },
     {
-     "sha": "eea99ba",
-     "date": "2026-12-29T12:22:31Z",
-     "msg": "Base Stations: Add a base station, from a blank SD card to online",
-     "url": "https://github.com/cdomotor-g/MegaNet/commit/eea99ba47dfef7347e2f7db63d88e85b583dee72"
+     "sha": "4a6b296",
+     "date": "2027-01-01T16:59:36Z",
+     "msg": "ALERT2 sensor view: signed-in accounts only (0142)",
+     "url": "https://github.com/cdomotor-g/MegaNet/commit/4a6b29652e1b312fbe321ae359129352cce01dca"
     }
    ],
    "issues": [
@@ -2342,97 +2342,65 @@
    "release": null,
    "ci": [
     {
+     "name": "Field photos from the upload API",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/53172065871",
+     "date": "2027-01-01T17:18:24Z",
+     "event": "schedule"
+    },
+    {
+     "name": "db-migrate",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/53171688286",
+     "date": "2027-01-01T17:16:01Z",
+     "event": "workflow_dispatch"
+    },
+    {
      "name": "Station health",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/53103238472",
-     "date": "2027-01-01T06:53:43Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/53171389627",
+     "date": "2027-01-01T17:13:50Z",
      "event": "workflow_dispatch"
     },
     {
      "name": "Web smoke test",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/53082205512",
-     "date": "2027-01-01T04:55:49Z",
+     "status": "in_progress",
+     "conclusion": null,
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/53171111218",
+     "date": "2027-01-01T17:10:57Z",
      "event": "push"
     },
     {
      "name": "CodeQL",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/53082205492",
-     "date": "2027-01-01T03:31:58Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/53171111243",
+     "date": "2027-01-01T17:15:30Z",
      "event": "push"
-    },
-    {
-     "name": "db-migrate",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/53082030126",
-     "date": "2027-01-01T03:26:26Z",
-     "event": "workflow_dispatch"
-    },
-    {
-     "name": "Field photos from Dropbox",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/53079206947",
-     "date": "2027-01-01T02:59:26Z",
-     "event": "schedule"
     },
     {
      "name": "Field photos from Google Drive",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/53078583374",
-     "date": "2027-01-01T02:53:27Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/53128323173",
+     "date": "2027-01-01T10:53:51Z",
      "event": "schedule"
     },
     {
-     "name": "Field photos from the upload API",
+     "name": "Field photos from Dropbox",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/53071974475",
-     "date": "2027-01-01T01:52:51Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/53065406692",
-     "date": "2027-01-01T00:55:29Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Fade margin re-sweep",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/53044901317",
-     "date": "2026-12-31T22:00:09Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Field photos into R2",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/53044025953",
-     "date": "2026-12-31T21:51:47Z",
-     "event": "schedule"
-    },
-    {
-     "name": "Data archive into R2",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/53037403827",
-     "date": "2026-12-31T21:01:52Z",
+     "url": "https://github.com/cdomotor-g/MegaNet/actions/runs/53127824424",
+     "date": "2027-01-01T10:49:02Z",
      "event": "schedule"
     }
    ],
-   "version": "20270101a",
+   "version": "20270102b",
    "lastCommit": {
-    "date": "2027-01-01T03:27:37Z"
+    "date": "2027-01-01T17:10:27Z"
    }
   },
   {
@@ -2669,9 +2637,10 @@
     },
     "status": {
      "phase": "beta",
-     "updated": "2026-12-30",
+     "updated": "2027-01-01",
      "summary": "Version 0.24 is for a base station on an organisation's own network, where somebody asks what listens, who is let in and what is on record: the dashboard can be kept to one address or off the network, answer to the name the organisation's DNS gives it, sit behind a reverse proxy that gives it HTTPS, and ask for a login before anything is read — four settings, each as before until it is set and each set only on the base station itself — and every login attempt is a line in the log with the caller's address. The agent no longer names the Pi's Wi-Fi device, reads its settings file from /etc/rpi-alert.conf where there is no boot partition, and trusts the clock in a container: it runs on any Debian or Ubuntu computer, where open-ALERT's firmware layer is the supported way to install it. 0.23 gets a base station back online by itself when it loses touch with Flood-Net. Test Bench runs one RTL-SDR stick with five channels; the bench test with a V4 stick, a Quansheng radio and an ERT-A2 has not been done.",
      "now": [
+      "v0.52.0: filter buttons beside the time buttons on This Pi, for its Readings chart and for Heard, by kind together: a logo for each owner heard in the last day (the busiest eight in the row, the rest behind a +N that lists them by name, and initials for an owner with no logo) with All and None; Flood sensors only, which leaves out pump and pit stations (a pumped volume or such a name, and no Bureau number) and the addresses no station is listed for; rain, level, battery and other; ALERT and ALERT2; Listed only; and Count once, which leaves out a reading that came a second time by another way. Filtered shows on both cards while anything is left out and one press on it counts everything again; the choice is kept in the browser, and the numbers at the top of the page are never filtered. The Pi keeps who sent each reading, what it measures and how it came a minute at a time for a day (sift.json), from this version on: Readings starts there with a filter on, and Heard, by kind counts an earlier stretch from each station's hours",
       "v0.51.0: This Pi's Readings chart has two lines over its bars, on an axis of their own at the right: the rain reports and the water level reports in the 20 minutes up to each minute, by what the station list says an address measures (a reading of any other or unknown kind is in the bars and not in the lines); and the bursts that did not decode are in two parts, red as before and hot pink for static, those that came in on three or more channels within half a second, as a lightning crash does and a transmitter does not. The two parts add up to what was red before, and every other part of the bars stays. The Pi counts all three a minute at a time from this version on: before that the lines have a gap and the bars no pink, and a Pi that hears fewer than three channels says it cannot tell static",
       "v0.50.0: the ALERT and ALERT2 cards flash in the colour of the burst that lit them (the colour of its line and dot), as its dot arrives, and the +1 comes in that colour too; before, they flashed blue and purple. A repeat lights its card with no +1. A reading that a radio hands over with no burst of its own lights them in white.",
       "v0.49.0: each burst's track splits just under Heard on a wide screen: it still runs up to Heard, and a branch in the same colour turns off to the ALERT or the ALERT2 card, whichever the burst was, once it has decoded (none for a burst that did not, and one to each for a burst that held both); with no tracks, as on a phone, those two cards have a dot at their foot for each of the newest bursts, in its colour",
@@ -3163,12 +3132,18 @@
    "gh": {
     "description": null,
     "archived": false,
-    "pushed": "2026-12-31T11:48:26Z",
+    "pushed": "2027-01-01T11:17:24Z",
     "homepage": null,
     "language": "JavaScript",
     "url": "https://github.com/cdomotor-g/RPi_ALERT"
    },
    "commits": [
+    {
+     "sha": "981e7c7",
+     "date": "2027-01-01T11:07:29Z",
+     "msg": "0.52.0: filter buttons for the Readings chart and Heard, by kind",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/981e7c7f426ed7cc0a44bb6aff6937755a3c582b"
+    },
     {
      "sha": "6262171",
      "date": "2026-12-31T11:31:47Z",
@@ -3234,12 +3209,6 @@
      "date": "2026-12-28T03:22:42Z",
      "msg": "Stations by the hour: the owner's logo before each station's name (0.46.0)",
      "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/244be224d2ac86c03c9c5d686fa6d08e5e8eb313"
-    },
-    {
-     "sha": "580b368",
-     "date": "2026-12-27T20:11:26Z",
-     "msg": "Promote: stop when the latest release cannot be read",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/580b368e1ef2b6fc7d9db36675e2d2ad037481d9"
     }
    ],
    "issues": [
@@ -3309,41 +3278,41 @@
    },
    "ci": [
     {
-     "name": "Atlas",
-     "status": "completed",
-     "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/53070405841",
-     "date": "2027-01-01T01:38:51Z",
-     "event": "schedule"
-    },
-    {
      "name": "pages",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/52959657444",
-     "date": "2026-12-31T11:52:41Z",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/53130944733",
+     "date": "2027-01-01T11:18:34Z",
      "event": "workflow_run"
     },
     {
-     "name": "build-image",
+     "name": "Atlas",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/52957485707",
-     "date": "2026-12-31T11:52:19Z",
-     "event": "workflow_dispatch"
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/53129791571",
+     "date": "2027-01-01T11:07:57Z",
+     "event": "push"
     },
     {
      "name": "test",
      "status": "completed",
      "conclusion": "success",
-     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/52956890929",
-     "date": "2026-12-31T11:34:21Z",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/53129791284",
+     "date": "2027-01-01T11:10:17Z",
      "event": "push"
+    },
+    {
+     "name": "build-image",
+     "status": "completed",
+     "conclusion": "success",
+     "url": "https://github.com/cdomotor-g/RPi_ALERT/actions/runs/53129790388",
+     "date": "2027-01-01T11:18:10Z",
+     "event": "workflow_dispatch"
     }
    ],
-   "version": "0.51.0",
+   "version": "0.52.0",
    "lastCommit": {
-    "date": "2026-12-31T11:31:47Z"
+    "date": "2027-01-01T11:07:29Z"
    }
   },
   {
@@ -7671,7 +7640,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "8 newer commits upstream since db3c3e3, none to watched files."
+    "note": "9 newer commits upstream since db3c3e3, none to watched files."
    }
   },
   {
@@ -9318,8 +9287,14 @@
      "commit": "9596371bc92e6cb1ee6f9881cce8c08d28dcd3af",
      "commitDate": "2026-11-18T23:58:50Z"
     },
-    "behind": 18,
+    "behind": 19,
     "commits": [
+     {
+      "sha": "981e7c7",
+      "date": "2027-01-01T11:07:29Z",
+      "msg": "0.52.0: filter buttons for the Readings chart and Heard, by kind",
+      "url": "https://github.com/cdomotor-g/RPi_ALERT/commit/981e7c7f426ed7cc0a44bb6aff6937755a3c582b"
+     },
      {
       "sha": "aad2ea7",
       "date": "2026-12-30T10:33:16Z",
@@ -9438,7 +9413,7 @@
      "docs/install.md",
      "os/install.sh"
     ],
-    "note": "18 upstream changes to watched files since it was last reviewed (2026-11-19)."
+    "note": "19 upstream changes to watched files since it was last reviewed (2026-11-19)."
    }
   },
   {
@@ -9528,7 +9503,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "194 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
+    "note": "209 newer commits upstream since it was last reviewed (2026-11-30), none to watched files."
    }
   },
   {
@@ -9558,7 +9533,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "498 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
+    "note": "513 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
@@ -9580,26 +9555,16 @@
    "entry": "floodnet-sort-store",
    "to": "sort",
    "drift": {
-    "state": "behind",
+    "state": "current",
     "since": {
      "date": "2026-11-04",
      "commit": "65df6ff85c2b22b61aaabb5acd6c1c8b5a3e7afc",
      "commitDate": "2026-11-04T23:56:13Z"
     },
-    "behind": 1,
-    "commits": [
-     {
-      "sha": "0c8a11d",
-      "date": "2026-11-25T06:46:14Z",
-      "msg": "Raise the SoRT store's per-address brake from 120 to 300 requests a minute",
-      "url": "https://github.com/cdomotor-g/MegaNet/commit/0c8a11d8934ee13b74ee6c15a5ded85cd139e1da"
-     }
-    ],
-    "files": [
-     "worker/sort.js",
-     "docs/sort-store.md"
-    ],
-    "note": "1 upstream change to watched files since it was last reviewed (2026-11-04)."
+    "behind": 0,
+    "commits": [],
+    "files": [],
+    "note": "513 newer commits upstream since it was last reviewed (2026-11-04), none to watched files."
    }
   },
   {
@@ -9628,7 +9593,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "455 newer commits upstream since it was last reviewed (2026-11-05), none to watched files."
+    "note": "470 newer commits upstream since it was last reviewed (2026-11-05), none to watched files."
    }
   },
   {
@@ -9658,7 +9623,7 @@
     "behind": 0,
     "commits": [],
     "files": [],
-    "note": "444 newer commits upstream since it was last reviewed (2026-11-06), none to watched files."
+    "note": "459 newer commits upstream since it was last reviewed (2026-11-06), none to watched files."
    }
   },
   {
